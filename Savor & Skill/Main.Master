@@ -7,24 +7,35 @@
     <title></title>
     <asp:ContentPlaceHolder ID="head" runat="server">
     </asp:ContentPlaceHolder>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
     <style type="text/css">
         .backGround{
             background-color:hotpink;
             height:100px;
             color:white;
+            font-family: 'Courier New', monospace;
+
         }
-        .auto-style1 {
-            width: 477px;
+
+        .FooterbackGround {
+            background-color: #FFDDF3; 
+            color: #333; 
+            padding: 20px;
+            font-family: 'Courier New', monospace;
+
         }
         .menuList {
             list-style: none;
             padding: 0;
             margin: 0;
+            text-align:right;
+            font-size:x-large;
         }
 
         .menuList li {
             display: inline-block;
-            margin-left: 10px;
+            margin-left: 35px;
+            
            
         }
 
@@ -35,11 +46,52 @@
             border: 1px solid #ccc;
             border-radius: 5px;
             transition: background-color 0.3s;
-            font-size:xx-large;
+            
         }
 
         .menuList li a:hover {
             background-color: deeppink; /* Adjust the hover background color as needed */
+        }
+
+
+        .auto-style2 {
+            width: 543px;
+        }
+
+
+        .auto-style3 {
+            width: 550px;
+        }
+
+
+
+        .auto-style4 {
+            width: 504px;
+        }
+
+        .social-icons {
+            margin-top: 20px;
+            font-size: 24px; 
+            text-align: center;
+        }
+
+        .social-icons a {
+            margin: 0 10px;
+            color: #333; 
+            text-decoration: none;
+        }
+
+        .social-icons a:hover {
+            color: #FF4081; 
+        }
+
+
+        .contact-text {
+            text-align: center; 
+        }
+
+        .auto-style5 {
+            width: 427px;
         }
 
 
@@ -51,37 +103,64 @@
             <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
                 <table style="width: 100%;">
                     <tr>
-                        <td class="backGround" colspan="2" style="text-align: center">  
+                        <td class="backGround" colspan="3" style="text-align: center">  
                             <h1>Savor &amp; Skill</h1>  
                         </td>   
                     </tr>
 
                     <tr>
-                        <td class="auto-style1">
+                        <td class="auto-style3">
                             <asp:Menu ID="Menu1" runat="server" DataSourceID="Home" ></asp:Menu>
                             </td>
-                        <td>
+                        <td class="auto-style2">
                             <asp:SiteMapDataSource ID="Home" runat="server" />
                         </td>
+                   
                         
                     </tr>
                     <tr>
-                        <td class="auto-style1">&nbsp;</td>
-                        <td>&nbsp;</td>
-                       
+                        <td class="auto-style3">&nbsp;</td>
+                        <td class="auto-style2" >
+                            <asp:BulletedList ID="BulletedList1" class="menuList" runat="server" OnClick="BulletedList1_Click" Height="32px" Width="727px">
+                                <asp:ListItem PostBackUrl="Categories.aspx">Categories</asp:ListItem>
+                                <asp:ListItem PostBackUrl="Feedback.aspx">Feedback</asp:ListItem>
+                                <asp:ListItem PostBackUrl="Feedback.aspx">Course</asp:ListItem>
+                                <asp:ListItem PostBackUrl="AboutUs.aspx">About Us</asp:ListItem>
+                                <asp:ListItem PostBackUrl="Login.aspx">Login</asp:ListItem>
+                            </asp:BulletedList>
+                        </td>
                     </tr>
                 </table>
             </asp:ContentPlaceHolder>
         </div>
         <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
-            <asp:BulletedList ID="BulletedList1" class="menuList" runat="server" OnClick="BulletedList1_Click">
-                <asp:ListItem>Categories</asp:ListItem>
-                <asp:ListItem>Feedback</asp:ListItem>
-                <asp:ListItem>Course</asp:ListItem>
-                <asp:ListItem>About Us</asp:ListItem>
-                <asp:ListItem>Login</asp:ListItem>
-            </asp:BulletedList>
         </asp:ContentPlaceHolder>
     </form>
+    <table style="width:100%;" class="FooterbackGround">
+        <tr>
+            <td class="auto-style4">&nbsp;~ Savor &amp; Skill ~<br />
+                <br />
+                Your culinary journey starts here. 
+                <br />
+                Contact us for inquiries and inspiration!<br />
+                <br />
+                Location :<br />
+                22, Jalan Cerdas, Taman Connaught,
+                <br />
+                53000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur<br />
+            </td>
+            <td class="auto-style5"><div class="contact-text">FREE TO CONTACT US :</div>
+                <div class="social-icons">
+                        <a href="https://www.facebook.com/facebook/" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/?hl=en" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="mailto:Savor&Skill@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                        
+                    </div>
+            </td>
+            <td>&nbsp;</td>
+        </tr>
+
+    </table>
 </body>
 </html>
