@@ -41,7 +41,7 @@
 
         .menuList li a {
             text-decoration: none;
-            color: black; /* Adjust the color as needed */
+            color: black; 
             padding: 10px 20px;
             border: 1px solid #ccc;
             border-radius: 5px;
@@ -50,12 +50,11 @@
         }
 
         .menuList li a:hover {
-            background-color: deeppink; /* Adjust the hover background color as needed */
+            background-color: deeppink; 
         }
 
-
         .auto-style2 {
-            width: 543px;
+            
         }
 
 
@@ -65,34 +64,49 @@
 
 
 
+        .footer {
+            width: 100%;
+            background-color: #FFDDF3;
+            color: #333;
+            padding: 20px;
+            position: absolute;
+            bottom: 0;
+
+        }
+
         .auto-style4 {
-            width: 504px;
+            width: 90%; 
+            display: inline-block;
+            text-align: left;
+        }
+
+        .auto-style5 {
+            width: 100%;
+            text-align: right;
+            font-size: 24px;
+            margin-top: -90px; 
+        }
+
+        .contact-text {
+            text-align: center;
         }
 
         .social-icons {
             margin-top: 20px;
-            font-size: 24px; 
+            font-size: 24px;
             text-align: center;
         }
 
         .social-icons a {
             margin: 0 10px;
-            color: #333; 
+            color: #333;
             text-decoration: none;
         }
 
         .social-icons a:hover {
-            color: #FF4081; 
+            color: #FF4081;
         }
 
-
-        .contact-text {
-            text-align: center; 
-        }
-
-        .auto-style5 {
-            width: 427px;
-        }
 
 
     </style>
@@ -100,7 +114,7 @@
 <body>
     <form id="form1" runat="server">
         <div >
-            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+             <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
                 <table style="width: 100%;">
                     <tr>
                         <td class="backGround" colspan="3" style="text-align: center">  
@@ -121,13 +135,14 @@
                     <tr>
                         <td class="auto-style3">&nbsp;</td>
                         <td class="auto-style2" >
-                            <asp:BulletedList ID="BulletedList1" class="menuList" runat="server" OnClick="BulletedList1_Click" Height="32px" Width="727px">
-                                <asp:ListItem PostBackUrl="Categories.aspx">Categories</asp:ListItem>
-                                <asp:ListItem PostBackUrl="Feedback.aspx">Feedback</asp:ListItem>
-                                <asp:ListItem PostBackUrl="Feedback.aspx">Course</asp:ListItem>
-                                <asp:ListItem PostBackUrl="AboutUs.aspx">About Us</asp:ListItem>
-                                <asp:ListItem PostBackUrl="Login.aspx">Login</asp:ListItem>
-                            </asp:BulletedList>
+                            <asp:BulletedList ID="BulletedList1" class="menuList" runat="server" Height="32px" Width="727px">
+                            <asp:ListItem Text="Categories" Value="Categories.aspx" NavigateUrl="Categories.aspx" Selected="True"></asp:ListItem>
+                            <asp:ListItem Text="Feedback" Value="Feedback.aspx" NavigateUrl="Feedback.aspx" Selected="True"></asp:ListItem>
+                            <asp:ListItem Text="Course" Value="Course.aspx" NavigateUrl="Course.aspx" Selected="True"></asp:ListItem>
+                            <asp:ListItem Text="About Us" Value="AboutUs.aspx" NavigateUrl="AboutUs.aspx" Selected="True"></asp:ListItem>
+    <asp:ListItem Text="Login" Value="Login.aspx" NavigateUrl="Login.aspx" Selected="True"></asp:ListItem>
+</asp:BulletedList>
+
                         </td>
                     </tr>
                 </table>
@@ -136,31 +151,28 @@
         <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
         </asp:ContentPlaceHolder>
     </form>
-    <table style="width:100%;" class="FooterbackGround">
-        <tr>
-            <td class="auto-style4">&nbsp;~ Savor &amp; Skill ~<br />
-                <br />
-                Your culinary journey starts here. 
-                <br />
-                Contact us for inquiries and inspiration!<br />
-                <br />
-                Location :<br />
-                22, Jalan Cerdas, Taman Connaught,
-                <br />
-                53000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur<br />
-            </td>
-            <td class="auto-style5"><div class="contact-text">FREE TO CONTACT US :</div>
-                <div class="social-icons">
-                        <a href="https://www.facebook.com/facebook/" title="Facebook"><i class="fab fa-facebook"></i></a>
-                        <a href="https://www.instagram.com/?hl=en" title="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.tiktok.com/" title="TikTok"><i class="fab fa-tiktok"></i></a>
-                        <a href="mailto:Savor&Skill@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-                        
-                    </div>
-            </td>
-            <td>&nbsp;</td>
-        </tr>
+    <div class="footer">
+    <div class="auto-style4">
+        ~ Savor & Skill ~<br />
+        Your culinary journey starts here.<br />
+        Contact us for inquiries and inspiration!<br />
+        <br />
+        Location:<br />
+        22, Jalan Cerdas, Taman Connaught,<br />
+        53000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur
+    </div>
+    <div class="auto-style5">
+        <div class="contact-text">FREE TO CONTACT US :</div>
+        <div class="social-icons">
+            <div>
+                <a href="https://www.facebook.com/facebook/" title="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/?hl=en" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="mailto:Savor&Skill@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
 
-    </table>
 </body>
 </html>

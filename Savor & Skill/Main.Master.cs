@@ -23,5 +23,10 @@ namespace Savor___Skill
         {
 
         }
+
+        protected void footer1_Click(object sender, BulletedListEventArgs e)
+        {
+
+        }
     }
 }
