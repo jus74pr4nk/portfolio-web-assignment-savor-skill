@@ -1,7 +1,7 @@
 ﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Main.master.cs" Inherits="Savor___Skill.Main" %>
 
-<!DOCTYPE html>
-
+<!DOCTYPE html> 
+   
 <html>
 <head runat="server">
     <title></title>
@@ -41,7 +41,7 @@
 
         .menuList li a {
             text-decoration: none;
-            color: black; 
+            color: black; /* Adjust the color as needed */    
             padding: 10px 20px;
             border: 1px solid #ccc;
             border-radius: 5px;
@@ -112,6 +112,7 @@
     </style>
 </head>
 <body>
+    /*hello*/
     <form id="form1" runat="server">
         <div >
              <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
