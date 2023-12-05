@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Advertisements>
+	<Ad>
+		<ImageUrl>recipe/Home1.png</ImageUrl>
+		<CssClass>ad-image</CssClass>
+		<Width>600</Width>
+		<Height>400</Height>
+	</Ad>
+	<Ad>
+		<ImageUrl>recipe/Home2.png</ImageUrl>
+		<CssClass>ad-image</CssClass>
+		<Width>600</Width>
+		<Height>400</Height>
+	</Ad>
+	<Ad>
+		<ImageUrl>recipe/Home3.jpg</ImageUrl>
+		<CssClass>ad-image</CssClass>
+		<Width>600</Width>
+		<Height>400</Height>
+	</Ad>
+
+</Advertisements>

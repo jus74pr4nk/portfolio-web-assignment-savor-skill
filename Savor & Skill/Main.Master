@@ -41,7 +41,7 @@
 
         .menuList li a {
             text-decoration: none;
-            color: black; /* Adjust the color as needed */    
+            color: black;  
             padding: 10px 20px;
             border: 1px solid #ccc;
             border-radius: 5px;
@@ -112,7 +112,7 @@
     </style>
 </head>
 <body>
-    /*hello*/
+    
     <form id="form1" runat="server">
         <div >
              <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
@@ -136,7 +136,7 @@
                     <tr>
                         <td class="auto-style3">&nbsp;</td>
                         <td class="auto-style2" >
-                            <asp:BulletedList ID="BulletedList1" class="menuList" runat="server" Height="32px" Width="727px">
+                            <asp:BulletedList ID="BulletedList1" class="menuList" runat="server" Height="32px" Width="727px" OnClick="BulletedList1_Click1">
                             <asp:ListItem Text="Categories" Value="Categories.aspx" NavigateUrl="Categories.aspx" Selected="True"></asp:ListItem>
                             <asp:ListItem Text="Feedback" Value="Feedback.aspx" NavigateUrl="Feedback.aspx" Selected="True"></asp:ListItem>
                             <asp:ListItem Text="Course" Value="Course.aspx" NavigateUrl="Course.aspx" Selected="True"></asp:ListItem>

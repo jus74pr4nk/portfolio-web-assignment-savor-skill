@@ -73,6 +73,51 @@
     <Content Include="Feedback.aspx" />
     <Content Include="Homepage.aspx" />
     <Content Include="Login.aspx" />
+    <Content Include="LoginUser.aspx" />
+    <Content Include="recipe\cake\cake recipe.txt" />
+    <Content Include="recipe\cake\cake1.jpg" />
+    <Content Include="recipe\cake\cake2.jpg" />
+    <Content Include="recipe\cake\cake3.jpg" />
+    <Content Include="recipe\cake\cake4.jpg" />
+    <Content Include="recipe\cake\cake5.jpg" />
+    <Content Include="recipe\cake\cake6.jpg" />
+    <Content Include="recipe\cake\cake7.jpg" />
+    <Content Include="recipe\cake\cake8.jpg" />
+    <Content Include="recipe\cake\cake9.jpg" />
+    <Content Include="recipe\cookie\cookie recipe.txt" />
+    <Content Include="recipe\cookie\cookie1.1.jpg" />
+    <Content Include="recipe\cookie\cookie1.2.jpg" />
+    <Content Include="recipe\cookie\cookie1.jpg" />
+    <Content Include="recipe\cookie\cookie2.jpg" />
+    <Content Include="recipe\cookie\cookie3.jpg" />
+    <Content Include="recipe\cookie\cookie4.jpg" />
+    <Content Include="recipe\cookie\cookie5.jpg" />
+    <Content Include="recipe\cookie\cookie6.jpg" />
+    <Content Include="recipe\cookie\cookie7.jpg" />
+    <Content Include="recipe\cookie\cookie8.jpg" />
+    <Content Include="recipe\dessert\dessert recipe.txt" />
+    <Content Include="recipe\dessert\Dessert1.jpg" />
+    <Content Include="recipe\dessert\Dessert2.1.jpg" />
+    <Content Include="recipe\dessert\Dessert2.jpg" />
+    <Content Include="recipe\dessert\Dessert3.jpg" />
+    <Content Include="recipe\dessert\Dessert4.jpg" />
+    <Content Include="recipe\dessert\Dessert5.jpg" />
+    <Content Include="recipe\dessert\Dessert6.jpg" />
+    <Content Include="recipe\Home1.png" />
+    <Content Include="recipe\Home2.png" />
+    <Content Include="recipe\Home3.jpg" />
+    <Content Include="recipe\main dish\mainDish Recipe.txt" />
+    <Content Include="recipe\main dish\mainDish1.jpg" />
+    <Content Include="recipe\main dish\mainDish2.jpg" />
+    <Content Include="recipe\main dish\mainDish3.jpg" />
+    <Content Include="recipe\main dish\mainDish4.jpg" />
+    <Content Include="recipe\main dish\mainDish5.1.jpg" />
+    <Content Include="recipe\main dish\mainDish5.jpg" />
+    <Content Include="recipe\main dish\mainDish6.jpg" />
+    <Content Include="recipe\main dish\mainDish7.jpg" />
+    <Content Include="recipe\main dish\mainDish8.jpg" />
+    <Content Include="recipe\main dish\mainDish9.jpg" />
+    <Content Include="slider.xml" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
@@ -117,6 +162,13 @@
     </Compile>
     <Compile Include="Login.aspx.designer.cs">
       <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LoginUser.aspx.cs">
+      <DependentUpon>LoginUser.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LoginUser.aspx.designer.cs">
+      <DependentUpon>LoginUser.aspx</DependentUpon>
     </Compile>
     <Compile Include="Main.Master.cs">
       <DependentUpon>Main.Master</DependentUpon>
