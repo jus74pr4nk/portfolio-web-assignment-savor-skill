@@ -18,5 +18,10 @@ namespace Savor___Skill
         {
 
         }
+
+        protected void Login1_Authenticate1(object sender, AuthenticateEventArgs e)
+        {
+
+        }
     }
 }

@@ -69,22 +69,9 @@
             background-color: #FFDDF3;
             color: #333;
             padding: 20px;
-            position: absolute;
+            
             bottom: 0;
 
-        }
-
-        .auto-style4 {
-            width: 90%; 
-            display: inline-block;
-            text-align: left;
-        }
-
-        .auto-style5 {
-            width: 100%;
-            text-align: right;
-            font-size: 24px;
-            margin-top: -90px; 
         }
 
         .contact-text {
@@ -108,6 +95,16 @@
         }
 
 
+
+        .auto-style4 {
+            width: 535px;
+        }
+
+
+
+        .auto-style5 {
+            width: 633px;
+        }
 
     </style>
 </head>
@@ -152,28 +149,34 @@
         <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
         </asp:ContentPlaceHolder>
     </form>
-    <div class="footer">
-    <div class="auto-style4">
-        ~ Savor & Skill ~<br />
-        Your culinary journey starts here.<br />
-        Contact us for inquiries and inspiration!<br />
-        <br />
-        Location:<br />
-        22, Jalan Cerdas, Taman Connaught,<br />
-        53000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur
-    </div>
-    <div class="auto-style5">
-        <div class="contact-text">FREE TO CONTACT US :</div>
-        <div class="social-icons">
-            <div>
-                <a href="https://www.facebook.com/facebook/" title="Facebook"><i class="fab fa-facebook"></i></a>
-                <a href="https://www.instagram.com/?hl=en" title="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="https://www.tiktok.com/" title="TikTok"><i class="fab fa-tiktok"></i></a>
-                <a href="mailto:Savor&Skill@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-            </div>
-        </div>
-    </div>
-</div>
 
+    <footer class="footer">
+
+        <table style="width:100%;">
+            <tr>
+                <td class="auto-style4">~ Savor &amp; Skill ~<br />
+                    Your culinary journey starts here.<br />
+                    Contact us for inquiries and inspiration!</td>
+                <td class="auto-style5">Location:<br />
+                    22, Jalan Cerdas, Taman Connaught,<br />
+                    53000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur</td>
+                <td>
+                    <div class="auto-style5">
+                        <div class="contact-text">
+                            FREE TO CONTACT US :
+                        </div>
+                        <div class="social-icons">
+                            <div>
+                                 <a href="https://www.facebook.com/facebook/" title="Facebook"><i class="fab fa-facebook"></i></a>
+                                 <a href="https://www.instagram.com/?hl=en" title="Instagram"><i class="fab fa-instagram"></i></a>
+                                 <a href="https://www.tiktok.com/" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                                 <a href="mailto:Savor&Skill@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </footer>
 </body>
 </html>

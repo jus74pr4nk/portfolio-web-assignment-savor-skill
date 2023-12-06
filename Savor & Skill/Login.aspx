@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" MasterPageFile="~/Main.Master" AutoEventWireup="true" CodeBehind="Login.aspx.cs" Inherits="Savor___Skill.Login" %>
+﻿<%@ Page Language="C#" MasterPageFile="~/Main.Master" AutoEventWireup="true" UnobtrusiveValidationMode="None" CodeBehind="Login.aspx.cs" Inherits="Savor___Skill.Login" %>
 
  <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder2" runat="server">
          <style>
@@ -11,7 +11,7 @@
 
          </style>
      
-     <div class ="loginbox">
+     <div class="loginbox">
      <div _designerregion="0">
 
                      <asp:Login ID="LoginAcc" runat="server" ForeColor="Red" BackColor="#FEB3DC" Height="411px" OnAuthenticate="Login1_Authenticate" Width="411px" EnableTheming="True" PasswordLabelText="Password :   *" UserNameLabelText="Username :  *" RememberMeText=" Remember me next time.">
@@ -25,8 +25,9 @@
 
 
      </div>
-
      </div>
+
+     
  </asp:Content>
 <asp:Content ID="Content2" runat="server" contentplaceholderid="head">
 
