@@ -42,13 +42,13 @@ namespace Savor___Skill
         protected global::System.Web.UI.Timer Timer1;
 
         /// <summary>
-        /// Button1 control.
+        /// btnPrevious control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Button Button1;
+        protected global::System.Web.UI.WebControls.Button btnPrevious;
 
         /// <summary>
         /// AdRotator1 control.
@@ -60,13 +60,13 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.AdRotator AdRotator1;
 
         /// <summary>
-        /// Button2 control.
+        /// btnNext control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Button Button2;
+        protected global::System.Web.UI.WebControls.Button btnNext;
 
         /// <summary>
         /// HomeCat1 control.

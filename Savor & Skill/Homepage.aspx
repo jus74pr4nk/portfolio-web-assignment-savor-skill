@@ -21,23 +21,27 @@
             display: block;
             margin: 0 auto;
             padding-bottom:100px;
+      }    
+
+      .btnPrevious {
+            width: 375px;
+            text-align:right;
+      }
+      .btnNext {
+            width: 375px;
+            text-align:left;
       }
 
+      .imageSlider{
+            width:600px;
 
+      }
 
     
 
-        .btnPrevious {
-            width: 375px;
-            text-align:right;
-        }
-        .btnNext {
-            width: 375px;
-            text-align:left;
-        }
-
-        .imageSlider{
-            width:600px;
+        .auto-style6 {
+            width: 637px;
+            height: 168px;
         }
 
     
@@ -55,13 +59,13 @@
                 <table style="width:100%;">
                     <tr>
                         <td class="btnPrevious">
-                            <asp:Button ID="Button1" runat="server" Text="Button" />
+                            <asp:Button ID="btnPrevious" runat="server" Text="<" BackColor="#FF99CC" BorderColor="White" ForeColor="#FFFBE4" />
                         </td>
                         <td class="imageSlider">
                             <asp:AdRotator ID="AdRotator1" runat="server" AdvertisementFile="~/slider.xml" CssClass="ad-image" />
                         </td>
                         <td class="btnNext">
-                            <asp:Button ID="Button2" runat="server" Text="Button" />
+                            <asp:Button ID="btnNext" runat="server" Text=">" BackColor="#FF99CC" BorderColor="White" ForeColor="#FFFBE4" />
                         </td>
                     </tr>
                 </table>
@@ -109,5 +113,6 @@
             </tr>
          
         </table>
-    </div>
+            <h2>Please drop your command here!</h2><br />
+            <input id="Text1" class="auto-style6" type="text" /></div>
 </asp:Content>
