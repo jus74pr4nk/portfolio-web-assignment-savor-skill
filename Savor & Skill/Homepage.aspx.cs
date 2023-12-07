@@ -13,5 +13,10 @@ namespace Savor___Skill
         {
 
         }
+
+        protected void HomeCat1_Click(object sender, ImageClickEventArgs e)
+        {
+
+        }
     }
 }
