@@ -11,88 +11,88 @@ namespace Savor___Skill
 {
 
 
-    public partial class Categories
+    public partial class bread
     {
 
         /// <summary>
-        /// cake1btn control.
+        /// breadbtn1 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.ImageButton cake1btn;
+        protected global::System.Web.UI.WebControls.ImageButton breadbtn1;
 
         /// <summary>
-        /// cake2btn control.
+        /// breadbtn2 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.ImageButton cake2btn;
+        protected global::System.Web.UI.WebControls.ImageButton breadbtn2;
 
         /// <summary>
-        /// cake3btn control.
+        /// breadbtn3 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.ImageButton cake3btn;
+        protected global::System.Web.UI.WebControls.ImageButton breadbtn3;
 
         /// <summary>
-        /// cakebtn4 control.
+        /// breadbtn4 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.ImageButton cakebtn4;
+        protected global::System.Web.UI.WebControls.ImageButton breadbtn4;
 
         /// <summary>
-        /// cakebtn5 control.
+        /// breadbtn5 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.ImageButton cakebtn5;
+        protected global::System.Web.UI.WebControls.ImageButton breadbtn5;
 
         /// <summary>
-        /// cakebtn6 control.
+        /// breadbtn6 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.ImageButton cakebtn6;
+        protected global::System.Web.UI.WebControls.ImageButton breadbtn6;
 
         /// <summary>
-        /// cakebtn7 control.
+        /// breadbtn7 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.ImageButton cakebtn7;
+        protected global::System.Web.UI.WebControls.ImageButton breadbtn7;
 
         /// <summary>
-        /// cakebtn8 control.
+        /// breadbtn8 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.ImageButton cakebtn8;
+        protected global::System.Web.UI.WebControls.ImageButton breadbtn8;
 
         /// <summary>
-        /// cakebtn9 control.
+        /// breadbtn9 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.ImageButton cakebtn9;
+        protected global::System.Web.UI.WebControls.ImageButton breadbtn9;
     }
 }

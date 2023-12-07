@@ -68,12 +68,16 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="AboutUs.aspx" />
-    <Content Include="Categories.aspx" />
+    <Content Include="Bread.aspx" />
+    <Content Include="Cake.aspx" />
+    <Content Include="Cookie.aspx" />
     <Content Include="Course.aspx" />
+    <Content Include="Dessert.aspx" />
     <Content Include="Feedback.aspx" />
     <Content Include="Homepage.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="LoginUser.aspx" />
+    <Content Include="Maindish.aspx" />
     <Content Include="recipe\Bread\Bread recipe.txt" />
     <Content Include="recipe\Bread\bread1.jpg" />
     <Content Include="recipe\Bread\bread10.jpg" />
@@ -152,12 +156,26 @@
     <Compile Include="AboutUs.aspx.designer.cs">
       <DependentUpon>AboutUs.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Categories.aspx.cs">
-      <DependentUpon>Categories.aspx</DependentUpon>
+    <Compile Include="Bread.aspx.cs">
+      <DependentUpon>Bread.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Categories.aspx.designer.cs">
-      <DependentUpon>Categories.aspx</DependentUpon>
+    <Compile Include="Bread.aspx.designer.cs">
+      <DependentUpon>Bread.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Cake.aspx.cs">
+      <DependentUpon>Cake.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cake.aspx.designer.cs">
+      <DependentUpon>Cake.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Cookie.aspx.cs">
+      <DependentUpon>Cookie.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cookie.aspx.designer.cs">
+      <DependentUpon>Cookie.aspx</DependentUpon>
     </Compile>
     <Compile Include="Course.aspx.cs">
       <DependentUpon>Course.aspx</DependentUpon>
@@ -165,6 +183,13 @@
     </Compile>
     <Compile Include="Course.aspx.designer.cs">
       <DependentUpon>Course.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Dessert.aspx.cs">
+      <DependentUpon>Dessert.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Dessert.aspx.designer.cs">
+      <DependentUpon>Dessert.aspx</DependentUpon>
     </Compile>
     <Compile Include="Feedback.aspx.cs">
       <DependentUpon>Feedback.aspx</DependentUpon>
@@ -200,6 +225,13 @@
     </Compile>
     <Compile Include="Main.Master.designer.cs">
       <DependentUpon>Main.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Maindish.aspx.cs">
+      <DependentUpon>Maindish.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Maindish.aspx.designer.cs">
+      <DependentUpon>Maindish.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>

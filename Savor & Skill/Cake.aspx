@@ -1,14 +1,14 @@
-﻿<%@ Page Language="C#" MasterPageFile="~/Main.Master" AutoEventWireup="true" CodeBehind="Categories.aspx.cs" Inherits="Savor___Skill.Categories" %>
+﻿<%@ Page Language="C#" MasterPageFile="~/Main.Master" AutoEventWireup="true" CodeBehind="Cake.aspx.cs" Inherits="Savor___Skill.Categories" %>
 
  <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder2" runat="server">
      <table style="width:100%;">
          <tr>
              <td class="auto-style17">
-                 <asp:ImageButton ID="cake1btn" runat="server" ImageUrl="recipe/cake/cake1.jpg" OnMouseOver="this.src='recipe/cake/cake1.jpg'" OnMouseOut="this.src='recipe/cake/cake1.jpg'"  CssClass="auto-style6" Height="210px" Width="291px"/></td>               
+                 <asp:ImageButton ID="cakebtn1" runat="server" ImageUrl="recipe/cake/cake1.jpg" OnMouseOver="this.src='recipe/cake/cake1.jpg'" OnMouseOut="this.src='recipe/cake/cake1.jpg'"  CssClass="auto-style6" Height="210px" Width="291px"/></td>               
              <td class="auto-style16">
-                 <asp:ImageButton ID="cake2btn" runat="server" ImageUrl="recipe/cake/cake2.jpg" OnMouseOver="this.src='recipe/cake/cake2.jpg'" OnMouseOut="this.src='recipe/cake/cake2.jpg'"  CssClass="auto-style12" Height="212px" Width="291px"/></td>
+                 <asp:ImageButton ID="cakebtn2" runat="server" ImageUrl="recipe/cake/cake2.jpg" OnMouseOver="this.src='recipe/cake/cake2.jpg'" OnMouseOut="this.src='recipe/cake/cake2.jpg'"  CssClass="auto-style12" Height="212px" Width="291px"/></td>
              <td class="auto-style18">
-                 <asp:ImageButton ID="cake3btn" runat="server" ImageUrl="recipe/cake/cake3.jpg" OnMouseOver="this.src='recipe/cake/cake3.jpg'" OnMouseOut="this.src='recipe/cake/cake3.jpg'"  CssClass="auto-style13" Height="210px" Width="291px"/></td>
+                 <asp:ImageButton ID="cakebtn3" runat="server" ImageUrl="recipe/cake/cake3.jpg" OnMouseOver="this.src='recipe/cake/cake3.jpg'" OnMouseOut="this.src='recipe/cake/cake3.jpg'"  CssClass="auto-style13" Height="210px" Width="291px"/></td>
          </tr>
          <tr>
              <td class="auto-style8">
@@ -69,32 +69,5 @@
             height: 270px;
         }
     </style>
-    <script type="text/javascript">
-        function showCategory(category) {
-            var cakeImages = ['cake1', 'cake2', 'cake3', 'cake4', 'cake5', 'cake6', 'cake7', 'cake8', 'cake9'];
-            var cookieImage = 'cookie1';
-
-            // Hide all cake images
-            for (var i = 0; i < cakeImages.length; i++) {
-                var img = document.getElementById(cakeImages[i] + 'btn');
-                img.style.display = 'none';
-            }
-
-            // Show the selected category images
-            for (var i = 0; i < cakeImages.length; i++) {
-                var img = document.getElementById(cakeImages[i] + 'btn');
-                if (category === 'cake') {
-                    img.style.display = 'block';
-                } else {
-                    img.style.display = 'none';
-                }
-            }
-
-            // Show the cookie image if the category is 'cookie'
-            if (category === 'cookie') {
-                var cookieImg = document.getElementById(cookieImage + 'btn');
-                cookieImg.style.display = 'block';
-            }
-        }
-    </script>
+        
 </asp:Content>
