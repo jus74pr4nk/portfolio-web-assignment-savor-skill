@@ -143,7 +143,6 @@
     <Content Include="recipe\main dish\mainDish4.jpg" />
     <Content Include="recipe\main dish\mainDish5.jpg" />
     <Content Include="recipe\main dish\mainDish6.jpg" />
-<<<<<<< HEAD
     <Content Include="recipe\SideDish\SideDish recipe.txt" />
     <Content Include="recipe\SideDish\SideDish1.jpg" />
     <Content Include="recipe\SideDish\SideDish2.jpg" />
@@ -154,12 +153,10 @@
     <Content Include="recipe\SideDish\SideDish7.jpg" />
     <Content Include="recipe\SideDish\SideDish8.jpg" />
     <Content Include="recipe\SideDish\SideDish9.jpg" />
-=======
     <Content Include="recipe\main dish\mainDish7.jpg" />
     <Content Include="recipe\main dish\mainDish8.jpg" />
     <Content Include="recipe\main dish\mainDish9.jpg" />
     <Content Include="Register.aspx" />
->>>>>>> Master Page bug fixed.
     <Content Include="slider.xml" />
     <Content Include="Web.config" />
   </ItemGroup>
