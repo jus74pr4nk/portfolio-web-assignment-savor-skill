@@ -1,6 +1,6 @@
 ﻿<%@ Page Language="C#" MasterPageFile="~/Main.Master" AutoEventWireup="true" CodeBehind="Cake.aspx.cs" Inherits="Savor___Skill.Categories" %>
 
- <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder2" runat="server">
+ <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
      <table style="width:100%;">
          <tr>
              <td class="auto-style17">
