@@ -117,7 +117,6 @@
     
     <form id="form1" runat="server">
         <div >
-             <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
                 <table style="width: 100%;">
                     <tr>
                         <td class="backGround" colspan="3" style="text-align: center">  
@@ -150,9 +149,8 @@
                         </td>
                     </tr>
                 </table>
-            </asp:ContentPlaceHolder>
         </div>
-        <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
         </asp:ContentPlaceHolder>
     </form>
 
