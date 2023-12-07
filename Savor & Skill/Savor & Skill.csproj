@@ -74,6 +74,17 @@
     <Content Include="Homepage.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="LoginUser.aspx" />
+    <Content Include="recipe\Bread\Bread recipe.txt" />
+    <Content Include="recipe\Bread\bread1.jpg" />
+    <Content Include="recipe\Bread\bread10.jpg" />
+    <Content Include="recipe\Bread\bread2.jpg" />
+    <Content Include="recipe\Bread\bread3.jpg" />
+    <Content Include="recipe\Bread\bread4.jpg" />
+    <Content Include="recipe\Bread\bread5.jpg" />
+    <Content Include="recipe\Bread\bread6.jpg" />
+    <Content Include="recipe\Bread\bread7.jpg" />
+    <Content Include="recipe\Bread\bread8.jpg" />
+    <Content Include="recipe\Bread\bread9.jpg" />
     <Content Include="recipe\cake\cake recipe.txt" />
     <Content Include="recipe\cake\cake1.jpg" />
     <Content Include="recipe\cake\cake2.jpg" />
