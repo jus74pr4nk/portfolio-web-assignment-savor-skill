@@ -5,6 +5,7 @@
 
       .ad-container{
           padding-bottom:100px;
+          padding-top:50px;
       }
         
       .ad-image {
@@ -26,7 +27,22 @@
 
     
 
-</style>
+        .btnPrevious {
+            width: 375px;
+            text-align:right;
+        }
+        .btnNext {
+            width: 375px;
+            text-align:left;
+        }
+
+        .imageSlider{
+            width:600px;
+        }
+
+    
+
+    </style>
 
 
 
@@ -34,8 +50,22 @@
     <div class="ad-container">
         <asp:UpdatePanel ID="UpdatePanel1" runat="server">
             <ContentTemplate>
-                <asp:AdRotator ID="AdRotator1" runat="server" AdvertisementFile="~/slider.xml" CssClass="ad-image" />
                 <asp:Timer ID="Timer1" runat="server" Interval="2500"></asp:Timer>
+
+                <table style="width:100%;">
+                    <tr>
+                        <td class="btnPrevious">
+                            <asp:Button ID="Button1" runat="server" Text="Button" />
+                        </td>
+                        <td class="imageSlider">
+                            <asp:AdRotator ID="AdRotator1" runat="server" AdvertisementFile="~/slider.xml" CssClass="ad-image" />
+                        </td>
+                        <td class="btnNext">
+                            <asp:Button ID="Button2" runat="server" Text="Button" />
+                        </td>
+                    </tr>
+                </table>
+
             </ContentTemplate>
         </asp:UpdatePanel>
     </div>
@@ -46,7 +76,7 @@
                 <td>
                     <asp:ImageButton ID="HomeCat1" runat="server" ImageUrl="recipe/HomePageImg/CAKE.jpg"
                         OnMouseOut="this.src='recipe/HomePageImg/CAKE.jpg'"
-                        OnMouseOver="this.src='recipe/HomePageImg/CAKE1.jpg'" CssClass="ImageButtonStyle" />
+                        OnMouseOver="this.src='recipe/HomePageImg/CAKE1.jpg'" CssClass="ImageButtonStyle" OnClick="HomeCat1_Click" />
                 </td>
                 <td>
                     <asp:ImageButton ID="HomeCat2" runat="server" ImageUrl="recipe/HomePageImg/COOKIE.jpg"

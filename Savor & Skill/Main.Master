@@ -24,42 +24,47 @@
             font-family: 'Courier New', monospace;
 
         }
-        .menuList {
+
+        .navbar{
+            position:absolute;
+            right:0;
+        }
+
+        .navbar ul li{
             list-style: none;
-            padding: 0;
-            margin: 0;
-            text-align:right;
-            font-size:x-large;
-        }
-
-        .menuList li {
             display: inline-block;
-            margin-left: 35px;
-            
-           
+            padding-right: 20px;
+            position: relative;
+            margin:0 20px;
         }
 
-        .menuList li a {
+        .navbar ul li a{
+            font-family: sans-serif;
+            color: deeppink;
             text-decoration: none;
-            color: black;  
-            padding: 10px 20px;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-            transition: background-color 0.3s;
-            
+            font-size: 20px;
+        }
+ 
+        .navbar ul li::after{
+            content: '';
+            height: 3px;
+            width: 0;
+            background: #FEB3DD;
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            transition: 0.5s;
         }
 
-        .menuList li a:hover {
-            background-color: deeppink; 
+        .navbar ul li:hover::after{
+            width: 90%;
+    
         }
+
+        
 
         .auto-style2 {
             
-        }
-
-
-        .auto-style3 {
-            width: 550px;
         }
 
 
@@ -131,16 +136,17 @@
                         
                     </tr>
                     <tr>
-                        <td class="auto-style3">&nbsp;</td>
-                        <td class="auto-style2" >
-                            <asp:BulletedList ID="BulletedList1" class="menuList" runat="server" Height="32px" Width="727px" OnClick="BulletedList1_Click1">
-                            <asp:ListItem Text="Categories" Value="Categories.aspx" NavigateUrl="Categories.aspx" Selected="True"></asp:ListItem>
-                            <asp:ListItem Text="Feedback" Value="Feedback.aspx" NavigateUrl="Feedback.aspx" Selected="True"></asp:ListItem>
-                            <asp:ListItem Text="Course" Value="Course.aspx" NavigateUrl="Course.aspx" Selected="True"></asp:ListItem>
-                            <asp:ListItem Text="About Us" Value="AboutUs.aspx" NavigateUrl="AboutUs.aspx" Selected="True"></asp:ListItem>
-    <asp:ListItem Text="Login" Value="Login.aspx" NavigateUrl="Login.aspx" Selected="True"></asp:ListItem>
-</asp:BulletedList>
-
+                        <td>&nbsp;</td>
+                        <td class="navbar" >
+                            <ul>
+                                <li><a href="Categories.aspx">Categories</a></li>
+                                <li><a href="Feedback.aspx">Feedback</a></li>
+                                <li><a href="Course.aspx">Course</a></li>
+                                <li><a href="About Us.aspx">About Us</a></li>
+                                <li><a href="Login.aspx">Login</a></li>
+                            </ul>
+                            
+                            
                         </td>
                     </tr>
                 </table>
