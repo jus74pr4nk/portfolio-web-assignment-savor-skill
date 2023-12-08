@@ -6,20 +6,69 @@
             padding-top:30px;
             padding-bottom:30px;
             text-align:center;       
-            width:411px;
+            width:600px;
             margin-left:auto;
             margin-right:auto;
         }
     </style>
     <div class="registerBox">
         <div _designerregion="0">
+            <table style="color:Red;background-color:#FEB3DC;font-size:100%;width:600px;">
+                <tr>
+    <td align="center" colspan="2" style="color:#663300;background-color:#FFFBE5;border-color:#F1BDD8;border-style:Solid;font-family:Arial Black;font-weight:bold;font-style:normal;">Sign Up for Your New Account</td>
+</tr>
+                <tr>
+    <td align="right" style="color:Red;">
+        <asp:Label ID="NameLabel" runat="server">Name*:</asp:Label>
+    </td>
+    <td>
+        <asp:TextBox ID="txtName" runat="server" BackColor="#FFE4ED" AutoPostBack="True" OnTextChanged="txtName_TextChanged"></asp:TextBox>
+        <asp:RequiredFieldValidator ID="NameRequired" runat="server" ErrorMessage="You must enter a name" ControlToValidate="txtName" ForeColor="Red">*</asp:RequiredFieldValidator>
+    </td>
+</tr>
+<tr>
+    <td align="right" style="color:Red;">
+        <asp:Label ID="DOBLabel" runat="server">Birth Date*:</asp:Label>
+    </td>
+    <td>
+        <asp:Calendar ID="cldDOB" runat="server" OnSelectionChanged="cldDOB_SelectionChanged"></asp:Calendar>
+        <br />
+        <%--<asp:RequiredFieldValidator ID="DOBRequired" runat="server" ErrorMessage="You must enter your birth date" ControlToValidate="cldDOB" ForeColor="Red">*</asp:RequiredFieldValidator>--%>
+        <asp:Label ID="lblDOB" runat="server"></asp:Label>
+    </td>
+</tr>
+<tr>
+    <td align="right" style="color:Red;">
+        <asp:Label ID="AddressLabel" runat="server">Address*:</asp:Label>
+    </td>
+    <td>
+        <asp:TextBox ID="txtAddress" runat="server" BackColor="#FFE4ED" AutoPostBack="True" OnTextChanged="txtAddress_TextChanged"></asp:TextBox>
+        <asp:RequiredFieldValidator ID="AddressRequired" runat="server" ErrorMessage="You must enter your home address" ControlToValidate="txtAddress" ForeColor="Red">*</asp:RequiredFieldValidator>
+    </td>
+</tr>
+<tr>
+    <td align="right" style="color:Red;">
+        <asp:Label ID="ContactLabel" runat="server">Contact Number (0123456789)*:</asp:Label>
+    </td>
+    <td>
+        <asp:TextBox ID="txtContact" runat="server" BackColor="#FFE4ED" AutoPostBack="True"></asp:TextBox>
+        <asp:RequiredFieldValidator ID="ContactRequired" runat="server" ErrorMessage="You must enter your contact number, enter only number" ControlToValidate="txtContact" ForeColor="Red">*</asp:RequiredFieldValidator>
+    </td>
+</tr>
+            </table>
+            </br>
+            <asp:Button ID="btnNext" runat="server" OnClick="btnNext_Click" Text="Next" />
+            </br>
+            </br>
+
+
             <asp:CreateUserWizard ID="CreateUserWizard1" runat="server" ForeColor="Red" BackColor="#FEB3DC" Width="411px" EnableTheming="True" CreateUserButtonText="Register" OnCreatedUser="CreateUserWizard1_CreatedUser">
                 <WizardSteps>
                     <asp:CreateUserWizardStep ID="CreateUserWizardStep1" runat="server">
                         <ContentTemplate>
-                            <table style="color:Red;background-color:#FEB3DC;font-size:100%;width:411px;">
+                            <table style="color:Red;background-color:#FEB3DC;font-size:100%;width:600px;">
                                 <tr>
-                                    <td align="center" colspan="2" style="color:#663300;background-color:#FFFBE5;border-color:#F1BDD8;border-style:Solid;font-family:Arial Black;font-weight:bold;font-style:normal;">Sign Up for Your New Account</td>
+                                    <td align="center" colspan="2" style="color:#663300;background-color:#FFFBE5;border-color:#F1BDD8;border-style:Solid;font-family:Arial Black;font-weight:bold;font-style:normal;">Account Info</td>
                                 </tr>
                                 <tr>
                                     <td align="right">
