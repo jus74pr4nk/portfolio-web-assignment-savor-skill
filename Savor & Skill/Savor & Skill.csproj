@@ -110,6 +110,7 @@
     <Content Include="recipe\cookie\cookie6.jpg" />
     <Content Include="recipe\cookie\cookie7.jpg" />
     <Content Include="recipe\cookie\cookie8.jpg" />
+    <Content Include="recipe\cookie\cookie9.jpg" />
     <Content Include="recipe\dessert\dessert recipe.txt" />
     <Content Include="recipe\dessert\dessert.txt" />
     <Content Include="recipe\dessert\Dessert1.jpg" />
@@ -153,9 +154,6 @@
     <Content Include="recipe\SideDish\SideDish7.jpg" />
     <Content Include="recipe\SideDish\SideDish8.jpg" />
     <Content Include="recipe\SideDish\SideDish9.jpg" />
-    <Content Include="recipe\main dish\mainDish7.jpg" />
-    <Content Include="recipe\main dish\mainDish8.jpg" />
-    <Content Include="recipe\main dish\mainDish9.jpg" />
     <Content Include="Register.aspx" />
     <Content Include="slider.xml" />
     <Content Include="Web.config" />

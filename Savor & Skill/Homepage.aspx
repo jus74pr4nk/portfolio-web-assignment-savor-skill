@@ -20,7 +20,7 @@
             height: 350px; 
             display: block;
             margin: 0 auto;
-            padding-bottom:100px;
+            padding-bottom:10px;
       }    
 
       .btnPrevious {
@@ -37,16 +37,34 @@
 
       }
 
-    
 
-        .auto-style6 {
-            width: 637px;
-            height: 168px;
+      .Catbox h3{
+        flex-basis: 48%;
+        border-radius: 7px;
+        position: relative;
+        text-align: center;
+        color: #FEB3DD;
+
+
+      }
+
+        .Catbox h3::after{
+            content: '';
+            height: 3px;
+            width: 0;
+            background: #FEB3DD;
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            transition: 0.5s;
         }
 
+        .Category h3:hover::after{
+            width: 90%;
     
+        }
 
-    </style>
+        </style>
 
 
 
@@ -80,17 +98,27 @@
                 <td>
                     <asp:ImageButton ID="HomeCat1" runat="server" ImageUrl="recipe/HomePageImg/CAKE.jpg"
                         OnMouseOut="this.src='recipe/HomePageImg/CAKE.jpg'"
-                        OnMouseOver="this.src='recipe/HomePageImg/CAKE1.jpg'" CssClass="ImageButtonStyle" OnClick="HomeCat1_Click" />
+                        OnMouseOver="this.src='recipe/HomePageImg/CAKE1.jpg'" CssClass="ImageButtonStyle" OnClick="HomeCat1_Click"/>
+                    <div class="Catbox">
+                        <h3>CAKE</h3>
+                    </div>
+                    
                 </td>
                 <td>
                     <asp:ImageButton ID="HomeCat2" runat="server" ImageUrl="recipe/HomePageImg/COOKIE.jpg"
                         OnMouseOut="this.src='recipe/HomePageImg/COOKIE.jpg'"
                         OnMouseOver="this.src='recipe/HomePageImg/COOKIE1.jpg'" CssClass="ImageButtonStyle" />
+                    <div class="Catbox">
+                        <h3>COOKIE</h3>
+                    </div>
                 </td>
                 <td>
                     <asp:ImageButton ID="HomeCat3" runat="server" ImageUrl="recipe/HomePageImg/PUFF.jpg"
                         OnMouseOut="this.src='recipe/HomePageImg/PUFF.jpg'"
                         OnMouseOver="this.src='recipe/HomePageImg/PUFF1.jpg'" CssClass="ImageButtonStyle" />
+                    <div class="Catbox">
+                        <h3>DESSERT</h3>
+                    </div>
                 </td>
             </tr>
             <tr>
@@ -98,21 +126,29 @@
                     <asp:ImageButton ID="HomeCat4" runat="server" ImageUrl="recipe/HomePageImg/MAINdish.jpg"
                         OnMouseOut="this.src='recipe/HomePageImg/MAINdish.jpg'"
                         OnMouseOver="this.src='recipe/HomePageImg/MAINdish1.jpg'" CssClass="ImageButtonStyle" />
+                    <div class="Catbox">
+                        <h3>MAIN DISH</h3>
+                    </div>
                 </td>
                 <td>
                     <asp:ImageButton ID="HomeCat5" runat="server" ImageUrl="recipe/HomePageImg/SIDEdish.jpg"
                         OnMouseOut="this.src='recipe/HomePageImg/SIDEdish.jpg'"
                         OnMouseOver="this.src='recipe/HomePageImg/SIDEdish1.jpg'" CssClass="ImageButtonStyle" />
+                    <div class="Catbox">
+                        <h3>SIDE DISH</h3>
+                    </div>
                 </td>
                 <td>
                     <asp:ImageButton ID="HomeCat6" runat="server" ImageUrl="recipe/HomePageImg/BREAD.jpg"
                         OnMouseOut="this.src='recipe/HomePageImg/BREAD.jpg'"
                         OnMouseOver="this.src='recipe/HomePageImg/BREAD1.jpg'" CssClass="ImageButtonStyle" />
-
+                    <div class="Catbox">
+                        <h3>BREAD</h3>
+                    </div>
                 </td>
             </tr>
          
         </table>
-            <h2>Please drop your command here!</h2><br />
-            <input id="Text1" class="auto-style6" type="text" /></div>
+            <br />
+            </div>
 </asp:Content>
