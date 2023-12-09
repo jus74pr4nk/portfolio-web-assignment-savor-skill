@@ -12,24 +12,28 @@ namespace Savor___Skill.CreateAccount
 {
     public partial class CreateAccount : System.Web.UI.Page
     {
-        TextBox name;
-        Calendar DOB;
-        TextBox address;
-        TextBox contact;
+
         protected void Page_Load(object sender, EventArgs e)
         {
             if (PreviousPage != null && PreviousPage.IsCrossPagePostBack)
             {
-                name = PreviousPage.FindControl("txtName") as TextBox;
-                TextBox test = (TextBox)PreviousPage.FindControl("txtName");
-                DOB = PreviousPage.FindControl("cldDOB") as Calendar;
-                address = PreviousPage.FindControl("txtAddress") as TextBox;
-                contact = PreviousPage.FindControl("txtContact") as TextBox;
+                TextBox name = PreviousPage.FindControl("txtName") as TextBox;
+                Calendar DOB = PreviousPage.FindControl("cldDOB") as Calendar;
+                TextBox address = PreviousPage.FindControl("txtAddress") as TextBox;
+                TextBox contact = PreviousPage.FindControl("txtContact") as TextBox;
+                lblUserName.Text = name.Text.Trim();
+                lblDOB.Text = DOB.SelectedDate.ToShortDateString();
+                lblAddress.Text = address.Text.Trim();
+                lblContact.Text = contact.Text.Trim();
             }
         }
 
         protected void CreateUserWizard1_CreatedUser(object sender, EventArgs e)
         {
+            string name = lblUserName.Text;
+            string dateBirth = lblDOB.Text;
+            string userAddress = lblAddress.Text;
+            string userContact = lblContact.Text;
             SqlConnection conn;
             string strCon = ConfigurationManager.ConnectionStrings["SAVORSKILLDB"].ConnectionString;
             //"SAVORSKILLDB";
@@ -47,19 +51,17 @@ namespace Savor___Skill.CreateAccount
             string joinDate = Convert.ToString(sqlCmd.ExecuteScalar());
             DateTime dateTime = Convert.ToDateTime(joinDate);
 
+            int initLesson = 0;
 
-
-
-
-            string strInsert = "INSERT INTO Profile VALUES (" + "'" + userID + "'" + "," +
-                               "'" + name.Text.Trim() + "'" + "," +
-                               "'" + DOB.SelectedDate.ToShortDateString() + "'" + "," +
-                               "'" + dateTime.ToShortDateString() + "'" + "," +
-                                0 + "," +
-                               "'" + address.Text.Trim() + "'" + "," +
-                               "'" + contact.Text.Trim() + "'" + "," +
-                               ");";
+            string strInsert = "INSERT INTO Profile VALUES (@userID, @userName, @DOB, @joinDate, @numOfLesson, @address, @contact);";
             sqlCmd = new SqlCommand(strInsert, conn);
+            sqlCmd.Parameters.AddWithValue("@userID", userID);
+            sqlCmd.Parameters.AddWithValue("@userName", name);
+            sqlCmd.Parameters.AddWithValue("@DOB", Convert.ToDateTime(dateBirth));
+            sqlCmd.Parameters.AddWithValue("@joinDate", dateTime.ToShortDateString());
+            sqlCmd.Parameters.AddWithValue("@numOfLesson", initLesson);
+            sqlCmd.Parameters.AddWithValue("@address", userAddress);
+            sqlCmd.Parameters.AddWithValue("@contact", userContact);
             int result = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
 
             if(result == 1)

@@ -1,15 +1,15 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Drawing;
+using System.Configuration;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Web;
 using System.Web.UI;
-using System.Web.UI.HtmlControls;
 using System.Web.UI.WebControls;
 
-namespace Savor___Skill
+namespace Savor___Skill.CreateAccount
 {
-    public partial class Register : System.Web.UI.Page
+    public partial class userInfo : System.Web.UI.Page
     {
         protected void Page_Load(object sender, EventArgs e)
         {
@@ -26,7 +26,30 @@ namespace Savor___Skill
 
         protected void btnNext_Click(object sender, EventArgs e)
         {
-            
+            //SqlConnection conn;
+            //string strCon = ConfigurationManager.ConnectionStrings["SAVORSKILLDB"].ConnectionString;
+            ////"SAVORSKILLDB";
+            //conn = new SqlConnection(strCon);
+            //conn.Open();
+
+            ////string strRetrieve = "SELECT UserId FROM aspnet_Users WHERE UserName = @UserName;";
+            ////SqlCommand sqlCmd = new SqlCommand(strRetrieve, conn);
+
+            //string strRetrieve = "SELECT COUNT(*) FROM Profile;";
+            //SqlCommand sqlCmd = new SqlCommand(strRetrieve, conn);
+            //int result = Convert.ToInt32(sqlCmd.ExecuteScalar());
+            //int index = result + 1;
+            //int initLesson = 0;
+
+            //string strInsert = "INSERT INTO Profile ([index], custName, custDOB, noLessonReg, custAddress, custContact) VALUES (@index, @userName, @DOB, @numOfLesson, @address, @contact);";
+            //sqlCmd = new SqlCommand(strInsert, conn);
+            //sqlCmd.Parameters.AddWithValue("@index", index);
+            //sqlCmd.Parameters.AddWithValue("@userName", txtName.Text.Trim());
+            //sqlCmd.Parameters.AddWithValue("@DOB", cldDOB.SelectedDate);
+            //sqlCmd.Parameters.AddWithValue("@numOfLesson", initLesson);
+            //sqlCmd.Parameters.AddWithValue("@address", txtAddress.Text.Trim());
+            //sqlCmd.Parameters.AddWithValue("@contact", txtContact.Text.Trim());
+            //int insertNum = Convert.ToInt32(sqlCmd.ExecuteScalar());
         }
 
         protected void txtName_TextChanged(object sender, EventArgs e)

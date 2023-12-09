@@ -17,7 +17,7 @@
      <div class="loginbox">
      <div _designerregion="0">
 
-                     <asp:Login ID="LoginAcc" runat="server" ForeColor="Red" BackColor="#FEB3DC" Height="411px" OnAuthenticate="Login1_Authenticate" Width="411px" EnableTheming="True" PasswordLabelText="Password :   *" UserNameLabelText="Username :  *" RememberMeText=" Remember me next time." CreateUserText="Click here to Register" CreateUserUrl="~/CreateAccount/Register.aspx">
+                     <asp:Login ID="LoginAcc" runat="server" ForeColor="Red" BackColor="#FEB3DC" Height="411px" OnAuthenticate="Login1_Authenticate" Width="411px" EnableTheming="True" PasswordLabelText="Password :   *" UserNameLabelText="Username :  *" RememberMeText=" Remember me next time." CreateUserText="Click here to Register" CreateUserUrl="~/CreateAccount/userInfo.aspx">
                          <CheckBoxStyle BackColor="White" BorderColor="#FFFBE5" BorderStyle="Dotted" ForeColor="HotPink" />
                          <LabelStyle Wrap="True" />
                          <LoginButtonStyle BackColor="HotPink" ForeColor="#FFFBE5" />

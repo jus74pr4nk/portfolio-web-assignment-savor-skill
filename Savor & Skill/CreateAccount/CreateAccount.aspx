@@ -15,6 +15,11 @@
     </style>
 
     <div class="registerBox">
+            <asp:Label ID="lblUserName" runat="server"></asp:Label>
+            <asp:Label ID="lblDOB" runat="server"></asp:Label>
+            <asp:Label ID="lblAddress" runat="server"></asp:Label>
+            <asp:Label ID="lblContact" runat="server"></asp:Label>
+            <br />
             <asp:CreateUserWizard ID="CreateUserWizard1" runat="server" ForeColor="Red" BackColor="#FEB3DC" Width="600px" EnableTheming="True" CreateUserButtonText="Register" OnCreatedUser="CreateUserWizard1_CreatedUser" ContinueDestinationPageUrl="~/Login.aspx">
             <WizardSteps>
                 <asp:CreateUserWizardStep ID="CreateUserWizardStep1" runat="server">
