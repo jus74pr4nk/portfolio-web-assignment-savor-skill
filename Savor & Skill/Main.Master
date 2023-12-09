@@ -141,7 +141,7 @@
                                 <li><a href="Categories.aspx">Categories</a></li>
                                 <li><a href="Feedback.aspx">Feedback</a></li>
                                 <li><a href="Course.aspx">Course</a></li>
-                                <li><a href="About Us.aspx">About Us</a></li>
+                                <li><a href="~/About Us.aspx">About Us</a></li>
                                 <li><a href="Login.aspx">Login</a></li>
                             </ul>
                             
