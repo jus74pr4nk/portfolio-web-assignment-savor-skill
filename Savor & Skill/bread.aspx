@@ -1,79 +1,80 @@
 ﻿<%@ Page Language="C#" MasterPageFile="~/Main.Master" AutoEventWireup="true" CodeBehind="Bread.aspx.cs" Inherits="Savor___Skill.bread" %>
 
- <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+ <asp:content id="content1" contentplaceholderid="contentplaceholder1" runat="server">
      <table style="width:100%;">
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:ImageButton ID="breadbtn1" runat="server" ImageUrl="recipe/Bread/bread1.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                   <asp:imagebutton id="breadbtn1" runat="server" imageurl="recipe/Bread/bread1.jpg" cssclass="auto-style6" height="210px" width="291px" />
                     <div class="image-overlay">
-                     Cake 1
+                     cake 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:ImageButton ID="breadbtn2" runat="server" ImageUrl="recipe/Bread/bread2.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                  <asp:imagebutton id="breadbtn2" runat="server" imageurl="recipe/Bread/bread2.jpg" cssclass="auto-style6" height="210px" width="291px" />
                   <div class="image-overlay">
-                     Cake 2
+                     cake 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="breadbtn3" runat="server" ImageUrl="recipe/Bread/bread3.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:imagebutton id="breadbtn3" runat="server" imageurl="recipe/Bread/bread3.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                     Cake 3
+                     cake 3
                 </div>
              </div></td>
          </tr>
          <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:ImageButton ID="breadbtn4" runat="server" ImageUrl="recipe/Bread/bread4.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:imagebutton id="breadbtn4" runat="server" imageurl="recipe/Bread/bread4.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                      Cake 4
+                      cake 4
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:ImageButton ID="breadbtn5" runat="server" ImageUrl="recipe/Bread/bread5.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:imagebutton id="breadbtn5" runat="server" imageurl="recipe/Bread/bread5.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                      Cake 5
+                      cake 5
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="breadbtn6" runat="server" ImageUrl="recipe/Bread/bread6.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:imagebutton id="breadbtn6" runat="server" imageurl="recipe/Bread/bread6.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                      Cake 6
+                      cake 6
                  </div>
                  </div></td>
          </tr>
           <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:ImageButton ID="breadbtn7" runat="server" ImageUrl="recipe/Bread/bread7.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:imagebutton id="breadbtn7" runat="server" imageurl="recipe/Bread/bread7.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                      Cake 7
+                      cake 7
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:ImageButton ID="breadbtn8" runat="server" ImageUrl="recipe/Bread/bread8.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:imagebutton id="breadbtn8" runat="server" imageurl="recipe/Bread/bread8.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                      Cake 8
+                      cake 8
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="breadbtn9" runat="server" ImageUrl="recipe/Bread/bread9.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:imagebutton id="breadbtn9" runat="server" imageurl="recipe/Bread/bread9.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                      Cake 9
+                      cake 9
                  </div>
                  </div></td>
+              
          </tr>
      </table>
- </asp:Content>
-<asp:Content ID="Content2" runat="server" contentplaceholderid="head">
+ </asp:content>
+<asp:content id="content2" runat="server" contentplaceholderid="head">
     <style type="text/css">
         .auto-style6 {
             margin-left: 97px;
@@ -109,7 +110,7 @@
            left: 20%;
            width: 56.5%;
            height: 40%;
-           color: #FFFBE4; 
+           color: #fffbe4; 
            font-size: 18px;
            font-weight: bold;
            opacity: 0;
@@ -136,8 +137,8 @@
             transition: opacity 0.3s ease;
             padding: 10px;
             text-align: center;
-            line-height: 5; /* Adjust line-height for vertical centering */
+            line-height: 5; /* adjust line-height for vertical centering */
         }
     </style>
         
-</asp:Content>
+</asp:content>

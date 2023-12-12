@@ -5,7 +5,7 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:ImageButton ID="cookiebtn1" runat="server" ImageUrl="recipe/cookie/cookie1.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                   <asp:ImageButton ID="cookiebtn1" runat="server" ImageUrl="recipe/cookie/cookie1.jpg" CssClass="auto-style6" Height="210px" Width="291px" OnClick="cookiebtn1_Click" />
                     <div class="image-overlay">
                      cookie 1
                     </div>
@@ -65,6 +65,16 @@
                  </div></td>
          </tr>
      </table>
+           <!-- Modal Popup for cookie Details -->
+    <div id="cookieDetailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeDetailsModal()">&times;</span>
+            <div id="cookieDetailsContent" runat="server" ClientIDMode="Static">
+              
+            </div>
+        </div>
+    </div>
+
  </asp:Content>
 <asp:Content ID="Content2" runat="server" contentplaceholderid="head">
     <style type="text/css">
@@ -131,6 +141,68 @@
             text-align: center;
             line-height: 5; /* Adjust line-height for vertical centering */
         }
+
+        /* Styles for the Modal Popup */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgb(0,0,0);
+            background-color: rgba(0,0,0,0.7);
+        }
+
+        .modal-content {
+            position: relative;
+            background-color: #fefefe;
+            margin: 15% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%;
+        }
+
+        .close {
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: 10px;
+            font-size: 20px;
+            cursor: pointer;
+        }
     </style>
+
+<script type="text/javascript">
+    // Function to show the Cookie Details Modal
+    function showDetails() {
+        // Get the modal
+        var modal = document.getElementById('cookieDetailsModal');
+
+        // Get the content container
+        var modalContent = document.getElementById('cookieDetailsContent');
+
+        // Display the modal if the content container is found
+        if (modalContent) {
+            modal.style.display = 'block';
+        } else {
+            console.error('cookieDetailsContent not found.');
+        }
+    }
+
+    // Function to close the cookie Details Modal
+    function closeDetailsModal() {
+        // Get the modal
+        var modal = document.getElementById('cookieDetailsModal');
+
+        // Hide the modal
+        modal.style.display = 'none';
+    }
+</script>
+
+
+        
         
 </asp:Content>

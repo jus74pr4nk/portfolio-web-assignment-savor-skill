@@ -155,9 +155,7 @@
     <Content Include="recipe\SideDish\SideDish7.jpg" />
     <Content Include="recipe\SideDish\SideDish8.jpg" />
     <Content Include="recipe\SideDish\SideDish9.jpg" />
-    <Content Include="recipe\main dish\mainDish7.jpg" />
-    <Content Include="recipe\main dish\mainDish8.jpg" />
-    <Content Include="recipe\main dish\mainDish9.jpg" />
+    <Content Include="SideDish.aspx" />
     <Content Include="slider.xml" />
     <Content Include="Web.config" />
   </ItemGroup>
@@ -261,6 +259,13 @@
       <DependentUpon>Maindish.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SideDish.aspx.cs">
+      <DependentUpon>SideDish.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SideDish.aspx.designer.cs">
+      <DependentUpon>SideDish.aspx</DependentUpon>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <Content Include="Main.Master" />
