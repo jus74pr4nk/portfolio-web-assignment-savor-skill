@@ -7,7 +7,7 @@ using System.Web.UI.WebControls;
 
 namespace Savor___Skill
 {
-    public partial class Feedback : System.Web.UI.Page
+    public partial class Payment : System.Web.UI.Page
     {
         protected void Page_Load(object sender, EventArgs e)
         {

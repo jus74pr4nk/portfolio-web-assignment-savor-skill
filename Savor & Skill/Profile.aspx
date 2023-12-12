@@ -74,7 +74,7 @@
             <td class="auto-style6">&nbsp;</td>
             <td class="auto-style7">&nbsp;</td>
             <td>
-                <asp:Button ID="btnEditProfile" runat="server" Text="Edit Profile" />
+                <asp:Button ID="btnEditProfile" runat="server" Text="Edit Profile" OnClick="btnEditProfile_Click" PostBackUrl="~/MyProfile/EditProfile.aspx" />
             </td>
         </tr>
     </table>
