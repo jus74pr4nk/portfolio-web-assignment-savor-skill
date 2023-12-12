@@ -5,21 +5,21 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:imagebutton id="breadbtn1" runat="server" imageurl="recipe/Bread/bread1.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                   <asp:imagebutton id="breadbtn1" runat="server" imageurl="recipe/Bread/bread1.jpg" cssclass="auto-style6" height="270px" width="291px" />
                     <div class="image-overlay">
                      cake 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:imagebutton id="breadbtn2" runat="server" imageurl="recipe/Bread/bread2.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                  <asp:imagebutton id="breadbtn2" runat="server" imageurl="recipe/Bread/bread2.jpg" cssclass="auto-style6" height="270px" width="291px" />
                   <div class="image-overlay">
                      cake 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn3" runat="server" imageurl="recipe/Bread/bread3.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="breadbtn3" runat="server" imageurl="recipe/Bread/bread3.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                      cake 3
                 </div>
@@ -28,7 +28,7 @@
          <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn4" runat="server" imageurl="recipe/Bread/bread4.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="breadbtn4" runat="server" imageurl="recipe/Bread/bread4.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       cake 4
                  </div>
@@ -42,7 +42,7 @@
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn6" runat="server" imageurl="recipe/Bread/bread6.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="breadbtn6" runat="server" imageurl="recipe/Bread/bread6.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       cake 6
                  </div>
@@ -51,21 +51,21 @@
           <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn7" runat="server" imageurl="recipe/Bread/bread7.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="breadbtn7" runat="server" imageurl="recipe/Bread/bread7.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       cake 7
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn8" runat="server" imageurl="recipe/Bread/bread8.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="breadbtn8" runat="server" imageurl="recipe/Bread/bread8.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       cake 8
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn9" runat="server" imageurl="recipe/Bread/bread9.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="breadbtn9" runat="server" imageurl="recipe/Bread/bread9.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       cake 9
                  </div>

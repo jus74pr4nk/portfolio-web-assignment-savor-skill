@@ -130,6 +130,7 @@
     <Content Include="recipe\dessert\Dessert4.jpg" />
     <Content Include="recipe\dessert\Dessert5.jpg" />
     <Content Include="recipe\dessert\Dessert6.jpg" />
+    <Content Include="recipe\HomePageImg\logo.png" />
     <Content Include="recipe\HomePageImg\BREAD.jpg" />
     <Content Include="recipe\HomePageImg\BREAD1.jpg" />
     <Content Include="recipe\HomePageImg\CAKE.jpg" />

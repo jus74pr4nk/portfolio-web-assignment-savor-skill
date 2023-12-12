@@ -8,6 +8,8 @@
     <asp:ContentPlaceHolder ID="head" runat="server">
     </asp:ContentPlaceHolder>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+   
+
     <style type="text/css">
         .pageBackground{
             color:#FFFBE4;
@@ -110,7 +112,12 @@
             width: 535px;
         }
 
-
+        .logo{
+            width: 100px;
+            height: 100px;
+            border-radius:50%;
+            cursor: pointer;
+        }
 
         .auto-style5 {
             width: 633px;
@@ -125,7 +132,9 @@
                 <table style="width: 100%;">
                     <tr>
                         <td class="backGround" colspan="3" style="text-align: center">  
-                            <h1>Savor &amp; Skill</h1>  
+                               
+                            <asp:ImageButton ID="logo" runat="server" PostBackUrl="~/Homepage.aspx" ImageUrl="~/recipe/HomePageImg/logo.png" CssClass="logo" ImageAlign="Left" />
+                               <h1> Savor &amp; Skill</h1>  
                         </td>   
                     </tr>
 
@@ -143,8 +152,7 @@
                         <td>&nbsp;</td>
                         <td class="navbar" >
                             <ul>
-                                <li><a href="Categories.aspx">Categories</a></li>
-                                <li><a href="Course.aspx">Course</a></li>
+                                <li><a href="Homepage.aspx">Categories</a></li>
                                 <li><a href="AboutUs.aspx">About Us</a></li>
                                 <li><a href="Login.aspx">Login</a></li>
                             </ul>
