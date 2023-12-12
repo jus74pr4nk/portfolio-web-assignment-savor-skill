@@ -1,13 +1,13 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Main.Master" AutoEventWireup="true" CodeBehind="EditProfile.aspx.cs" Inherits="Savor___Skill.MyProfile.EditProfile" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
     <style type="text/css">
-        .auto-style6 {
-            width: 459px;
-        }
-        .auto-style7 {
-            width: 33px;
-        }
-    </style>
+    .auto-style6 {
+        width: 459px;
+    }
+    .auto-style7 {
+        width: 33px;
+    }
+</style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
 
