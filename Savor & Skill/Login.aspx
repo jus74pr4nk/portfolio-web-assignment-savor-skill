@@ -15,9 +15,8 @@
          </style>
      
      <div class="loginbox">
-     <div _designerregion="0">
 
-                     <asp:Login ID="LoginAcc" runat="server" ForeColor="Red" BackColor="#FEB3DC" Height="411px" Width="411px" EnableTheming="True" PasswordLabelText="Password :   *" UserNameLabelText="Username :  *" RememberMeText=" Remember me next time." CreateUserText="Click here to Register" CreateUserUrl="~/CreateAccount/userInfo.aspx" DestinationPageUrl="~/AboutUs.aspx">
+                     <asp:Login ID="LoginAcc" runat="server" ForeColor="Red" BackColor="#FEB3DC" Height="411px" Width="411px" EnableTheming="True" PasswordLabelText="Password :   *" UserNameLabelText="Username :  *" RememberMeText=" Remember me next time." CreateUserText="Click here to Register" CreateUserUrl="~/CreateAccount/userInfo.aspx" DestinationPageUrl="~/Profile.aspx">
                          <CheckBoxStyle BackColor="White" BorderColor="#FFFBE5" BorderStyle="Dotted" ForeColor="HotPink" />
                          <LabelStyle Wrap="True" />
                          <LoginButtonStyle BackColor="HotPink" ForeColor="#FFFBE5" />
@@ -29,7 +28,6 @@
                      <asp:Label ID="lblMessage" runat="server"></asp:Label>
 
 
-     </div>
      </div>
      
  </asp:Content>

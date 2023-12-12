@@ -9,6 +9,11 @@
     </asp:ContentPlaceHolder>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
     <style type="text/css">
+        .pageBackground{
+            color:#FFFBE4;
+
+        }
+
         .backGround{
             background-color:hotpink;
             height:100px;
@@ -116,7 +121,7 @@
 <body>
     
     <form id="form1" runat="server">
-        <div >
+        <div class="pageBackground">
                 <table style="width: 100%;">
                     <tr>
                         <td class="backGround" colspan="3" style="text-align: center">  
@@ -139,9 +144,8 @@
                         <td class="navbar" >
                             <ul>
                                 <li><a href="Categories.aspx">Categories</a></li>
-                                <li><a href="Feedback.aspx">Feedback</a></li>
                                 <li><a href="Course.aspx">Course</a></li>
-                                <li><a href="~/About Us.aspx">About Us</a></li>
+                                <li><a href="AboutUs.aspx">About Us</a></li>
                                 <li><a href="Login.aspx">Login</a></li>
                             </ul>
                             
