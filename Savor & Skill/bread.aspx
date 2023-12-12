@@ -5,7 +5,7 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:imagebutton id="breadbtn1" runat="server" imageurl="recipe/Bread/bread1.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                   <asp:imagebutton id="breadbtn1" runat="server" imageurl="recipe/Bread/bread1.jpg" cssclass="auto-style6" height="210px" width="291px" OnClick="breadbtn1_Click" />
                     <div class="image-overlay">
                      cake 1
                     </div>
@@ -73,6 +73,16 @@
               
          </tr>
      </table>
+           <!-- Modal Popup for bread Details -->
+    <div id="breadDetailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeDetailsModal()">&times;</span>
+            <div id="breadDetailsContent" runat="server" ClientIDMode="Static">
+              
+            </div>
+        </div>
+    </div>
+
  </asp:content>
 <asp:content id="content2" runat="server" contentplaceholderid="head">
     <style type="text/css">
@@ -137,8 +147,69 @@
             transition: opacity 0.3s ease;
             padding: 10px;
             text-align: center;
-            line-height: 5; /* adjust line-height for vertical centering */
+            line-height: 5; /* Adjust line-height for vertical centering */
+        }
+
+        /* Styles for the Modal Popup */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgb(0,0,0);
+            background-color: rgba(0,0,0,0.7);
+        }
+
+        .modal-content {
+            position: relative;
+            background-color: #fefefe;
+            margin: 15% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%;
+        }
+
+        .close {
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: 10px;
+            font-size: 20px;
+            cursor: pointer;
         }
     </style>
+
+<script type="text/javascript">
+    // Function to show the bread Details Modal
+    function showDetails() {
+        // Get the modal
+        var modal = document.getElementById('breadDetailsModal');
+
+        // Get the content container
+        var modalContent = document.getElementById('breadDetailsContent');
+
+        // Display the modal if the content container is found
+        if (modalContent) {
+            modal.style.display = 'block';
+        } else {
+            console.error('breadDetailsContent not found.');
+        }
+    }
+
+    // Function to close the bread Details Modal
+    function closeDetailsModal() {
+        // Get the modal
+        var modal = document.getElementById('breadDetailsModal');
+
+        // Hide the modal
+        modal.style.display = 'none';
+    }
+</script>
+
+
         
-</asp:content>
+</asp:Content>
