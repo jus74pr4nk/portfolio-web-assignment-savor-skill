@@ -35,7 +35,7 @@ namespace Savor___Skill.CreateAccount
             string userAddress = lblAddress.Text;
             string userContact = lblContact.Text;
             SqlConnection conn;
-            string strCon = ConfigurationManager.ConnectionStrings["SAVORSKILLDB"].ConnectionString;
+            string strCon = ConfigurationManager.ConnectionStrings["LocalSqlServer"].ConnectionString;
             //"SAVORSKILLDB";
             conn = new SqlConnection(strCon);
             conn.Open();
@@ -72,6 +72,8 @@ namespace Savor___Skill.CreateAccount
             {
                 string fail = "Fail";
             }
+
+            conn.Close();
         }
     }
 }

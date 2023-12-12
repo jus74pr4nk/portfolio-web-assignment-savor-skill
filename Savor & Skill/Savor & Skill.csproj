@@ -68,6 +68,12 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="AboutUs.aspx" />
+    <Content Include="Admin\ManageRole.aspx" />
+    <Content Include="Admin\RoleManagement.aspx" />
+    <Content Include="App_Data\SAVORSKILLDB.mdf" />
+    <Content Include="App_Data\SAVORSKILLDB_log.ldf">
+      <DependentUpon>SAVORSKILLDB.mdf</DependentUpon>
+    </Content>
     <Content Include="Bread.aspx" />
     <Content Include="Cake.aspx" />
     <Content Include="Cookie.aspx" />
@@ -80,6 +86,8 @@
     <Content Include="Login.aspx" />
     <Content Include="LoginUser.aspx" />
     <Content Include="Maindish.aspx" />
+    <Content Include="MyProfile\EditProfile.aspx" />
+    <Content Include="Profile.aspx" />
     <Content Include="recipe\Bread\Bread recipe.txt" />
     <Content Include="recipe\Bread\bread1.jpg" />
     <Content Include="recipe\Bread\bread10.jpg" />
@@ -159,6 +167,8 @@
     <Content Include="recipe\main dish\mainDish8.jpg" />
     <Content Include="recipe\main dish\mainDish9.jpg" />
     <Content Include="slider.xml" />
+    <Content Include="Staff\CourseManagement.aspx" />
+    <Content Include="Staff\FeedbackView.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
@@ -168,6 +178,20 @@
     </Compile>
     <Compile Include="AboutUs.aspx.designer.cs">
       <DependentUpon>AboutUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ManageRole.aspx.cs">
+      <DependentUpon>ManageRole.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ManageRole.aspx.designer.cs">
+      <DependentUpon>ManageRole.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\RoleManagement.aspx.cs">
+      <DependentUpon>RoleManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\RoleManagement.aspx.designer.cs">
+      <DependentUpon>RoleManagement.aspx</DependentUpon>
     </Compile>
     <Compile Include="Bread.aspx.cs">
       <DependentUpon>Bread.aspx</DependentUpon>
@@ -260,11 +284,41 @@
     <Compile Include="Maindish.aspx.designer.cs">
       <DependentUpon>Maindish.aspx</DependentUpon>
     </Compile>
+    <Compile Include="MyProfile\EditProfile.aspx.cs">
+      <DependentUpon>EditProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MyProfile\EditProfile.aspx.designer.cs">
+      <DependentUpon>EditProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Profile.aspx.cs">
+      <DependentUpon>Profile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Profile.aspx.designer.cs">
+      <DependentUpon>Profile.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Staff\CourseManagement.aspx.cs">
+      <DependentUpon>CourseManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Staff\CourseManagement.aspx.designer.cs">
+      <DependentUpon>CourseManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Staff\FeedbackView.aspx.cs">
+      <DependentUpon>FeedbackView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Staff\FeedbackView.aspx.designer.cs">
+      <DependentUpon>FeedbackView.aspx</DependentUpon>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <Content Include="Main.Master" />
+    <Content Include="Admin\Web.config" />
     <None Include="packages.config" />
+    <Content Include="Staff\Web.config" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
@@ -273,6 +327,7 @@
     </None>
     <Content Include="Web.sitemap" />
   </ItemGroup>
+  <ItemGroup />
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
     <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
