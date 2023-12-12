@@ -82,7 +82,6 @@
     <Content Include="CreateAccount\userInfo.aspx" />
     <Content Include="Dessert.aspx" />
     <Content Include="EnrollCourse.aspx" />
-    <Content Include="Feedback.aspx" />
     <Content Include="Homepage.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="LoginUser.aspx" />
@@ -247,13 +246,6 @@
     </Compile>
     <Compile Include="EnrollCourse.aspx.designer.cs">
       <DependentUpon>EnrollCourse.aspx</DependentUpon>
-    </Compile>
-    <Compile Include="Feedback.aspx.cs">
-      <DependentUpon>Feedback.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="Feedback.aspx.designer.cs">
-      <DependentUpon>Feedback.aspx</DependentUpon>
     </Compile>
     <Compile Include="Homepage.aspx.cs">
       <DependentUpon>Homepage.aspx</DependentUpon>
