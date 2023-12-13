@@ -156,7 +156,7 @@
                 <td>
                     <asp:ImageButton ID="HomeCat3" runat="server" ImageUrl="recipe/HomePageImg/PUFF.jpg"
                         OnMouseOut="this.src='recipe/HomePageImg/PUFF.jpg'"
-                        OnMouseOver="this.src='recipe/HomePageImg/PUFF1.jpg'" CssClass="ImageButtonStyle" PostBackUrl="~/Cookie.aspx" />
+                        OnMouseOver="this.src='recipe/HomePageImg/PUFF1.jpg'" CssClass="ImageButtonStyle" PostBackUrl="~/Dessert.aspx" />
 
                 </td>
             </tr>
@@ -164,13 +164,13 @@
                 <td>
                     <asp:ImageButton ID="HomeCat4" runat="server" ImageUrl="recipe/HomePageImg/MAINdish.jpg"
                         OnMouseOut="this.src='recipe/HomePageImg/MAINdish.jpg'"
-                        OnMouseOver="this.src='recipe/HomePageImg/MAINdish1.jpg'" CssClass="ImageButtonStyle" />
+                        OnMouseOver="this.src='recipe/HomePageImg/MAINdish1.jpg'" CssClass="ImageButtonStyle" PostBackUrl="~/Maindish.aspx" />
 
                 </td>
                 <td>
                     <asp:ImageButton ID="HomeCat5" runat="server" ImageUrl="recipe/HomePageImg/SIDEdish.jpg"
                         OnMouseOut="this.src='recipe/HomePageImg/SIDEdish.jpg'"
-                        OnMouseOver="this.src='recipe/HomePageImg/SIDEdish1.jpg'" CssClass="ImageButtonStyle" />
+                        OnMouseOver="this.src='recipe/HomePageImg/SIDEdish1.jpg'" CssClass="ImageButtonStyle" PostBackUrl="~/SideDish.aspx" />
 
                 </td>
                 <td>

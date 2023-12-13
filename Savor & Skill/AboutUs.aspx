@@ -85,7 +85,7 @@
         Ready to get started? Browse our courses and take the first step towards unleashing your culinary creativity!
     </p>
     <p>
-        <asp:Button ID="Button1" runat="server" CssClass="explore-button" OnClick="Button1_Click" Text="Explore Courses" />
+        <asp:Button ID="Button1" runat="server" CssClass="explore-button" OnClick="Button1_Click" Text="Explore Courses" PostBackUrl="~/Homepage.aspx" />
     </p>
         </div>
 </asp:Content>
