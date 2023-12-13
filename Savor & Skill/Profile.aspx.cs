@@ -13,5 +13,10 @@ namespace Savor___Skill
         {
 
         }
+
+        protected void btnEditProfile_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -42,7 +42,7 @@
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="dessertbtn6" runat="server" ImageUrl="recipe/dessert/Dessert6.jpg" CssClass="auto-style6" Height="270pxpx" Width="291px" />
+                 <asp:ImageButton ID="dessertbtn6" runat="server" ImageUrl="recipe/dessert/Dessert6.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
                  <div class="image-overlay">
                       dessert 6
                  </div>

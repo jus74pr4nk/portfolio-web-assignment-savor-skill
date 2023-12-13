@@ -109,6 +109,14 @@
             width: 633px;
         }
 
+        .logo{
+            width: 100px;
+            height: 100px;
+            border-radius:50%;
+            cursor: pointer;
+        }
+
+
     </style>
 </head>
 <body>
@@ -118,17 +126,17 @@
                 <table style="width: 100%;">
                     <tr>
                         <td class="backGround" colspan="3" style="text-align: center">  
-                            <h1>Savor &amp; Skill</h1>  
+                               
+                            <asp:ImageButton ID="logo" runat="server" PostBackUrl="~/Homepage.aspx" ImageUrl="~/recipe/HomePageImg/logo.png" CssClass="logo" ImageAlign="Left" />
+                               <h1> Savor &amp; Skill</h1>  
                         </td>   
                     </tr>
 
                     <tr>
                         <td class="auto-style3">
-                            <asp:Menu ID="Menu1" runat="server" DataSourceID="Home" ></asp:Menu>
-                            </td>
+                            &nbsp;</td>
                         <td class="auto-style2">
-                            <asp:SiteMapDataSource ID="Home" runat="server" />
-                        </td>
+                            &nbsp;</td>
                    
                         
                     </tr>
@@ -136,11 +144,10 @@
                         <td>&nbsp;</td>
                         <td class="navbar" >
                             <ul>
-                                <li><a href="Categories.aspx">Categories</a></li>
-                                <li><a href="Feedback.aspx">Feedback</a></li>
-                                <li><a href="Course.aspx">Course</a></li>
-                                <li><a href="About Us.aspx">About Us</a></li>
-                                <li><a href="Login.aspx">Login</a></li>
+                                <li><a href="Homepage.aspx">Categories</a></li>
+                                <li><a href="AboutUs.aspx">About Us</a></li>
+                                <li>
+                                    <asp:HyperLink ID="login" runat="server" NavigateUrl="~/Profile.aspx">Profile</asp:HyperLink></li>
                             </ul>
                             
                             
