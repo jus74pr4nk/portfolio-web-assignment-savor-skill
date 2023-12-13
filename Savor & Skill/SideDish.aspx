@@ -7,21 +7,21 @@
                 <div class="image-container">
                    <asp:imagebutton id="SideDishbtn1" runat="server" imageurl="recipe/SideDish/SideDish1.jpg" cssclass="auto-style6" height="270px" width="291px" />
                     <div class="image-overlay">
-                     cake 1
+                     SideDish 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
                   <asp:imagebutton id="SideDishbtn2" runat="server" imageurl="recipe/SideDish/SideDish2.jpg" cssclass="auto-style6" height="270px" width="291px" />
                   <div class="image-overlay">
-                     cake 2
+                     SideDish 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
                  <asp:imagebutton id="SideDishbtn3" runat="server" imageurl="recipe/SideDish/SideDish3.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                     cake 3
+                     SideDish 3
                 </div>
              </div></td>
          </tr>
@@ -30,21 +30,21 @@
                  <div class="image-container">
                  <asp:imagebutton id="SideDishbtn4" runat="server" imageurl="recipe/SideDish/SideDish4.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 4
+                      SideDish 4
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
                  <asp:imagebutton id="SideDishbtn5" runat="server" imageurl="recipe/SideDish/SideDish5.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 5
+                      SideDish 5
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
                  <asp:imagebutton id="SideDishbtn6" runat="server" imageurl="recipe/SideDish/SideDish6.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 6
+                      SideDish 6
                  </div>
                  </div></td>
          </tr>
@@ -53,26 +53,36 @@
                  <div class="image-container">
                  <asp:imagebutton id="SideDishbtn7" runat="server" imageurl="recipe/SideDish/SideDish7.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 7
+                      SideDish 7
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
                  <asp:imagebutton id="SideDishbtn8" runat="server" imageurl="recipe/SideDish/SideDish8.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 8
+                      SideDish 8
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
                  <asp:imagebutton id="SideDishbtn9" runat="server" imageurl="recipe/SideDish/SideDish9.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 9
+                      SideDish 9
                  </div>
                  </div></td>
               
          </tr>
      </table>
+                     <!-- Modal Popup for dessert Details -->
+    <div id="SideDishDetailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeDetailsModal()">&times;</span>
+            <div id="SideDishDetailsContent" runat="server" ClientIDMode="Static">
+              
+            </div>
+        </div>
+    </div>
+
  </asp:content>
 <asp:content id="content2" runat="server" contentplaceholderid="head">
     <style type="text/css">
@@ -137,8 +147,69 @@
             transition: opacity 0.3s ease;
             padding: 10px;
             text-align: center;
-            line-height: 5; /* adjust line-height for vertical centering */
+            line-height: 5; /* Adjust line-height for vertical centering */
+        }
+
+        /* Styles for the Modal Popup */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgb(0,0,0);
+            background-color: rgba(0,0,0,0.7);
+        }
+
+        .modal-content {
+            position: relative;
+            background-color: #fefefe;
+            margin: 15% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%;
+        }
+
+        .close {
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: 10px;
+            font-size: 20px;
+            cursor: pointer;
         }
     </style>
+
+<script type="text/javascript">
+    // Function to show the SideDish Details Modal
+    function showDetails() {
+        // Get the modal
+        var modal = document.getElementById('SideDishDetailsModal');
+
+        // Get the content container
+        var modalContent = document.getElementById('SideDishDetailsContent');
+
+        // Display the modal if the content container is found
+        if (modalContent) {
+            modal.style.display = 'block';
+        } else {
+            console.error('SideDishDetailsContent not found.');
+        }
+    }
+
+    // Function to close the SideDish Details Modal
+    function closeDetailsModal() {
+        // Get the modal
+        var modal = document.getElementById('SideDishDetailsModal');
+
+        // Hide the modal
+        modal.style.display = 'none';
+    }
+</script>
+
+
         
-</asp:content>
+</asp:Content>

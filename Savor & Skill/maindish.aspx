@@ -5,23 +5,23 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:imagebutton id="maindishbtn1" runat="server" imageurl="recipe/main dish/mainDish1.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                   <asp:imagebutton id="maindishbtn1" runat="server" imageurl="recipe/main dish/mainDish1.jpg" cssclass="auto-style6" height="210px" width="291px" OnClick="maindishbtn1_Click" />
                     <div class="image-overlay">
-                     cake 1
+                     maindish 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:imagebutton id="maindishbtn2" runat="server" imageurl="recipe/main dish/mainDish2.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                  <asp:imagebutton id="maindishbtn2" runat="server" imageurl="recipe/main dish/mainDish2.jpg" cssclass="auto-style6" height="210px" width="291px" OnClick="maindishbtn2_Click" />
                   <div class="image-overlay">
-                     cake 2
+                     maindish 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
                  <asp:imagebutton id="maindishbtn3" runat="server" imageurl="recipe/main dish/mainDish3.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                     cake 3
+                     maindish 3
                 </div>
              </div></td>
          </tr>
@@ -30,26 +30,38 @@
                  <div class="image-container">
                  <asp:imagebutton id="maindishbtn4" runat="server" imageurl="recipe/main dish/mainDish4.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                      cake 4
+                      maindish 4
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
                  <asp:imagebutton id="maindishbtn5" runat="server" imageurl="recipe/main dish/mainDish5.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                      cake 5
+                      maindish 5
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
                  <asp:imagebutton id="maindishbtn6" runat="server" imageurl="recipe/main dish/mainDish6.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                      cake 6
+                      maindish 6
                  </div>
                  </div></td>
          </tr>
 
      </table>
+                     <!-- Modal Popup for dessert Details -->
+    <div id="maindishDetailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeDetailsModal()">&times;</span>
+            <div id="maindishDetailsContent" runat="server" ClientIDMode="Static">
+              
+            </div>
+        </div>
+    </div>
+
+
+
  </asp:content>
 <asp:content id="content2" runat="server" contentplaceholderid="head">
     <style type="text/css">
@@ -114,8 +126,69 @@
             transition: opacity 0.3s ease;
             padding: 10px;
             text-align: center;
-            line-height: 5; /* adjust line-height for vertical centering */
+            line-height: 5; /* Adjust line-height for vertical centering */
+        }
+
+        /* Styles for the Modal Popup */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgb(0,0,0);
+            background-color: rgba(0,0,0,0.7);
+        }
+
+        .modal-content {
+            position: relative;
+            background-color: #fefefe;
+            margin: 15% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%;
+        }
+
+        .close {
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: 10px;
+            font-size: 20px;
+            cursor: pointer;
         }
     </style>
+
+<script type="text/javascript">
+    // Function to show the maindish Details Modal
+    function showDetails() {
+        // Get the modal
+        var modal = document.getElementById('maindishDetailsModal');
+
+        // Get the content container
+        var modalContent = document.getElementById('maindishDetailsContent');
+
+        // Display the modal if the content container is found
+        if (modalContent) {
+            modal.style.display = 'block';
+        } else {
+            console.error('maindishDetailsContent not found.');
+        }
+    }
+
+    // Function to close the maindish Details Modal
+    function closeDetailsModal() {
+        // Get the modal
+        var modal = document.getElementById('maindishDetailsModal');
+
+        // Hide the modal
+        modal.style.display = 'none';
+    }
+</script>
+
+
         
-</asp:content>
+</asp:Content>

@@ -35,9 +35,9 @@ namespace Savor___Skill
                 "Price: RM250.00" },
             new CakeDetail { Name = "Cake 3",Type = "Cake", Description = "This is a Retro Strawberry Layer Cake <br>" +
                 "Duration: 3 hours<br>" +
-                "Time: 9.00pm - 12.00pm<br>" +
+                "Time: 1.00pm - 4.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 4/3/2024 or 11/3/2024 (MONDAY)<br>" +
+                "Date: 22/1/2024 or 29/1/2024 (MONDAY)<br>" +
                 "Price: RM250.00" },
             new CakeDetail { Name = "Cake 4",Type = "Cake", Description = "This is a Summer square green tea matcha cake<br>" +
                  "Duration: 3 hours<br>" +

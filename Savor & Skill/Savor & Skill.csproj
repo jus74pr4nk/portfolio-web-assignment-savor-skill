@@ -122,7 +122,6 @@
     <Content Include="recipe\cookie\cookie7.jpg" />
     <Content Include="recipe\cookie\cookie8.jpg" />
     <Content Include="recipe\dessert\dessert recipe.txt" />
-    <Content Include="recipe\dessert\dessert.txt" />
     <Content Include="recipe\dessert\Dessert1.jpg" />
     <Content Include="recipe\dessert\Dessert2.1.jpg" />
     <Content Include="recipe\dessert\Dessert2.jpg" />
@@ -165,11 +164,11 @@
     <Content Include="recipe\SideDish\SideDish7.jpg" />
     <Content Include="recipe\SideDish\SideDish8.jpg" />
     <Content Include="recipe\SideDish\SideDish9.jpg" />
-    <Content Include="SideDish.aspx" />
     <Content Include="slider.xml" />
     <Content Include="Staff\CourseManagement.aspx" />
     <Content Include="Staff\FeedbackView.aspx" />
     <Content Include="Web.config" />
+    <Content Include="SideDish.aspx" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AboutUs.aspx.cs">
@@ -319,6 +318,13 @@
     </Compile>
     <Compile Include="Staff\FeedbackView.aspx.designer.cs">
       <DependentUpon>FeedbackView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SideDish.aspx.cs">
+      <DependentUpon>SideDish.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SideDish.aspx.designer.cs">
+      <DependentUpon>SideDish.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
