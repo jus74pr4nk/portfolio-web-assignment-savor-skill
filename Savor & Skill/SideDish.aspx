@@ -5,44 +5,44 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:imagebutton id="SideDishbtn1" runat="server" imageurl="recipe/SideDish/SideDish1.jpg" cssclass="auto-style6" height="210px" width="291px" OnClick="SideDishbtn1_Click1" />
+                   <asp:imagebutton id="SideDishbtn1" runat="server" imageurl="recipe/SideDish/SideDish1.jpg" cssclass="auto-style6" height="270px" width="291px" />
                     <div class="image-overlay">
                      SideDish 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:imagebutton id="SideDishbtn2" runat="server" imageurl="recipe/SideDish/SideDish2.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                  <asp:imagebutton id="SideDishbtn2" runat="server" imageurl="recipe/SideDish/SideDish2.jpg" cssclass="auto-style6" height="270px" width="291px" />
                   <div class="image-overlay">
                      SideDish 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn3" runat="server" imageurl="recipe/SideDish/SideDish3.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn3" runat="server" imageurl="recipe/SideDish/SideDish3.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                      SideDish 3
                 </div>
              </div></td>
          </tr>
          <tr>
-              <td class="auto-style20">
+              <td class="auto-style17">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn4" runat="server" imageurl="recipe/SideDish/SideDish4.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn4" runat="server" imageurl="recipe/SideDish/SideDish4.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       SideDish 4
                  </div>
                  </div></td>               
-              <td class="auto-style20">
+              <td class="auto-style16">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn5" runat="server" imageurl="recipe/SideDish/SideDish5.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn5" runat="server" imageurl="recipe/SideDish/SideDish5.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       SideDish 5
                  </div>
                  </div></td>
-              <td class="auto-style20">
+              <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn6" runat="server" imageurl="recipe/SideDish/SideDish6.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn6" runat="server" imageurl="recipe/SideDish/SideDish6.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       SideDish 6
                  </div>
@@ -51,21 +51,21 @@
           <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn7" runat="server" imageurl="recipe/SideDish/SideDish7.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn7" runat="server" imageurl="recipe/SideDish/SideDish7.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       SideDish 7
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn8" runat="server" imageurl="recipe/SideDish/SideDish8.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn8" runat="server" imageurl="recipe/SideDish/SideDish8.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       SideDish 8
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn9" runat="server" imageurl="recipe/SideDish/SideDish9.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn9" runat="server" imageurl="recipe/SideDish/SideDish9.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       SideDish 9
                  </div>
@@ -73,7 +73,7 @@
               
          </tr>
      </table>
-           <!-- Modal Popup for SideDish Details -->
+                     <!-- Modal Popup for dessert Details -->
     <div id="SideDishDetailsModal" class="modal">
         <div class="modal-content">
             <span class="close" onclick="closeDetailsModal()">&times;</span>
@@ -134,7 +134,22 @@
         .image-container:hover .image-overlay {
             opacity: 1;
         }
-        
+        .auto-style19 {
+            position: absolute;
+            bottom: 400%;
+            left: 20%;
+            width: 56%;
+            height: 40%;
+            color: grey;
+            font-size: 18px;
+            font-weight: bold;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            padding: 10px;
+            text-align: center;
+            line-height: 5; /* Adjust line-height for vertical centering */
+        }
+
         /* Styles for the Modal Popup */
         .modal {
             display: none;
@@ -165,11 +180,6 @@
             padding: 10px;
             font-size: 20px;
             cursor: pointer;
-        }
-        .auto-style20 {
-            
-            width: 512px;
-            height: 336px;
         }
     </style>
 

@@ -5,21 +5,21 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:ImageButton ID="dessertbtn1" runat="server" ImageUrl="recipe/dessert/Dessert1.jpg" CssClass="auto-style6" Height="210px" Width="291px" OnClick="dessertbtn1_Click" />
+                   <asp:ImageButton ID="dessertbtn1" runat="server" ImageUrl="recipe/dessert/Dessert1.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
                     <div class="image-overlay">
                      dessert 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:ImageButton ID="dessertbtn2" runat="server" ImageUrl="recipe/dessert/Dessert2.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                  <asp:ImageButton ID="dessertbtn2" runat="server" ImageUrl="recipe/dessert/Dessert2.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
                   <div class="image-overlay">
                      dessert 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="dessertbtn3" runat="server" ImageUrl="recipe/dessert/Dessert3.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:ImageButton ID="dessertbtn3" runat="server" ImageUrl="recipe/dessert/Dessert3.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
                  <div class="image-overlay">
                      dessert 3
                 </div>
@@ -28,21 +28,21 @@
          <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:ImageButton ID="dessertbtn4" runat="server" ImageUrl="recipe/dessert/Dessert4.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:ImageButton ID="dessertbtn4" runat="server" ImageUrl="recipe/dessert/Dessert4.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
                  <div class="image-overlay">
                       dessert 4
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:ImageButton ID="dessertbtn5" runat="server" ImageUrl="recipe/dessert/Dessert5.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:ImageButton ID="dessertbtn5" runat="server" ImageUrl="recipe/dessert/Dessert5.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
                  <div class="image-overlay">
                       dessert 5
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="dessertbtn6" runat="server" ImageUrl="recipe/dessert/Dessert6.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+                 <asp:ImageButton ID="dessertbtn6" runat="server" ImageUrl="recipe/dessert/Dessert6.jpg" CssClass="auto-style6" Height="270pxpx" Width="291px" />
                  <div class="image-overlay">
                       dessert 6
                  </div>

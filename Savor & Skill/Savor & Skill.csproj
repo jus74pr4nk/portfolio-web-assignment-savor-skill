@@ -82,12 +82,12 @@
     <Content Include="CreateAccount\userInfo.aspx" />
     <Content Include="Dessert.aspx" />
     <Content Include="EnrollCourse.aspx" />
-    <Content Include="Feedback.aspx" />
     <Content Include="Homepage.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="LoginUser.aspx" />
     <Content Include="Maindish.aspx" />
     <Content Include="MyProfile\EditProfile.aspx" />
+    <Content Include="Payment.aspx" />
     <Content Include="Profile.aspx" />
     <Content Include="recipe\Bread\Bread recipe.txt" />
     <Content Include="recipe\Bread\bread1.jpg" />
@@ -129,6 +129,7 @@
     <Content Include="recipe\dessert\Dessert4.jpg" />
     <Content Include="recipe\dessert\Dessert5.jpg" />
     <Content Include="recipe\dessert\Dessert6.jpg" />
+    <Content Include="recipe\HomePageImg\logo.png" />
     <Content Include="recipe\HomePageImg\BREAD.jpg" />
     <Content Include="recipe\HomePageImg\BREAD1.jpg" />
     <Content Include="recipe\HomePageImg\CAKE.jpg" />
@@ -247,13 +248,6 @@
     <Compile Include="EnrollCourse.aspx.designer.cs">
       <DependentUpon>EnrollCourse.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Feedback.aspx.cs">
-      <DependentUpon>Feedback.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="Feedback.aspx.designer.cs">
-      <DependentUpon>Feedback.aspx</DependentUpon>
-    </Compile>
     <Compile Include="Homepage.aspx.cs">
       <DependentUpon>Homepage.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -296,6 +290,13 @@
     <Compile Include="MyProfile\EditProfile.aspx.designer.cs">
       <DependentUpon>EditProfile.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Payment.aspx.cs">
+      <DependentUpon>Payment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Payment.aspx.designer.cs">
+      <DependentUpon>Payment.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Profile.aspx.cs">
       <DependentUpon>Profile.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -329,6 +330,7 @@
   <ItemGroup>
     <Content Include="Main.Master" />
     <Content Include="Admin\Web.config" />
+    <Content Include="MyProfile\Web.config" />
     <None Include="packages.config" />
     <Content Include="Staff\Web.config" />
     <None Include="Web.Debug.config">
