@@ -42,22 +42,13 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.ImageButton logo;
 
         /// <summary>
-        /// Menu1 control.
+        /// login control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Menu Menu1;
-
-        /// <summary>
-        /// Home control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.SiteMapDataSource Home;
+        protected global::System.Web.UI.WebControls.HyperLink login;
 
         /// <summary>
         /// ContentPlaceHolder1 control.

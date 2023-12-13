@@ -140,11 +140,9 @@
 
                     <tr>
                         <td class="auto-style3">
-                            <asp:Menu ID="Menu1" runat="server" DataSourceID="Home" ></asp:Menu>
-                            </td>
+                            &nbsp;</td>
                         <td class="auto-style2">
-                            <asp:SiteMapDataSource ID="Home" runat="server" />
-                        </td>
+                            &nbsp;</td>
                    
                         
                     </tr>
@@ -154,7 +152,8 @@
                             <ul>
                                 <li><a href="Homepage.aspx">Categories</a></li>
                                 <li><a href="AboutUs.aspx">About Us</a></li>
-                                <li><a href="Login.aspx">Login</a></li>
+                                <li>
+                                    <asp:HyperLink ID="login" runat="server" NavigateUrl="~/Profile.aspx">Profile</asp:HyperLink></li>
                             </ul>
                             
                             
