@@ -12,7 +12,7 @@
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:imagebutton id="maindishbtn2" runat="server" imageurl="recipe/main dish/mainDish2.jpg" cssclass="auto-style6" height="210px" width="291px" OnClick="maindishbtn2_Click" />
+                  <asp:imagebutton id="maindishbtn2" runat="server" imageurl="recipe/main dish/mainDish2.jpg" cssclass="auto-style6" height="210px" width="291px" />
                   <div class="image-overlay">
                      maindish 2
                 </div>

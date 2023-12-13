@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.EnterpriseServices.CompensatingResourceManager;
 using System.Linq;
 using System.Web;
 using System.Web.UI;
@@ -21,17 +22,17 @@ namespace Savor___Skill
         //  list of cake details
         private List<CakeDetail> cakeDetails = new List<CakeDetail>
         {
-            new CakeDetail { Name = "Cake 1", Type = "Cake", Description = "This is a mini strawberry towel roll. <br>"  +
+            new CakeDetail { Name = "Cake 1", Type = "Cake", Description = "This is a mini strawberry towel roll. <br>"  + 
                 "Duration: 3 hours<br>" +
                 "Time: 5.00pm - 8.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
                 "Date: 8/1/2024 or 15/1/2024 (MONDAY)<br>" +
-                "Price: RM200.00" },
+                "Price: RM200.00" + "&nbsp&nbsp<button type= button>Click Me!</button> " },
             new CakeDetail { Name = "Cake 2",Type = "Cake", Description = "This is a Oreo Matcha Cheesecake. <br>" +
                 "Duration: 3 hours<br>" +
                 "Time: 9.00pm - 12.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 19/2/2024 or 26/1/2024 (MONDAY)<br>" +
+                "Date: 19/2/2024 or 26/2/2024 (MONDAY)<br>" +
                 "Price: RM250.00" },
             new CakeDetail { Name = "Cake 3",Type = "Cake", Description = "This is a Retro Strawberry Layer Cake <br>" +
                 "Duration: 3 hours<br>" +
