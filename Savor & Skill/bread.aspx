@@ -7,21 +7,21 @@
                 <div class="image-container">
                    <asp:imagebutton id="breadbtn1" runat="server" imageurl="recipe/Bread/bread1.jpg" cssclass="auto-style6" height="270px" width="291px" />
                     <div class="image-overlay">
-                     cake 1
+                     bread 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
                   <asp:imagebutton id="breadbtn2" runat="server" imageurl="recipe/Bread/bread2.jpg" cssclass="auto-style6" height="270px" width="291px" />
                   <div class="image-overlay">
-                     cake 2
+                     bread 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
                  <asp:imagebutton id="breadbtn3" runat="server" imageurl="recipe/Bread/bread3.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                     cake 3
+                     bread 3
                 </div>
              </div></td>
          </tr>
@@ -30,21 +30,21 @@
                  <div class="image-container">
                  <asp:imagebutton id="breadbtn4" runat="server" imageurl="recipe/Bread/bread4.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 4
+                      bread 4
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
                  <asp:imagebutton id="breadbtn5" runat="server" imageurl="recipe/Bread/bread5.jpg" cssclass="auto-style6" height="210px" width="291px" />
                  <div class="image-overlay">
-                      cake 5
+                      bread 5
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
                  <asp:imagebutton id="breadbtn6" runat="server" imageurl="recipe/Bread/bread6.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 6
+                      bread 6
                  </div>
                  </div></td>
          </tr>
@@ -53,21 +53,21 @@
                  <div class="image-container">
                  <asp:imagebutton id="breadbtn7" runat="server" imageurl="recipe/Bread/bread7.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 7
+                      bread 7
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
                  <asp:imagebutton id="breadbtn8" runat="server" imageurl="recipe/Bread/bread8.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 8
+                      bread 8
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
                  <asp:imagebutton id="breadbtn9" runat="server" imageurl="recipe/Bread/bread9.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
-                      cake 9
+                      bread 9
                  </div>
                  </div></td>
               

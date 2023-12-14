@@ -62,7 +62,7 @@ namespace Savor___Skill
                  "Duration: 3 hours<br>" +
                 "Time: 1.00pm - 4.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 19/1/2024 or 26/1/2024 (MONDAY)<br>" +
+                "Date: 19/2/2024 or 26/2/2024 (MONDAY)<br>" +
                 "Price: RM230.00" },
             new CakeDetail { Name = "Cake 8",Type = "Cake", Description = "This is a Sweet and sour blueberry hug rolls<br>" +
                  "Duration: 3 hours<br>" +
@@ -74,7 +74,7 @@ namespace Savor___Skill
                  "Duration: 3 hours<br>" +
                 "Time: 5.00pm - 8.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 19/2/2024 or 24/2/2024 (MONDAY)<br>" +
+                "Date: 19/2/2024 or 26/2/2024 (MONDAY)<br>" +
                 "Price: RM200.00" },
             
             // Add more cake details as needed

@@ -26,18 +26,18 @@ namespace Savor___Skill
                 "Duration: 3 hours<br>" +
                 "Time: 9.00am - 12.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 24/1/2024 or 31/4/2024 (WEDNESDAY)<br>" +
+                "Date: 24/1/2024 or 31/1/2024 (WEDNESDAY)<br>" +
                 "Price: RM200.00" },
             new maindishDetail { Name = "maindish 2",Type = "maindish", Description = "This is a Tomato Rice . <br>" +
                 "Duration: 3 hours<br>" +
                 "Time: 5.00pm - 8.00pm<br>" +
-                "Number of pax: 1 -2 <br>" +
+                "Number of pax: 1 - 2 <br>" +
                 "Date: 10/1/2024 or 17/1/2024 (SATURDAY)<br>" +
                 "Price: RM200.00" },
             new maindishDetail { Name = "maindish 3",Type = "maindish", Description = "This is a Salmon with Lemon <br>" +
                 "Duration: 3 hours<br>" +
-                "Time: 9.00am - 6.00pm<br>" +
-                "Number of pax: 1 <br>" +
+                "Time: 9.00am - 12.00pm<br>" +
+                "Number of pax: 1 - 2 <br>" +
                 "Date: 10/1/2024 or 17/1/2024 (SATURDAY)<br>" +
                 "Price: RM200.00" },
             new maindishDetail { Name = "maindish 4",Type = "maindish", Description = "This is a Korean BuckWHeat Noodles<br>" +

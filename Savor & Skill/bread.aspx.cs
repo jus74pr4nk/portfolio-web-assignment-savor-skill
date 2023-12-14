@@ -32,19 +32,19 @@ namespace Savor___Skill
                 "Duration: 3 hours<br>" +
                 "Time: 1.00pm - 4.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 23/2/2024 or 2/3/2024 (THURDAY)<br>" +
+                "Date: 22/2/2024 or 1/3/2024 (THURDAY)<br>" +
                 "Price: RM250.00" },
             new breadDetail { Name = "bread 3",Type = "bread", Description = "This is a Strawberry Cheese Grain Bread <br>" +
                 "Duration: 3 hours<br>" +
                 "Time: 9.00am - 12.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 23/2/2024 or 2/3/2024 (THURDAY)<br>" +
+                "Date: 22/2/2024 or 1/3/2024 (THURDAY)<br>" +
                 "Price: RM250.00" },
             new breadDetail { Name = "bread 4",Type = "bread", Description = "This is a Roti Boy<br>" +
                 "Duration: 3 hours<br>" +
                 "Time: 5.00pm - 8.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 23/2/2024 or 2/3/2024 (THURDAY)<br>" +
+                "Date: 22/2/2024 or 1/3/2024 (THURDAY)<br>" +
                 "Price: RM250.00" },
             new breadDetail { Name = "bread 5",Type = "bread", Description = "This is a Danish tree ring record bread<br>" +
                 "Duration: 3 hours<br>" +
