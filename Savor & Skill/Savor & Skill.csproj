@@ -167,6 +167,7 @@
     <Content Include="slider.xml" />
     <Content Include="Staff\CourseManagement.aspx" />
     <Content Include="Staff\FeedbackView.aspx" />
+    <Content Include="Staff\ScheduleManagement.aspx" />
     <Content Include="Web.config" />
     <Content Include="SideDish.aspx" />
   </ItemGroup>
@@ -325,6 +326,13 @@
     </Compile>
     <Compile Include="SideDish.aspx.designer.cs">
       <DependentUpon>SideDish.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Staff\ScheduleManagement.aspx.cs">
+      <DependentUpon>ScheduleManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Staff\ScheduleManagement.aspx.designer.cs">
+      <DependentUpon>ScheduleManagement.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
