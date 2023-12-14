@@ -24,13 +24,22 @@ namespace Savor___Skill.Staff
         protected global::System.Web.UI.HtmlControls.HtmlForm form1;
 
         /// <summary>
-        /// DropDownList1 control.
+        /// ddlSelectCourse control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList DropDownList1;
+        protected global::System.Web.UI.WebControls.DropDownList ddlSelectCourse;
+
+        /// <summary>
+        /// RequiredFieldValidator3 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator RequiredFieldValidator3;
 
         /// <summary>
         /// cldDate control.
@@ -42,6 +51,24 @@ namespace Savor___Skill.Staff
         protected global::System.Web.UI.WebControls.Calendar cldDate;
 
         /// <summary>
+        /// lblSelectDate control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblSelectDate;
+
+        /// <summary>
+        /// lblCalendarMsg control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblCalendarMsg;
+
+        /// <summary>
         /// ddlFromHour control.
         /// </summary>
         /// <remarks>
@@ -49,15 +76,6 @@ namespace Savor___Skill.Staff
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.DropDownList ddlFromHour;
-
-        /// <summary>
-        /// ddlFromMinute control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlFromMinute;
 
         /// <summary>
         /// ddlFromAMPM control.
@@ -78,15 +96,6 @@ namespace Savor___Skill.Staff
         protected global::System.Web.UI.WebControls.DropDownList ddlToHour;
 
         /// <summary>
-        /// ddlToMinute control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlToMinute;
-
-        /// <summary>
         /// ddlToAMPM control.
         /// </summary>
         /// <remarks>
@@ -94,6 +103,24 @@ namespace Savor___Skill.Staff
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.DropDownList ddlToAMPM;
+
+        /// <summary>
+        /// lblTimePeriodSelected control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblTimePeriodSelected;
+
+        /// <summary>
+        /// lblTimePeriodErrMsg control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblTimePeriodErrMsg;
 
         /// <summary>
         /// txtTeacher control.
@@ -105,6 +132,15 @@ namespace Savor___Skill.Staff
         protected global::System.Web.UI.WebControls.TextBox txtTeacher;
 
         /// <summary>
+        /// RequiredFieldValidator1 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator RequiredFieldValidator1;
+
+        /// <summary>
         /// txtMaxCust control.
         /// </summary>
         /// <remarks>
@@ -112,6 +148,24 @@ namespace Savor___Skill.Staff
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtMaxCust;
+
+        /// <summary>
+        /// RequiredFieldValidator2 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator RequiredFieldValidator2;
+
+        /// <summary>
+        /// RangeValidator1 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RangeValidator RangeValidator1;
 
         /// <summary>
         /// btnSubmit control.
@@ -132,13 +186,13 @@ namespace Savor___Skill.Staff
         protected global::System.Web.UI.WebControls.Button btnCancel;
 
         /// <summary>
-        /// lblAddCourseMsg control.
+        /// lblAddScheduleMsg control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblAddCourseMsg;
+        protected global::System.Web.UI.WebControls.Label lblAddScheduleMsg;
 
         /// <summary>
         /// sdsCourseList control.

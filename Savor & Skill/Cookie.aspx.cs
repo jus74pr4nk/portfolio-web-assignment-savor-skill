@@ -31,7 +31,7 @@ namespace Savor___Skill
                 "Duration: 3 hours<br>" +
                 "Time: 1.00pm - 4.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 20/2/2024 or 27/1/2024 (TUESDAY)<br>" +
+                "Date: 20/2/2024 or 27/2/2024 (TUESDAY)<br>" +
                 "Price: RM250.00" },
             new cookieDetail { Name = "cookie 3",Type = "cookie", Description = "This is a cartoon margarita cookies <br>" +
                 "Duration: 3 hours<br>" +
@@ -43,17 +43,17 @@ namespace Savor___Skill
                 "Duration: 3 hours<br>" +
                 "Time: 5.00pm - 8.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 9/3/2024 or 16/3/2024 (TUESDAY)<br>" +
+                "Date: 9/1/2024 or 16/1/2024 (TUESDAY)<br>" +
                 "Price: RM250.00" },
             new cookieDetail { Name = "cookie 5",Type = "cookie", Description = "This is a Butter Sandwich Cookies<br>" +
                 "Duration: 3 hours<br>" +
                 "Time: 5.00pm - 8.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 20/1/2024 or 27/1/2024 (TUESDAY)<br>" +
+                "Date: 20/2/2024 or 27/2/2024 (TUESDAY)<br>" +
                 "Price: RM260.00" },
             new cookieDetail { Name = "cookie 6",Type = "cookie", Description = "This is a Soft Lemon Curd Cookies<br>"  +
                 "Duration: 3 hours<br>" +
-                "Time: 1.00pm - 6.00pm<br>" +
+                "Time: 1.00pm - 4.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
                 "Date: 23/1/2024 or 30/1/2024 (TUESDAY)<br>" +
                 "Price: RM260.00" },

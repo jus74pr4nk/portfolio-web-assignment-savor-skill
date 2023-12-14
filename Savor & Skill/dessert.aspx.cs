@@ -25,7 +25,7 @@ namespace Savor___Skill
                 "Duration: 2 hours<br>" +
                 "Time: 10.00am - 12.00pm<br>" +
                 "Number of pax: 1 <br>" +
-                "Date: 25/2/2024 or 4/3/2024 (SATURDAY)<br>" +
+                "Date: 13/1/2024 or 20/1/2024 (SATURDAY)<br>" +
                 "Price: RM150.00" },
             new dessertDetail { Name = "dessert 2",Type = "dessert", Description = "This is a oreo cheese mochi . <br>" +
                 "Duration: 2 hours<br>" +
@@ -37,7 +37,7 @@ namespace Savor___Skill
                 "Duration: 2 hours<br>" +
                 "Time: 4.00pm - 6.00pm<br>" +
                 "Number of pax: 1 <br>" +
-                "Date: 23/2/2024 or 3/2/2024 (SATURDAY)<br>" +
+                "Date: 27/2/2024 or 3/2/2024 (SATURDAY)<br>" +
                 "Price: RM200.00" },
             new dessertDetail { Name = "dessert 4",Type = "dessert", Description = "This is a pumpkin sweet rice pancake<br>" +
                 "Duration: 2 hours<br>" +
@@ -49,13 +49,13 @@ namespace Savor___Skill
                 "Duration: 2 hours<br>" +
                 "Time: 1.00pm - 3.00pm<br>" +
                 "Number of pax: 1 <br>" +
-                "Date: 25/2/2024 or 4/3/2024 (SATURDAY)<br>" +
+                "Date: 13/1/2024 or 20/1/2024 (SATURDAY)<br>" +
                 "Price: RM210.00" },
             new dessertDetail { Name = "dessert 6",Type = "dessert", Description = "This is a cream puff<br>"  +
-                "Duration: 3 hours<br>" +
-                "Time: 5.00pm - 8.00pm<br>" +
+                "Duration: 2 hours<br>" +
+                "Time: 4.00pm - 6.00pm<br>" +
                 "Number of pax: 1 - 2 <br>" +
-                "Date: 25/2/2024 or 4/3/2024 (SATURDAY)<br>" +
+                "Date: 13/1/2024 or 20/1/2024 (SATURDAY)<br>" +
                 "Price: RM210.00" },
             
             // Add more dessert details as needed

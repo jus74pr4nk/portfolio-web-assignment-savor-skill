@@ -25,13 +25,13 @@ namespace Savor___Skill
                 "Duration: 2 hours<br>" +
                 "Time: 10.00am - 12.00pm<br>" +
                 "Number of pax: 1  <br>" +
-                "Date: 24/2/2024 or 3/3/2024 (FRIDAY)<br>" +
+                "Date: 23/2/2024 or 2/3/2024 (FRIDAY)<br>" +
                 "Price: RM200.00" },
             new SideDishDetail { Name = "SideDish 2",Type = "SideDish", Description = "This is a Golden Potato and Shrimp Balls. <br>" +
                 "Duration: 2 hours<br>" +
                 "Time: 4.00pm - 6.00pm<br>" +
                 "Number of pax: 1 <br>" +
-                "Date: 12/2/2024 or 19/1/2024 (FRIDAY)<br>" +
+                "Date: 12/1/2024 or 19/1/2024 (FRIDAY)<br>" +
                 "Price: RM250.00" },
             new SideDishDetail { Name = "SideDish 3",Type = "SideDish", Description = "This is a Crispy fried salmon <br>" +
                 "Duration: 2 hours<br>" +
@@ -43,19 +43,19 @@ namespace Savor___Skill
                  "Duration: 2 hours<br>" +
                 "Time: 10.00pm - 12.00pm<br>" +
                 "Number of pax: 1 <br>" +
-                "Date: 26/1/2024 or 2/2/2024 (FRIDAY)<br>" +
+                "Date: 12/1/2024 or 19/1/2024 (FRIDAY)<br>" +
                 "Price: RM250.00" },
             new SideDishDetail { Name = "SideDish 5",Type = "SideDish", Description = "This is a Egg Golden Ball<br>" +
                 "Duration: 2 hours<br>" +
                 "Time: 1.00pm - 3.00pm<br>" +
                 "Number of pax: 1 <br>" +
-                "Date: 24/2/2024 or 3/3/2024 (FRIDAY)<br>" +
+                "Date: 23/2/2024 or 2/3/2024 (FRIDAY)<br>" +
                 "Price: RM260.00" },
             new SideDishDetail { Name = "SideDish 6",Type = "SideDish", Description = "This is a Crispy sweet potato balls<br>"  +
                 "Duration: 2 hours<br>" +
                 "Time: 4.00pm - 6.00pm<br>" +
                 "Number of pax: 1  <br>" +
-                "Date: 24/2/2024 or 3/3/2024 (FRIDAY)<br>" +
+                "Date: 23/2/2024 or 2/3/2024 (FRIDAY)<br>" +
                 "Price: RM260.00" },
             new SideDishDetail { Name = "SideDish 7",Type = "SideDish", Description = "This is a chess hotdog<br>"  +
                  "Duration: 3 hours<br>" +
@@ -73,7 +73,7 @@ namespace Savor___Skill
                  "Duration: 2 hours<br>" +
                 "Time: 10.00am - 12.00pm<br>" +
                 "Number of pax: 1  <br>" +
-                "Date: 26/1/2024 or 3/2/2024 (FRIDAY)<br>" +
+                "Date: 26/1/2024 or 2/2/2024 (FRIDAY)<br>" +
                 "Price: RM200.00" },
             
             // Add more SideDish details as needed
