@@ -31,8 +31,9 @@
                     <td class="auto-style1">1. Select a Course</td>
                     <td class="auto-style2">:</td>
                     <td>
-                        <asp:DropDownList ID="DropDownList1" runat="server" DataSourceID="sdsCourseList" DataTextField="courseTitle" DataValueField="courseID">
+                        <asp:DropDownList ID="ddlSelectCourse" runat="server" DataSourceID="sdsCourseList" DataTextField="courseTitle" DataValueField="courseID">
                         </asp:DropDownList>
+                        <asp:RequiredFieldValidator ID="RequiredFieldValidator3" runat="server" ControlToValidate="ddlSelectCourse" ErrorMessage="Please select a course" ForeColor="Red" SetFocusOnError="True">*</asp:RequiredFieldValidator>
                     </td>
                 </tr>
                 <tr>
@@ -40,6 +41,9 @@
                     <td class="auto-style2">:</td>
                     <td>
                         <asp:Calendar ID="cldDate" runat="server"></asp:Calendar>
+                        <asp:Label ID="lblSelectDate" runat="server"></asp:Label>
+                        <br />
+                        <asp:Label ID="lblCalendarMsg" runat="server" ForeColor="Red" Text="The selected date cannot larger than today"></asp:Label>
                     </td>
                 </tr>
                 <tr>
@@ -62,69 +66,7 @@
                             <asp:ListItem>12</asp:ListItem>
                         </asp:DropDownList>
 &nbsp;:
-                        <asp:DropDownList ID="ddlFromMinute" runat="server">
-                            <asp:ListItem Selected="True" Value="-">Select Minute</asp:ListItem>
-                            <asp:ListItem>00</asp:ListItem>
-                            <asp:ListItem>01</asp:ListItem>
-                            <asp:ListItem>02</asp:ListItem>
-                            <asp:ListItem>03</asp:ListItem>
-                            <asp:ListItem>04</asp:ListItem>
-                            <asp:ListItem>05</asp:ListItem>
-                            <asp:ListItem>06</asp:ListItem>
-                            <asp:ListItem>07</asp:ListItem>
-                            <asp:ListItem>08</asp:ListItem>
-                            <asp:ListItem>09</asp:ListItem>
-                            <asp:ListItem>10</asp:ListItem>
-                            <asp:ListItem>11</asp:ListItem>
-                            <asp:ListItem>12</asp:ListItem>
-                            <asp:ListItem>13</asp:ListItem>
-                            <asp:ListItem>14</asp:ListItem>
-                            <asp:ListItem>15</asp:ListItem>
-                            <asp:ListItem>16</asp:ListItem>
-                            <asp:ListItem>17</asp:ListItem>
-                            <asp:ListItem>18</asp:ListItem>
-                            <asp:ListItem>19</asp:ListItem>
-                            <asp:ListItem>20</asp:ListItem>
-                            <asp:ListItem>21</asp:ListItem>
-                            <asp:ListItem>22</asp:ListItem>
-                            <asp:ListItem>23</asp:ListItem>
-                            <asp:ListItem>24</asp:ListItem>
-                            <asp:ListItem>25</asp:ListItem>
-                            <asp:ListItem>26</asp:ListItem>
-                            <asp:ListItem>27</asp:ListItem>
-                            <asp:ListItem>28</asp:ListItem>
-                            <asp:ListItem>29</asp:ListItem>
-                            <asp:ListItem>30</asp:ListItem>
-                            <asp:ListItem>31</asp:ListItem>
-                            <asp:ListItem>32</asp:ListItem>
-                            <asp:ListItem>33</asp:ListItem>
-                            <asp:ListItem>34</asp:ListItem>
-                            <asp:ListItem>35</asp:ListItem>
-                            <asp:ListItem>36</asp:ListItem>
-                            <asp:ListItem>37</asp:ListItem>
-                            <asp:ListItem>38</asp:ListItem>
-                            <asp:ListItem>39</asp:ListItem>
-                            <asp:ListItem>40</asp:ListItem>
-                            <asp:ListItem>41</asp:ListItem>
-                            <asp:ListItem>42</asp:ListItem>
-                            <asp:ListItem>43</asp:ListItem>
-                            <asp:ListItem>44</asp:ListItem>
-                            <asp:ListItem>45</asp:ListItem>
-                            <asp:ListItem>46</asp:ListItem>
-                            <asp:ListItem>47</asp:ListItem>
-                            <asp:ListItem>48</asp:ListItem>
-                            <asp:ListItem>49</asp:ListItem>
-                            <asp:ListItem>50</asp:ListItem>
-                            <asp:ListItem>51</asp:ListItem>
-                            <asp:ListItem>52</asp:ListItem>
-                            <asp:ListItem>53</asp:ListItem>
-                            <asp:ListItem>54</asp:ListItem>
-                            <asp:ListItem>55</asp:ListItem>
-                            <asp:ListItem>56</asp:ListItem>
-                            <asp:ListItem>57</asp:ListItem>
-                            <asp:ListItem>58</asp:ListItem>
-                            <asp:ListItem>59</asp:ListItem>
-                        </asp:DropDownList>
+                        00
 &nbsp;<asp:DropDownList ID="ddlFromAMPM" runat="server">
                             <asp:ListItem Selected="True" Value="-">Select AM/PM</asp:ListItem>
                             <asp:ListItem>AM</asp:ListItem>
@@ -152,69 +94,7 @@
                             <asp:ListItem>12</asp:ListItem>
                         </asp:DropDownList>
 &nbsp;:
-                        <asp:DropDownList ID="ddlToMinute" runat="server">
-                            <asp:ListItem Selected="True" Value="-">Select Minute</asp:ListItem>
-                            <asp:ListItem>00</asp:ListItem>
-                            <asp:ListItem>01</asp:ListItem>
-                            <asp:ListItem>02</asp:ListItem>
-                            <asp:ListItem>03</asp:ListItem>
-                            <asp:ListItem>04</asp:ListItem>
-                            <asp:ListItem>05</asp:ListItem>
-                            <asp:ListItem>06</asp:ListItem>
-                            <asp:ListItem>07</asp:ListItem>
-                            <asp:ListItem>08</asp:ListItem>
-                            <asp:ListItem>09</asp:ListItem>
-                            <asp:ListItem>10</asp:ListItem>
-                            <asp:ListItem>11</asp:ListItem>
-                            <asp:ListItem>12</asp:ListItem>
-                            <asp:ListItem>13</asp:ListItem>
-                            <asp:ListItem>14</asp:ListItem>
-                            <asp:ListItem>15</asp:ListItem>
-                            <asp:ListItem>16</asp:ListItem>
-                            <asp:ListItem>17</asp:ListItem>
-                            <asp:ListItem>18</asp:ListItem>
-                            <asp:ListItem>19</asp:ListItem>
-                            <asp:ListItem>20</asp:ListItem>
-                            <asp:ListItem>21</asp:ListItem>
-                            <asp:ListItem>22</asp:ListItem>
-                            <asp:ListItem>23</asp:ListItem>
-                            <asp:ListItem>24</asp:ListItem>
-                            <asp:ListItem>25</asp:ListItem>
-                            <asp:ListItem>26</asp:ListItem>
-                            <asp:ListItem>27</asp:ListItem>
-                            <asp:ListItem>28</asp:ListItem>
-                            <asp:ListItem>29</asp:ListItem>
-                            <asp:ListItem>30</asp:ListItem>
-                            <asp:ListItem>31</asp:ListItem>
-                            <asp:ListItem>32</asp:ListItem>
-                            <asp:ListItem>33</asp:ListItem>
-                            <asp:ListItem>34</asp:ListItem>
-                            <asp:ListItem>35</asp:ListItem>
-                            <asp:ListItem>36</asp:ListItem>
-                            <asp:ListItem>37</asp:ListItem>
-                            <asp:ListItem>38</asp:ListItem>
-                            <asp:ListItem>39</asp:ListItem>
-                            <asp:ListItem>40</asp:ListItem>
-                            <asp:ListItem>41</asp:ListItem>
-                            <asp:ListItem>42</asp:ListItem>
-                            <asp:ListItem>43</asp:ListItem>
-                            <asp:ListItem>44</asp:ListItem>
-                            <asp:ListItem>45</asp:ListItem>
-                            <asp:ListItem>46</asp:ListItem>
-                            <asp:ListItem>47</asp:ListItem>
-                            <asp:ListItem>48</asp:ListItem>
-                            <asp:ListItem>49</asp:ListItem>
-                            <asp:ListItem>50</asp:ListItem>
-                            <asp:ListItem>51</asp:ListItem>
-                            <asp:ListItem>52</asp:ListItem>
-                            <asp:ListItem>53</asp:ListItem>
-                            <asp:ListItem>54</asp:ListItem>
-                            <asp:ListItem>55</asp:ListItem>
-                            <asp:ListItem>56</asp:ListItem>
-                            <asp:ListItem>57</asp:ListItem>
-                            <asp:ListItem>58</asp:ListItem>
-                            <asp:ListItem>59</asp:ListItem>
-                        </asp:DropDownList>
+                        00
 &nbsp;<asp:DropDownList ID="ddlToAMPM" runat="server">
                             <asp:ListItem Selected="True" Value="-">Select AM/PM</asp:ListItem>
                             <asp:ListItem>AM</asp:ListItem>
@@ -223,10 +103,20 @@
                     </td>
                 </tr>
                 <tr>
+                    <td class="auto-style1">&nbsp;</td>
+                    <td class="auto-style2">&nbsp;</td>
+                    <td>
+                        <asp:Label ID="lblTimePeriodSelected" runat="server"></asp:Label>
+                        <br />
+                        <asp:Label ID="lblTimePeriodErrMsg" runat="server" ForeColor="Red"></asp:Label>
+                    </td>
+                </tr>
+                <tr>
                     <td class="auto-style1">4. Course teacher</td>
                     <td class="auto-style2">:</td>
                     <td class="auto-style3">
                         <asp:TextBox ID="txtTeacher" runat="server"></asp:TextBox>
+                        <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="txtTeacher" ErrorMessage="Please enter a name" ForeColor="Red" SetFocusOnError="True">*</asp:RequiredFieldValidator>
                     </td>
                 </tr>
                 <tr>
@@ -234,13 +124,15 @@
                     <td class="auto-style2">:</td>
                     <td class="auto-style3">
                         <asp:TextBox ID="txtMaxCust" runat="server"></asp:TextBox>
+                        <asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" ControlToValidate="txtMaxCust" ErrorMessage="Please enter a number" ForeColor="Red" SetFocusOnError="True">*</asp:RequiredFieldValidator>
+                        <asp:RangeValidator ID="RangeValidator1" runat="server" ControlToValidate="txtMaxCust" ErrorMessage="The number must in range of 10 - 30" ForeColor="Red" MaximumValue="30" MinimumValue="10" SetFocusOnError="True">*</asp:RangeValidator>
                     </td>
                 </tr>
                 <tr>
                     <td class="auto-style1">&nbsp;</td>
                     <td class="auto-style2">&nbsp;</td>
                     <td class="auto-style3">
-                        <asp:Button ID="btnSubmit" runat="server" Text="Submit" />
+                        <asp:Button ID="btnSubmit" runat="server" Text="Submit" OnClick="btnSubmit_Click" />
 &nbsp;&nbsp;
                         <asp:Button ID="btnCancel" runat="server" Text="Cancel" />
                     </td>
@@ -249,7 +141,7 @@
                     <td class="auto-style1">&nbsp;</td>
                     <td class="auto-style2">&nbsp;</td>
                     <td class="auto-style3">
-                        <asp:Label ID="lblAddCourseMsg" runat="server"></asp:Label>
+                        <asp:Label ID="lblAddScheduleMsg" runat="server"></asp:Label>
                     </td>
                 </tr>
             </table>
@@ -268,7 +160,7 @@
             </tr>
             <tr>
                 <td colspan="3">
-                    <asp:GridView ID="gvScheduleList" runat="server" AutoGenerateColumns="False" DataKeyNames="scheduleID" DataSourceID="sdsScheduleList" OnSelectedIndexChanged="GridView1_SelectedIndexChanged">
+                    <asp:GridView ID="gvScheduleList" runat="server" AutoGenerateColumns="False" DataKeyNames="scheduleID" DataSourceID="sdsScheduleList">
                         <Columns>
                             <asp:CommandField ShowDeleteButton="True" ShowSelectButton="True" />
                             <asp:BoundField DataField="scheduleID" HeaderText="scheduleID" ReadOnly="True" SortExpression="scheduleID" />

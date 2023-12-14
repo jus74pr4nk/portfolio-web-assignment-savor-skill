@@ -50,11 +50,7 @@ namespace Savor___Skill.Staff
             {
                 for (int i = 0; i < lastID.Length; i++)
                 {
-                    if (lastID[i] == 'C')
-                    {
-
-                    }
-                    else
+                    if (!(lastID[i] == 'C'))
                     {
                         retrieveNum += lastID[i];
                     }
@@ -100,6 +96,8 @@ namespace Savor___Skill.Staff
             {
                 string msg = "Fail";
             }
+
+            conn.Close();
         }
 
         protected void btnCourseList_Click(object sender, EventArgs e)
