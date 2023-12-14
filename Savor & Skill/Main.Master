@@ -123,6 +123,61 @@
             width: 633px;
         }
 
+        .dropbtn {
+    background-color: #D4B5B0;
+    color: #345C75;
+    padding-left: 25px;
+    padding-right: 30px;
+    font-size: 20px;
+    border: none;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #FFFBE4;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(#fff);
+    z-index: 1;
+  }
+  
+.dropdown-content a {
+    color: #ffffff;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 3px dotted #FF99CC;
+    
+  }
+  
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+  
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+  
+.dropdown:hover .dropbtn {
+    background-color: #D4B5B0;
+    
+}
+
+
+.dropdown-content a:last-child{
+    border-bottom: 3px dotted #FF99CC;
+}
+
+.dropdown-content a:first-child{
+    border-top: 3px dotted #FF99CC;
+}
+
+
     </style>
 </head>
 <body>
@@ -150,7 +205,22 @@
                         <td>&nbsp;</td>
                         <td class="navbar" >
                             <ul>
-                                <li><a href="Homepage.aspx">Categories</a></li>
+                                <li><div class="dropdown">
+    
+                                <a href="Homepage.aspx">Categories</a>
+                                    <div class="dropdown-content">
+                                        <a href="Cake.aspx">CAKE</a>
+                                        <a href="Cookie.aspx">COOKIE</a>
+                                        <a href="Dessert.aspx">DESSERT</a>
+                                        <a href="Maindish.aspx">MAIN DISH</a>
+                                        <a href="SideDish.aspx">SIDE DISH</a>
+                                        <a href="Bread.aspx">BREAD</a>
+
+                                    </div>
+                                </div>
+
+                                </li>
+                                    
                                 <li><a href="AboutUs.aspx">About Us</a></li>
                                 <li>
                                     <asp:HyperLink ID="login" runat="server" NavigateUrl="~/Profile.aspx">Profile</asp:HyperLink></li>
