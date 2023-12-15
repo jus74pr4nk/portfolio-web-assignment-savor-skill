@@ -77,12 +77,63 @@ namespace Savor___Skill.Staff
             }
 
             newID = idStart + num;
-            string strInsert = "INSERT INTO Course VALUES (@courseID, @courseTitle, @courseDescription, @Price, @foodName, @Category, @Ingredient, @Recipe);";
+
+            //Food ID
+            strRetrieve = "SELECT TOP 1 foodID FROM Course ORDER BY foodID DESC;";
+            sqlCmd = new SqlCommand(strRetrieve, conn);
+            string foodLastID = Convert.ToString(sqlCmd.ExecuteScalar());
+
+            string foodIDNum = "";
+            string foodIDStart = "";
+            int foodNum = 0;
+            string foodNewID = "";
+
+            if (foodLastID.Length == 0)
+            {
+                foodIDNum = "0";
+            }
+            else
+            {
+                for (int i = 0; i < foodLastID.Length; i++)
+                {
+                    if (!(foodLastID[i] == 'F'))
+                    {
+                        foodIDNum += foodLastID[i];
+                    }
+                }
+            }
+
+            foodNum = Convert.ToInt32(foodIDNum);
+            foodNum += 1;
+            foodIDNum = Convert.ToString(foodNum);
+            int foodIDLength = foodIDNum.Length;
+
+            if (foodIDLength == 1)
+            {
+                foodIDStart = "F000";
+            }
+            else if (foodIDLength == 2)
+            {
+                foodIDStart = "F00";
+            }
+            else if (foodIDLength == 3)
+            {
+                foodIDStart = "F0";
+            }
+            else
+            {
+                foodIDStart = "F";
+            }
+
+            foodNewID = foodIDStart + foodNum;
+
+            string strInsert = "INSERT INTO Course VALUES (@courseID, @courseTitle, @courseDescription, @Price, @foodID, @foodName, @Category, @Ingredient, @Recipe);";
             sqlCmd = new SqlCommand(strInsert, conn);
             sqlCmd.Parameters.AddWithValue("@courseID", newID);
             sqlCmd.Parameters.AddWithValue("@courseTitle", title);
             sqlCmd.Parameters.AddWithValue("@courseDescription", description);
             sqlCmd.Parameters.AddWithValue("@Price", price);
+            sqlCmd.Parameters.AddWithValue("@foodID", foodNewID);
             sqlCmd.Parameters.AddWithValue("@foodName", foodName);
             sqlCmd.Parameters.AddWithValue("@Category", category);
             sqlCmd.Parameters.AddWithValue("@Ingredient", ingredient);
