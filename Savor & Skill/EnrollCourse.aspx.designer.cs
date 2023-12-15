@@ -15,103 +15,112 @@ namespace Savor___Skill
     {
 
         /// <summary>
-        /// cblDay control.
+        /// cblBreadList control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBoxList cblDay;
+        protected global::System.Web.UI.WebControls.CheckBoxList cblBreadList;
 
         /// <summary>
-        /// lblMonday control.
+        /// sdsBreadSchedule control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblMonday;
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsBreadSchedule;
 
         /// <summary>
-        /// cblMondayCourse control.
+        /// cblCakeList control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBoxList cblMondayCourse;
+        protected global::System.Web.UI.WebControls.CheckBoxList cblCakeList;
 
         /// <summary>
-        /// lblTuesday control.
+        /// sdsCakeSchedule control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblTuesday;
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsCakeSchedule;
 
         /// <summary>
-        /// cblTuesdayCourse control.
+        /// cblCookieList control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBoxList cblTuesdayCourse;
+        protected global::System.Web.UI.WebControls.CheckBoxList cblCookieList;
 
         /// <summary>
-        /// lblWednesday control.
+        /// sdsCookieSchedule control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblWednesday;
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsCookieSchedule;
 
         /// <summary>
-        /// cblWednesdayCourse control.
+        /// cblDessertList control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBoxList cblWednesdayCourse;
+        protected global::System.Web.UI.WebControls.CheckBoxList cblDessertList;
 
         /// <summary>
-        /// lblThursday control.
+        /// sdsDessertSchedule control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblThursday;
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsDessertSchedule;
 
         /// <summary>
-        /// cblThursdayCourse control.
+        /// cblMainDishList control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBoxList cblThursdayCourse;
+        protected global::System.Web.UI.WebControls.CheckBoxList cblMainDishList;
 
         /// <summary>
-        /// lblFriday control.
+        /// sdsMainDishSchedule control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblFriday;
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsMainDishSchedule;
 
         /// <summary>
-        /// cblFridayCourse control.
+        /// cblSideDishList control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBoxList cblFridayCourse;
+        protected global::System.Web.UI.WebControls.CheckBoxList cblSideDishList;
+
+        /// <summary>
+        /// sdsSideDishSchedule control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsSideDishSchedule;
 
         /// <summary>
         /// btnEnroll control.

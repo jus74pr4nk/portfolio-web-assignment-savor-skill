@@ -85,20 +85,24 @@
                     <td class="auto-style2">:</td>
                     <td>
                         <asp:TextBox ID="txtTitle" runat="server"></asp:TextBox>
+                        <asp:RequiredFieldValidator ID="rfvTitle" runat="server" ControlToValidate="txtTitle" ErrorMessage="Please enter a title" ForeColor="Red">*</asp:RequiredFieldValidator>
                     </td>
                 </tr>
                 <tr>
                     <td class="auto-style1">Description</td>
                     <td class="auto-style2">:</td>
                     <td>
-                        <asp:TextBox ID="txtDescription" runat="server"></asp:TextBox>
+                        <asp:TextBox ID="txtDescription" runat="server" TextMode="MultiLine"></asp:TextBox>
+                        <asp:RequiredFieldValidator ID="rfvDescription" runat="server" ControlToValidate="txtDescription" ErrorMessage="Please enter a description" ForeColor="Red">*</asp:RequiredFieldValidator>
                     </td>
                 </tr>
                 <tr>
-                    <td class="auto-style1">Price</td>
+                    <td class="auto-style1">Price (RM)</td>
                     <td class="auto-style2">:</td>
                     <td>
                         <asp:TextBox ID="txtPrice" runat="server"></asp:TextBox>
+                        <asp:RequiredFieldValidator ID="rfvPrice" runat="server" ControlToValidate="txtPrice" ErrorMessage="Please enter a price for this course" ForeColor="Red">*</asp:RequiredFieldValidator>
+                        <asp:RangeValidator ID="RangeValidator1" runat="server" ControlToValidate="txtPrice" ErrorMessage="Please enter a price in range 5.00 - 300.00" ForeColor="Red" MaximumValue="5.00" MinimumValue="300.00">*</asp:RangeValidator>
                     </td>
                 </tr>
                 <tr>
@@ -106,27 +110,48 @@
                     <td class="auto-style2">:</td>
                     <td>
                         <asp:TextBox ID="txtFoodName" runat="server"></asp:TextBox>
+                        <asp:RequiredFieldValidator ID="rfvFoodName" runat="server" ControlToValidate="txtFoodName" ErrorMessage="Please enter a food name" ForeColor="Red">*</asp:RequiredFieldValidator>
                     </td>
                 </tr>
                 <tr>
                     <td class="auto-style1">Category</td>
                     <td class="auto-style2">:</td>
                     <td>
-                        <asp:TextBox ID="txtCategory" runat="server"></asp:TextBox>
+                        <asp:DropDownList ID="ddlCategory" runat="server">
+                            <asp:ListItem Value="-">-- Select a Category --</asp:ListItem>
+                            <asp:ListItem>Bread</asp:ListItem>
+                            <asp:ListItem>Cake</asp:ListItem>
+                            <asp:ListItem>Cookie</asp:ListItem>
+                            <asp:ListItem>Dessert</asp:ListItem>
+                            <asp:ListItem>Main Dish</asp:ListItem>
+                            <asp:ListItem>Side Dish</asp:ListItem>
+                        </asp:DropDownList>
+                        <asp:Label ID="lblCategorySign" runat="server" ForeColor="Red" Text="*"></asp:Label>
                     </td>
                 </tr>
                 <tr>
                     <td class="auto-style1">Ingredient</td>
                     <td class="auto-style2">:</td>
                     <td>
-                        <asp:TextBox ID="txtIngredient" runat="server" Height="130px" Width="1048px"></asp:TextBox>
+                        <asp:TextBox ID="txtIngredient" runat="server" Height="130px" Width="1048px" TextMode="MultiLine"></asp:TextBox>
+                        <asp:RequiredFieldValidator ID="RequiredFieldValidator5" runat="server" ControlToValidate="txtIngredient" ErrorMessage="Please enter the ingredient(s) for the food." ForeColor="Red">*</asp:RequiredFieldValidator>
                     </td>
                 </tr>
                 <tr>
                     <td class="auto-style1">Recipe</td>
                     <td class="auto-style2">:</td>
                     <td>
-                        <asp:TextBox ID="txtRecipe" runat="server" Height="130px" Width="1048px"></asp:TextBox>
+                        <asp:TextBox ID="txtRecipe" runat="server" Height="130px" Width="1048px" TextMode="MultiLine"></asp:TextBox>
+                        <asp:RequiredFieldValidator ID="rfvRecipe" runat="server" ControlToValidate="txtRecipe" ErrorMessage="Please enter the recipe for the food." ForeColor="Red">*</asp:RequiredFieldValidator>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="auto-style1">&nbsp;</td>
+                    <td class="auto-style2">&nbsp;</td>
+                    <td>
+                        <asp:ValidationSummary ID="ValidationSummary1" runat="server" ForeColor="Red" />
+                        <asp:Label ID="lblCategoryErrMsg" runat="server" ForeColor="Red" Text="Please select a valid category."></asp:Label>
+                        <br />
                     </td>
                 </tr>
                 <tr>
@@ -134,6 +159,13 @@
                     <td class="auto-style2">&nbsp;</td>
                     <td>
                         <asp:Button ID="btnAddCourse" runat="server" OnClick="btnAddCourse_Click" Text="Add" />
+                    </td>
+                </tr>
+                <tr>
+                    <td class="auto-style1">&nbsp;</td>
+                    <td class="auto-style2">&nbsp;</td>
+                    <td>
+                        <asp:Label ID="lblAddCourseStatus" runat="server"></asp:Label>
                     </td>
                 </tr>
             </table>
