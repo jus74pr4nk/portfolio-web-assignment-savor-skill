@@ -124,58 +124,58 @@
         }
 
         .dropbtn {
-    background-color: #D4B5B0;
-    color: #345C75;
-    padding-left: 25px;
-    padding-right: 30px;
-    font-size: 20px;
-    border: none;
-}
+            background-color: #D4B5B0;
+            color: #345C75;
+            padding-left: 25px;
+            padding-right: 30px;
+            font-size: 20px;
+            border: none;
+        }
 
-.dropdown {
-    position: relative;
-    display: inline-block;
-  }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
   
-.dropdown-content {
-    display: none;
-    position: absolute;
-    background-color: #FFFBE4;
-    min-width: 160px;
-    box-shadow: 0px 8px 16px 0px rgba(#fff);
-    z-index: 1;
-  }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #FFFBE4;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(#fff);
+            z-index: 1;
+        }
   
-.dropdown-content a {
-    color: #ffffff;
-    padding: 12px 16px;
-    text-decoration: none;
-    display: block;
-    border-bottom: 3px dotted #FF99CC;
+        .dropdown-content a {
+            color: #ffffff;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            border-bottom: 3px dotted #FF99CC;
     
-  }
+        }
   
-.dropdown-content a:hover {
-    background-color: #ddd;
-}
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
   
-.dropdown:hover .dropdown-content {
-    display: block;
-}
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
   
-.dropdown:hover .dropbtn {
-    background-color: #D4B5B0;
+        .dropdown:hover .dropbtn {
+            background-color: #D4B5B0;
     
-}
+        }
 
 
-.dropdown-content a:last-child{
-    border-bottom: 3px dotted #FF99CC;
-}
+        .dropdown-content a:last-child{
+            border-bottom: 3px dotted #FF99CC;
+        }
 
-.dropdown-content a:first-child{
-    border-top: 3px dotted #FF99CC;
-}
+        .dropdown-content a:first-child{
+            border-top: 3px dotted #FF99CC;
+        }
 
 
     </style>

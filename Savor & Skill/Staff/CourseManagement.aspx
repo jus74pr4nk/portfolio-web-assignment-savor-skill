@@ -1,10 +1,7 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="CourseManagement.aspx.cs" Inherits="Savor___Skill.Staff.CourseManagement" %>
+﻿<%@ Page Language="C#" MasterPageFile="~/Admin&Staff.Master" AutoEventWireup="true" CodeBehind="CourseManagement.aspx.cs" Inherits="Savor___Skill.Staff.CourseManagement" %>
 
-<!DOCTYPE html>
 
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head runat="server">
-    <title></title>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
     <style type="text/css">
         .auto-style1 {
             width: 216px;
@@ -13,9 +10,8 @@
             width: 16px;
         }
     </style>
-</head>
-<body>
-    <form id="form1" runat="server">
+
+   
         <div>
             <h4>Course Management</h4>
             <br />
@@ -143,6 +139,4 @@
             </table>
 
         </div>
-    </form>
-</body>
-</html>
+</asp:Content>
