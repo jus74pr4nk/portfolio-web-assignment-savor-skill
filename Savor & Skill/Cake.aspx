@@ -73,6 +73,7 @@
                  </div></td>
          </tr>
      </table>
+     <!-- <asp:SqlDataSource ID="SqlDataSource1" runat="server"></asp:SqlDataSource>  >
       <!-- Modal Popup for Cake Details -->
     <div id="cakeDetailsModal" class="modal">
         <div class="modal-content">
@@ -133,22 +134,7 @@
         .image-container:hover .image-overlay {
             opacity: 1;
         }
-        .auto-style19 {
-            position: absolute;
-            bottom: 400%;
-            left: 20%;
-            width: 56%;
-            height: 40%;
-            color: grey;
-            font-size: 18px;
-            font-weight: bold;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-            padding: 10px;
-            text-align: center;
-            line-height: 5; /* Adjust line-height for vertical centering */
-        }
-
+        
         /* Styles for the Modal Popup */
         .modal {
             display: none;
@@ -180,6 +166,12 @@
             font-size: 20px;
             cursor: pointer;
         }
+
+        .booking_button {
+        position: absolute;
+        bottom: 10px;
+        right: 10px;
+    }
     </style>
 
 <script type="text/javascript">
