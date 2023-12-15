@@ -13,5 +13,25 @@ namespace Savor___Skill
         {
 
         }
+
+        protected void DropDownList1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        protected void txtCardNum_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        protected void txtCardCode_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        protected void txtCardName_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
