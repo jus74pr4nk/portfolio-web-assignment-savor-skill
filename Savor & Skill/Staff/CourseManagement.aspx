@@ -123,14 +123,14 @@
                     <td class="auto-style1">Ingredient</td>
                     <td class="auto-style2">:</td>
                     <td>
-                        <asp:TextBox ID="txtIngredient" runat="server" Height="130px" Width="1048px"></asp:TextBox>
+                        <asp:TextBox ID="txtIngredient" runat="server" Height="130px" Width="1048px" TextMode="MultiLine"></asp:TextBox>
                     </td>
                 </tr>
                 <tr>
                     <td class="auto-style1">Recipe</td>
                     <td class="auto-style2">:</td>
                     <td>
-                        <asp:TextBox ID="txtRecipe" runat="server" Height="130px" Width="1048px"></asp:TextBox>
+                        <asp:TextBox ID="txtRecipe" runat="server" Height="130px" Width="1048px" TextMode="MultiLine"></asp:TextBox>
                     </td>
                 </tr>
                 <tr>
