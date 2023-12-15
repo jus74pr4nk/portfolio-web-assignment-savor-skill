@@ -28,6 +28,7 @@ namespace Savor___Skill
 
         // List to store CakeDetail objects
         private List<CakeDetail> cakeDetails;
+        //Step 1 -> Declare Session Variable
 
         protected void Page_Load(object sender, EventArgs e)
         {
@@ -35,6 +36,8 @@ namespace Savor___Skill
             if (!IsPostBack)
             {
                 cakeDetails = GetCakeDetailsFromDatabase();
+                //Step 2 -> Assign the content of cakeDetails into the session variable
+
                 BindCakeDetails();
             }
         }
@@ -68,7 +71,7 @@ namespace Savor___Skill
                                 CakeDetail cakeDetail = new CakeDetail
                                 {
                                     CourseID = reader["courseID"].ToString(),
-                                    Name = reader["foodname"].ToString(),
+                                    Name = reader["foodName"].ToString(),
                                     Description = reader["courseDescription"].ToString(),
                                     Duration = "3 hours", // Assuming a default duration
                                     Date = reader["courseDate"].ToString(),
@@ -156,7 +159,7 @@ namespace Savor___Skill
             string courseID = clickedButton.CommandArgument;
 
             // Ensure cakeDetails is not null
-            if (cakeDetails != null)
+            if (cakeDetails.Count != 0)
             {
                 // Find the corresponding cake details using LINQ
                 CakeDetail selectedCake = cakeDetails.Find(cake => cake.CourseID == courseID);
