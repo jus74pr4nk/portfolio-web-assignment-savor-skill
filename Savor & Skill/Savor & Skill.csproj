@@ -84,10 +84,6 @@
     <Content Include="Admin\ManageRole.aspx" />
     <Content Include="Admin\RoleManagement.aspx" />
     <Content Include="Admin\StaffFeatures.aspx" />
-    <Content Include="App_Data\SAVORSKILLDB.mdf" />
-    <Content Include="App_Data\SAVORSKILLDB_log.ldf">
-      <DependentUpon>SAVORSKILLDB.mdf</DependentUpon>
-    </Content>
     <Content Include="Bread.aspx" />
     <Content Include="Cake.aspx" />
     <Content Include="Cookie.aspx" />
@@ -400,7 +396,9 @@
     </None>
     <Content Include="Web.sitemap" />
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+  </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
     <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
