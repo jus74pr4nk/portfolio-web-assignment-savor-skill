@@ -15,8 +15,6 @@ namespace Savor___Skill
             {
                 EnrollCourse enrollCoursePage = PreviousPage as EnrollCourse;
                 CheckBoxList cblBreadList = enrollCoursePage.BreadList;
-
-
                 this.Session.Add("BreadList", cblBreadList.Items);
             }
         }

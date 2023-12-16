@@ -21,6 +21,8 @@ namespace Savor___Skill
                 lblSelectedCourse.Text = (String)this.Session["str"];
                 lblNoOfCourse.Text = string.Empty;
                 lblNoCourseSelected.Visible = false;
+                btnProceed.Enabled = false;
+                lblProceed.Text = string.Empty;
             }
         }
 
@@ -98,6 +100,7 @@ namespace Savor___Skill
 
         private void addCourseText()
         {
+            btnProceed.Enabled = false;
             double total = 0.00f;
             this.Session["str"] = "";
             int j = 0;
@@ -200,19 +203,14 @@ namespace Savor___Skill
             if (noOfCourse < 1)
             {
                 lblNoCourseSelected.Visible = true;
-                btnEnroll.PostBackUrl = "";
+                lblProceed.Text = "Please check again before proceed to payment.";
+                btnProceed.Enabled = false;
             }
             else
             {
-                //Proceed to Payment
-                ErC_cblBreadList = cblBreadList;
-                ErC_cblCakeList = cblCakeList;
-                ErC_cblCookieList = cblCookieList;
-                ErC_cblDessertList = cblDessertList;
-                ErC_cblMainDishList = cblMainDishList;
-                ErC_cblSideDishList = cblSideDishList;
                 lblNoCourseSelected.Visible = false;
-                btnEnroll.PostBackUrl = "~/Payment.aspx";
+                lblProceed.Text = "You can proceed to payment. Welcome! Press the button below.";
+                btnProceed.Enabled = true;
             }
         }
 
@@ -272,6 +270,17 @@ namespace Savor___Skill
                     cblSideDishList.Items[i].Selected = false;
                 }
             }
+        }
+
+        protected void btnProceed_Click(object sender, EventArgs e)
+        {
+            //Purpose Postback to Payment
+            ErC_cblBreadList = cblBreadList;
+            ErC_cblCakeList = cblCakeList;
+            ErC_cblCookieList = cblCookieList;
+            ErC_cblDessertList = cblDessertList;
+            ErC_cblMainDishList = cblMainDishList;
+            ErC_cblSideDishList = cblSideDishList;
         }
     }
 }
