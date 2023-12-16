@@ -65,7 +65,7 @@
                  </div></td>
               <td class="auto-style18">
              <div class="image-container">
-             <asp:ImageButton ID="cookiebtn9" runat="server" ImageUrl="recipe/cookie/cookie9.jpg" CssClass="auto-style6" Height="210px" Width="291px" />
+             <asp:ImageButton ID="cookiebtn9" runat="server" ImageUrl="recipe/cookie/cookie9.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
              <div class="image-overlay">
                       cookie 9
             </div>
@@ -89,6 +89,7 @@
             margin-left: 97px;
             margin-right: 0px;
             margin-top: 25px;
+        
         }
        
         .auto-style16 {
@@ -114,10 +115,12 @@
          }
 
         .image-overlay {
+           margin-left: 97px;
+           margin-right: 0px;
+           margin-top: 25px;
            position: absolute;
-           bottom: 2%;
-           left: 20%;
-           width: 56.5%;
+           bottom: 2%;      
+           width: 270px;
            height: 40%;
            color: #FFFBE4; 
            font-size: 18px;

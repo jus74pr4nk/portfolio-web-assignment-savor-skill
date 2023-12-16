@@ -115,20 +115,22 @@
          }
 
         .image-overlay {
-           position: absolute;
-           bottom: 2%;
-           left: 20%;
-           width: 56.5%;
-           height: 40%;
-           color: #fffbe4; 
-           font-size: 18px;
-           font-weight: bold;
-           opacity: 0;
-           transition: opacity 0.3s ease;
-           background: rgba(255, 179, 217, 0.5); 
-           padding: 10px;
-           text-align: center;
-           line-height: 5; 
+            margin-left: 97px;
+            margin-right: 0px;
+            margin-top: 25px;
+            position: absolute;
+            bottom: 2%;      
+            width: 270px;
+            height: 40%;
+            color: #FFFBE4; 
+            font-size: 18px;
+            font-weight: bold;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            background: rgba(255, 179, 217, 0.5); 
+            padding: 10px;
+            text-align: center;
+            line-height: 5; 
         }
 
         .image-container:hover .image-overlay {
