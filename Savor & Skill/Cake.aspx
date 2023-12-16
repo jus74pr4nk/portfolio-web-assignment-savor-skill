@@ -5,7 +5,7 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:ImageButton ID="cakebtn1" runat="server" ImageUrl="recipe/cake/cake1.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn1_Click" />
+                   <asp:ImageButton ID="cakebtn1" runat="server" ImageUrl="recipe/cake/cake1.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click" />
                     <div class="image-overlay">
                      Cake 1
                     </div>
@@ -13,14 +13,14 @@
                 </td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:ImageButton ID="cakebtn2" runat="server" ImageUrl="recipe/cake/cake2.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                  <asp:ImageButton ID="cakebtn2" runat="server" ImageUrl="recipe/cake/cake2.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click" />
                   <div class="image-overlay">
                      Cake 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="cakebtn3" runat="server" ImageUrl="recipe/cake/cake3.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cakebtn3" runat="server" ImageUrl="recipe/cake/cake3.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click" />
                  <div class="image-overlay">
                      Cake 3
                 </div>
@@ -29,21 +29,21 @@
          <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:ImageButton ID="cakebtn4" runat="server" ImageUrl="recipe/cake/cake4.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cakebtn4" runat="server" ImageUrl="recipe/cake/cake4.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click" />
                  <div class="image-overlay">
                       Cake 4
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:ImageButton ID="cakebtn5" runat="server" ImageUrl="recipe/cake/cake5.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cakebtn5" runat="server" ImageUrl="recipe/cake/cake5.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click"/>
                  <div class="image-overlay">
                       Cake 5
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="cakebtn6" runat="server" ImageUrl="recipe/cake/cake6.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cakebtn6" runat="server" ImageUrl="recipe/cake/cake6.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click"/>
                  <div class="image-overlay">
                       Cake 6
                  </div>
@@ -52,28 +52,28 @@
           <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:ImageButton ID="cakebtn7" runat="server" ImageUrl="recipe/cake/cake7.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cakebtn7" runat="server" ImageUrl="recipe/cake/cake7.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click"/>
                  <div class="image-overlay">
                       Cake 7
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:ImageButton ID="cakebtn8" runat="server" ImageUrl="recipe/cake/cake8.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cakebtn8" runat="server" ImageUrl="recipe/cake/cake8.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click"/>
                  <div class="image-overlay">
                       Cake 8
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="cakebtn9" runat="server" ImageUrl="recipe/cake/cake9.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cakebtn9" runat="server" ImageUrl="recipe/cake/cake9.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click"/>
                  <div class="image-overlay">
                       Cake 9
                  </div>
                  </div></td>
          </tr>
      </table>
-     <!-- <asp:SqlDataSource ID="SqlDataSource1" runat="server"></asp:SqlDataSource>  >
+  
       <!-- Modal Popup for Cake Details -->
     <div id="cakeDetailsModal" class="modal">
         <div class="modal-content">
@@ -115,10 +115,12 @@
          }
 
         .image-overlay {
+           margin-left: 97px;
+           margin-right: 0px;
+           margin-top: 25px;
            position: absolute;
-           bottom: 2%;
-           left: 20%;
-           width: 56.5%;
+           bottom: 2%;      
+           width: 270px;
            height: 40%;
            color: #FFFBE4; 
            font-size: 18px;
@@ -168,10 +170,16 @@
         }
 
         .booking_button {
-        position: absolute;
-        bottom: 10px;
-        right: 10px;
-    }
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 10px; /* Add padding for better visibility */
+    background-color: #4CAF50; /* Add a background color */
+    color: white; /* Set text color to white */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
     </style>
 
 <script type="text/javascript">
@@ -191,6 +199,11 @@
         }
     }
 
+    function redirectToBookingPage() {
+        // Assuming "BookingPage.aspx" is the desired booking page
+        window.location.href = 'EnrollCourse.aspx';
+    }
+
     // Function to close the Cake Details Modal
     function closeDetailsModal() {
         // Get the modal
@@ -200,7 +213,5 @@
         modal.style.display = 'none';
     }
 </script>
-
-
-        
+    
 </asp:Content>

@@ -19,17 +19,18 @@ namespace Savor___Skill
             public string CourseID { get; set; }
             public string Name { get; set; }
             public string Description { get; set; }
-            public string Duration { get; set; }
-            public string Date { get; set; }
+            public List<string> Dates { get; set; } = new List<string>(); 
             public string Time { get; set; }
             public string Teacher { get; set; }
             public decimal Price { get; set; }
+            public CakeDetail()
+            {
+                Dates = new List<string>();
+            }
         }
 
         // List to store CakeDetail objects
         private List<CakeDetail> cakeDetails;
-        //Step 1 -> Declare Session Variable
-
         protected void Page_Load(object sender, EventArgs e)
         {
             // Initialize and bind cake details only on the first page load
@@ -38,10 +39,12 @@ namespace Savor___Skill
                 cakeDetails = GetCakeDetailsFromDatabase();
                 //Step 2 -> Assign the content of cakeDetails into the session variable
 
+                // Store cakeDetails in session
+                Session["CakeDetails"] = cakeDetails;
+
                 BindCakeDetails();
             }
         }
-
         private List<CakeDetail> GetCakeDetailsFromDatabase()
         {
             // Assuming you have a connection string in your web.config
@@ -68,19 +71,42 @@ namespace Savor___Skill
                         {
                             while (reader.Read())
                             {
-                                CakeDetail cakeDetail = new CakeDetail
-                                {
-                                    CourseID = reader["courseID"].ToString(),
-                                    Name = reader["foodName"].ToString(),
-                                    Description = reader["courseDescription"].ToString(),
-                                    Duration = "3 hours", // Assuming a default duration
-                                    Date = reader["courseDate"].ToString(),
-                                    Time = reader["courseTime"].ToString(),
-                                    Teacher = reader["courseTeacher"].ToString(),
-                                    Price = Convert.ToDecimal(reader["coursePrice"])
-                                };
+                                CakeDetail cakeDetail;
 
-                                cakeDetails.Add(cakeDetail);
+                                // Check if the CakeDetail for the current CourseID already exists
+                                if (cakeDetails.Any(c => c.CourseID == reader["courseID"].ToString()))
+                                {
+                                    // If it exists, reuse the existing CakeDetail
+                                    cakeDetail = cakeDetails.First(c => c.CourseID == reader["courseID"].ToString());
+                                }
+                                else
+                                {
+                                    // If it doesn't exist, create a new CakeDetail
+                                    cakeDetail = new CakeDetail
+                                    {
+                                        CourseID = reader["courseID"].ToString(),
+                                        Name = reader["foodName"].ToString(),
+                                        Description = reader["courseDescription"].ToString(),
+                                        Time = reader["courseTime"].ToString(),
+                                        Teacher = reader["courseTeacher"].ToString(),
+                                        Price = Convert.ToDecimal(reader["coursePrice"])
+                                    };
+
+                                    // Add the new CakeDetail to the list
+                                    cakeDetails.Add(cakeDetail);
+                                }
+
+                                // Convert the date to the desired format
+                                DateTime courseDate = Convert.ToDateTime(reader["courseDate"]);
+                                string formattedDate = courseDate.ToString("dd/MM/yyyy");
+
+                                // Add the formatted date to the list
+                                cakeDetail.Dates.Add(formattedDate);
+
+                                // Print debug information
+                                Debug.WriteLine($"Retrieved CourseID from database: {cakeDetail.CourseID}");
+                                Debug.WriteLine($"Formatted Date: {formattedDate}");
+                                Debug.WriteLine($"Dates list count: {cakeDetail.Dates.Count}");
                             }
                         }
                     }
@@ -92,19 +118,19 @@ namespace Savor___Skill
                 System.Diagnostics.Debug.WriteLine($"Error in GetCakeDetailsFromDatabase: {ex.Message}");
             }
 
-            return cakeDetails;  
+            return cakeDetails;
         }
-
-
-
-
+     //   private List<CakeDetail> GetCakeDetailsFromSession()
+    //    {
+            // Retrieve cakeDetails from session
+    //       return Session["CakeDetails"] as List<CakeDetail>;  
+    //    }
         protected void BindCakeDetails()
         {
-          
+
             // Display the cake details in your web form as needed
             DisplayCakeDetails(cakeDetails);
         }
-
         private void DisplayCakeDetails(List<CakeDetail> cakeDetails)
         {
             // Assuming you have ImageButtons with IDs like cakebtn1, cakebtn2, ...
@@ -114,21 +140,33 @@ namespace Savor___Skill
                 string imageButtonID = "cakebtn" + (i + 1).ToString();
 
                 // Find the ImageButton using FindControl
-                ImageButton imageButton = Page.FindControl(imageButtonID) as ImageButton;
-
-                if (imageButton != null)
+                ContentPlaceHolder container = Page.Master.FindControl("ContentPlaceHolder1") as ContentPlaceHolder;
+                if (container != null)
                 {
-                    // Set the command argument to the CourseID
-                    imageButton.CommandArgument = cakeDetails[i].CourseID;
+                    ImageButton imageButton = container.FindControl(imageButtonID) as ImageButton;
 
-                    // Wire up the event handler
-                    imageButton.Click += new ImageClickEventHandler(cakebtn1_Click);
 
-                    Debug.WriteLine($"Database CourseID: {cakeDetails[i].CourseID}, Button CourseID: {imageButton.CommandArgument}");
+                    if (imageButton != null)
+                    {
+                        // Set the command argument to the CourseID
+                        imageButton.CommandArgument = cakeDetails[i].CourseID;
+
+                        // Wire up the event handler
+                        imageButton.Click += new ImageClickEventHandler(cakebtn_Click);
+
+                        Debug.WriteLine($"Database CourseID: {cakeDetails[i].CourseID}, Button CourseID: {imageButton.CommandArgument}");
+                    }
+                    else
+                    {
+                        Debug.WriteLine($"ImageButton with ID {imageButtonID} was not found.");
+                    }
+                }
+                else
+                {
+                    Debug.WriteLine($"Container with ID ContentPlaceHolder1 was not found in the master page.");
                 }
             }
         }
-
 
         private void DisplayCakeDetails(CakeDetail selectedCake)
         {
@@ -136,21 +174,25 @@ namespace Savor___Skill
             Control cakeDetailsContent = Page.Master.FindControl("ContentPlaceHolder1$cakeDetailsContent");
             if (cakeDetailsContent != null && cakeDetailsContent is HtmlGenericControl)
             {
+                // Join the list of dates into a comma-separated string
+                string dates = string.Join(" or ", selectedCake.Dates);
+
                 ((HtmlGenericControl)cakeDetailsContent).InnerHtml =
+                    $"<p>{selectedCake.Name}</p>" +
                     $"<p>{selectedCake.Description}</p>" +
-                    $"<p>Duration: {selectedCake.Duration}</p>" +
-                    $"<p>Date: {selectedCake.Date}</p>" +
+                    $"<p>Dates: {dates}</p>" +  // Display all dates
                     $"<p>Time: {selectedCake.Time}</p>" +
                     $"<p>Teacher: {selectedCake.Teacher}</p>" +
-                    $"<p>Price: {selectedCake.Price}</p>";
-
+                    $"<p>Price: {selectedCake.Price}</p>" + 
+                    $"<button type= 'button' class='booking_button' onclick='redirectToBookingPage()'> Register now</button> ";
             }
 
             // Show the modal
             ScriptManager.RegisterStartupScript(this, GetType(), "ShowDetailsModal", "showDetails();", true);
         }
 
-        protected void cakebtn1_Click(object sender, ImageClickEventArgs e)
+
+        protected void cakebtn_Click(object sender, ImageClickEventArgs e)
         {
             // Get the clicked image button
             ImageButton clickedButton = (ImageButton)sender;
@@ -158,12 +200,19 @@ namespace Savor___Skill
             // Get the CourseID from the command argument
             string courseID = clickedButton.CommandArgument;
 
-            // Ensure cakeDetails is not null
-            if (cakeDetails.Count != 0)
+            // Retrieve cakeDetails from session
+            List<CakeDetail> cakeDetails = Session["CakeDetails"] as List<CakeDetail>;
+
+            if (cakeDetails != null)
             {
+                // Print debug information
+                Debug.WriteLine($"CakeDetails count in session: {cakeDetails.Count}");
+
+                // Print the CourseID being searched
+                Debug.WriteLine($"Searching for CourseID: {courseID}");
+
                 // Find the corresponding cake details using LINQ
                 CakeDetail selectedCake = cakeDetails.Find(cake => cake.CourseID == courseID);
-
 
                 if (selectedCake != null)
                 {
@@ -173,12 +222,19 @@ namespace Savor___Skill
                 else
                 {
                     // Display an alert message using JavaScript
+                    Debug.WriteLine($"Cake not found for CourseID: {courseID}");
+
+                    // Display an alert message using JavaScript
                     ScriptManager.RegisterStartupScript(this, GetType(), "CakeNotFoundAlert", "alert('Cake not found. Please try again.');", true);
                 }
             }
             else
             {
+                // Debug statement to check if cakeDetails is null
+                Debug.WriteLine("CakeDetails is null in session");
+
                 // Handle the case where cakeDetails is null
+                // (e.g., display an error message or take appropriate action)
                 ScriptManager.RegisterStartupScript(this, GetType(), "CakeNotFoundAlert", "alert('Cake not found.');", true);
             }
         }

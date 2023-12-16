@@ -93,10 +93,12 @@
          }
 
         .image-overlay {
+           margin-left: 97px;
+           margin-right: 0px;
+           margin-top: 25px;
            position: absolute;
-           bottom: 2%;
-           left: 20%;
-           width: 56.5%;
+           bottom: 2%;      
+           width: 270px;
            height: 40%;
            color: #FFFBE4; 
            font-size: 18px;

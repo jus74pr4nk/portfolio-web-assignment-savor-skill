@@ -4,7 +4,13 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 
-        <style type="text/css">
+        
+
+<head runat="server">
+    <title></title>
+</head>
+<body>
+            <style type="text/css">
     body {
         display: flex;
         align-items: center;
@@ -51,11 +57,6 @@
         font-weight: bold;
     }
 </style>
-
-<head runat="server">
-    <title></title>
-</head>
-<body>
     <form id="form1" runat="server">
         
                 <div class="card-container">
@@ -100,10 +101,12 @@
     </tr>
     <tr>
         <td class="auto-style8">
-            <asp:TextBox ID="txtCardName" runat="server" Width="250px" ForeColor="#999999" OnTextChanged="txtCardName_TextChanged">Name</asp:TextBox>
+            <asp:TextBox ID="txtCardName" runat="server" Width="250px" placeholder="Enter your card name" OnTextChanged="txtCardName_TextChanged"></asp:TextBox>
+            <asp:RequiredFieldValidator ID="rfvCardName" runat="server" ErrorMessage="Please enter your card's name." ControlToValidate="txtCardName" ForeColor="Red">*</asp:RequiredFieldValidator>
             </td>
         <td>
-            &nbsp;</td>
+            <br />
+        </td>
     </tr>
     <tr>
         <td class="auto-style8">&nbsp;</td>
@@ -118,7 +121,9 @@
     </tr>
     <tr>
         <td class="auto-style9">
-            <asp:TextBox ID="txtCardNum" runat="server" Width="250px" ForeColor="#999999" OnTextChanged="txtCardNum_TextChanged">XXXX-XXXX-XXXX-XXXX</asp:TextBox>
+            <asp:TextBox ID="txtCardNum" runat="server" Width="250px" placeholder="XXXX-XXXX-XXXX-XXXX" OnTextChanged="txtCardNum_TextChanged"></asp:TextBox>
+            <asp:RegularExpressionValidator ID="revCardNum" runat="server" ControlToValidate="txtCardNum" ErrorMessage="Please enter the card number in the pattern of (XXXX-XXXX-XXXX-XXXX), X represents number" ForeColor="Red" ValidationExpression="\d{4}-\d{4}-\d{4}-\d{4}">*</asp:RegularExpressionValidator>
+            <asp:RequiredFieldValidator ID="rfvCardNumber" runat="server" ErrorMessage="Please enter your credit card number" ControlToValidate="txtCardNum" ForeColor="Red">*</asp:RequiredFieldValidator>
             </td>
         <td class="auto-style7">
             &nbsp;</td>
@@ -137,16 +142,24 @@
     </tr>
     <tr>
         <td class="auto-style9">
-            &nbsp;<asp:TextBox ID="txtCardMonth" runat="server" ForeColor="#999999" Width="54px">MM</asp:TextBox>
+            &nbsp;<asp:TextBox ID="txtCardMonth" runat="server" placeholder="MM" Width="54px"></asp:TextBox>
+            <asp:RequiredFieldValidator ID="rfvCardMonth" runat="server" ErrorMessage="Please enter month of expiration date (MM)." ControlToValidate="txtCardMonth" ForeColor="Red">*</asp:RequiredFieldValidator>
+            <asp:RegularExpressionValidator ID="revCardMonth" runat="server" ControlToValidate="txtCardMonth" ErrorMessage="The month of expiration date should be in MM and only contain numbers." ForeColor="Red" ValidationExpression="\d{2}">*</asp:RegularExpressionValidator>
             /
-            <asp:TextBox ID="txtCardYear" runat="server" ForeColor="#999999" Width="54px">YY</asp:TextBox>
+            <asp:TextBox ID="txtCardYear" runat="server" placeholder="YY" Width="54px"></asp:TextBox>
+            <asp:RequiredFieldValidator ID="rfvCardYear" runat="server" ErrorMessage="Please enter the year of expiration date (YY)." ControlToValidate="txtCardYear" ForeColor="Red">*</asp:RequiredFieldValidator>
+            <asp:RegularExpressionValidator ID="revCardYear" runat="server" ControlToValidate="txtCardYear" ErrorMessage="The year of expiration date should be in YY and only contain numbers." ForeColor="Red">*</asp:RegularExpressionValidator>
         </td>
         <td class="auto-style7">
-            <asp:TextBox ID="txtCardCode" runat="server" ForeColor="#999999" OnTextChanged="txtCardCode_TextChanged" Width="92px">XXX</asp:TextBox>
+            <asp:TextBox ID="txtCardCode" runat="server" OnTextChanged="txtCardCode_TextChanged" placeholder="XXX or XXXX" Width="92px"></asp:TextBox>
+            <asp:RequiredFieldValidator ID="rfvCardCode" runat="server" ErrorMessage="Please enter the security code of your card." ControlToValidate="txtCardCode" ForeColor="Red">*</asp:RequiredFieldValidator>
+            <asp:RegularExpressionValidator ID="revCardCode" runat="server" ControlToValidate="txtCardCode" ErrorMessage="The security code should be in XXX or XXXX and only contain numbers." ForeColor="Red" ValidationExpression="\d{3,4}">*</asp:RegularExpressionValidator>
         </td>
     </tr>
     <tr>
-        <td class="auto-style8">&nbsp;</td>
+        <td class="auto-style8">
+            <asp:ValidationSummary ID="vsPayment" runat="server" ForeColor="Red" />
+        </td>
         <td>
             <asp:Button ID="btnProceed" runat="server" Text="Proceed" BackColor="#FF3399" ForeColor="White" />
         </td>

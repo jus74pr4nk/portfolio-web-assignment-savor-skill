@@ -42,6 +42,15 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.TextBox txtCardName;
 
         /// <summary>
+        /// rfvCardName control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvCardName;
+
+        /// <summary>
         /// txtCardNum control.
         /// </summary>
         /// <remarks>
@@ -49,6 +58,24 @@ namespace Savor___Skill
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtCardNum;
+
+        /// <summary>
+        /// revCardNum control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RegularExpressionValidator revCardNum;
+
+        /// <summary>
+        /// rfvCardNumber control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvCardNumber;
 
         /// <summary>
         /// txtCardMonth control.
@@ -60,6 +87,24 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.TextBox txtCardMonth;
 
         /// <summary>
+        /// rfvCardMonth control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvCardMonth;
+
+        /// <summary>
+        /// revCardMonth control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RegularExpressionValidator revCardMonth;
+
+        /// <summary>
         /// txtCardYear control.
         /// </summary>
         /// <remarks>
@@ -69,6 +114,24 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.TextBox txtCardYear;
 
         /// <summary>
+        /// rfvCardYear control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvCardYear;
+
+        /// <summary>
+        /// revCardYear control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RegularExpressionValidator revCardYear;
+
+        /// <summary>
         /// txtCardCode control.
         /// </summary>
         /// <remarks>
@@ -76,6 +139,33 @@ namespace Savor___Skill
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtCardCode;
+
+        /// <summary>
+        /// rfvCardCode control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvCardCode;
+
+        /// <summary>
+        /// revCardCode control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RegularExpressionValidator revCardCode;
+
+        /// <summary>
+        /// vsPayment control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.ValidationSummary vsPayment;
 
         /// <summary>
         /// btnProceed control.

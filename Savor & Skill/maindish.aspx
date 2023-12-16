@@ -5,21 +5,21 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:imagebutton id="maindishbtn1" runat="server" imageurl="recipe/main dish/mainDish1.jpg" cssclass="auto-style6" height="210px" width="291px" OnClick="maindishbtn1_Click" />
+                   <asp:imagebutton id="maindishbtn1" runat="server" imageurl="recipe/main dish/mainDish1.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="maindishbtn1_Click" />
                     <div class="image-overlay">
                      maindish 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:imagebutton id="maindishbtn2" runat="server" imageurl="recipe/main dish/mainDish2.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                  <asp:imagebutton id="maindishbtn2" runat="server" imageurl="recipe/main dish/mainDish2.jpg" cssclass="auto-style6" height="270px" width="291px" />
                   <div class="image-overlay">
                      maindish 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="maindishbtn3" runat="server" imageurl="recipe/main dish/mainDish3.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="maindishbtn3" runat="server" imageurl="recipe/main dish/mainDish3.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                      maindish 3
                 </div>
@@ -28,21 +28,21 @@
          <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:imagebutton id="maindishbtn4" runat="server" imageurl="recipe/main dish/mainDish4.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="maindishbtn4" runat="server" imageurl="recipe/main dish/mainDish4.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       maindish 4
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:imagebutton id="maindishbtn5" runat="server" imageurl="recipe/main dish/mainDish5.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="maindishbtn5" runat="server" imageurl="recipe/main dish/mainDish5.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       maindish 5
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="maindishbtn6" runat="server" imageurl="recipe/main dish/mainDish6.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="maindishbtn6" runat="server" imageurl="recipe/main dish/mainDish6.jpg" cssclass="auto-style6" height="270px" width="291px" />
                  <div class="image-overlay">
                       maindish 6
                  </div>
@@ -94,12 +94,14 @@
          }
 
         .image-overlay {
+           margin-left: 97px;
+           margin-right: 0px;
+           margin-top: 25px;
            position: absolute;
-           bottom: 2%;
-           left: 20%;
-           width: 56.5%;
+           bottom: 2%;      
+           width: 270px;
            height: 40%;
-           color: #fffbe4; 
+           color: #FFFBE4; 
            font-size: 18px;
            font-weight: bold;
            opacity: 0;
