@@ -170,16 +170,16 @@
         }
 
         .booking_button {
-    position: absolute;
-    bottom: 10px;
-    right: 10px;
-    padding: 10px; /* Add padding for better visibility */
-    background-color: #4CAF50; /* Add a background color */
-    color: white; /* Set text color to white */
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            padding: 10px; 
+            background-color: #4CAF50; 
+            color: white; 
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
     </style>
 
 <script type="text/javascript">

@@ -5,21 +5,21 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:imagebutton id="SideDishbtn1" runat="server" imageurl="recipe/SideDish/SideDish1.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                   <asp:imagebutton id="SideDishbtn1" runat="server" imageurl="recipe/SideDish/SideDish1.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="SideDishbtn_Click" />
                     <div class="image-overlay">
                      SideDish 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:imagebutton id="SideDishbtn2" runat="server" imageurl="recipe/SideDish/SideDish2.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                  <asp:imagebutton id="SideDishbtn2" runat="server" imageurl="recipe/SideDish/SideDish2.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="SideDishbtn_Click"/>
                   <div class="image-overlay">
                      SideDish 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn3" runat="server" imageurl="recipe/SideDish/SideDish3.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn3" runat="server" imageurl="recipe/SideDish/SideDish3.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="SideDishbtn_Click"/>
                  <div class="image-overlay">
                      SideDish 3
                 </div>
@@ -28,21 +28,21 @@
          <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn4" runat="server" imageurl="recipe/SideDish/SideDish4.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn4" runat="server" imageurl="recipe/SideDish/SideDish4.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="SideDishbtn_Click"/>
                  <div class="image-overlay">
                       SideDish 4
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn5" runat="server" imageurl="recipe/SideDish/SideDish5.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn5" runat="server" imageurl="recipe/SideDish/SideDish5.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="SideDishbtn_Click"/>
                  <div class="image-overlay">
                       SideDish 5
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn6" runat="server" imageurl="recipe/SideDish/SideDish6.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn6" runat="server" imageurl="recipe/SideDish/SideDish6.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="SideDishbtn_Click"/>
                  <div class="image-overlay">
                       SideDish 6
                  </div>
@@ -51,21 +51,21 @@
           <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn7" runat="server" imageurl="recipe/SideDish/SideDish7.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn7" runat="server" imageurl="recipe/SideDish/SideDish7.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="SideDishbtn_Click"/>
                  <div class="image-overlay">
                       SideDish 7
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn8" runat="server" imageurl="recipe/SideDish/SideDish8.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn8" runat="server" imageurl="recipe/SideDish/SideDish8.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="SideDishbtn_Click"/>
                  <div class="image-overlay">
                       SideDish 8
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="SideDishbtn9" runat="server" imageurl="recipe/SideDish/SideDish9.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="SideDishbtn9" runat="server" imageurl="recipe/SideDish/SideDish9.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="SideDishbtn_Click"/>
                  <div class="image-overlay">
                       SideDish 9
                  </div>
@@ -183,6 +183,18 @@
             font-size: 20px;
             cursor: pointer;
         }
+
+        .booking_button {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            padding: 10px; 
+            background-color: #4CAF50; 
+            color: white; 
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
     </style>
 
 <script type="text/javascript">
@@ -200,6 +212,10 @@
         } else {
             console.error('SideDishDetailsContent not found.');
         }
+    }
+    function redirectToBookingPage() {
+        // Assuming "BookingPage.aspx" is the desired booking page
+        window.location.href = 'EnrollCourse.aspx';
     }
 
     // Function to close the SideDish Details Modal

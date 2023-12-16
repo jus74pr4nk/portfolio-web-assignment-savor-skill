@@ -5,21 +5,21 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:imagebutton id="breadbtn1" runat="server" imageurl="recipe/Bread/bread1.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                   <asp:imagebutton id="breadbtn1" runat="server" imageurl="recipe/Bread/bread1.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="breadbtn_Click" />
                     <div class="image-overlay">
                      bread 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:imagebutton id="breadbtn2" runat="server" imageurl="recipe/Bread/bread2.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                  <asp:imagebutton id="breadbtn2" runat="server" imageurl="recipe/Bread/bread2.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="breadbtn_Click"/>
                   <div class="image-overlay">
                      bread 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn3" runat="server" imageurl="recipe/Bread/bread3.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="breadbtn3" runat="server" imageurl="recipe/Bread/bread3.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="breadbtn_Click"/>
                  <div class="image-overlay">
                      bread 3
                 </div>
@@ -28,21 +28,21 @@
          <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn4" runat="server" imageurl="recipe/Bread/bread4.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="breadbtn4" runat="server" imageurl="recipe/Bread/bread4.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="breadbtn_Click"/>
                  <div class="image-overlay">
                       bread 4
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn5" runat="server" imageurl="recipe/Bread/bread5.jpg" cssclass="auto-style6" height="210px" width="291px" />
+                 <asp:imagebutton id="breadbtn5" runat="server" imageurl="recipe/Bread/bread5.jpg" cssclass="auto-style6" height="210px" width="291px" OnClick="breadbtn_Click"/>
                  <div class="image-overlay">
                       bread 5
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn6" runat="server" imageurl="recipe/Bread/bread6.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="breadbtn6" runat="server" imageurl="recipe/Bread/bread6.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="breadbtn_Click"/>
                  <div class="image-overlay">
                       bread 6
                  </div>
@@ -51,21 +51,21 @@
           <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn7" runat="server" imageurl="recipe/Bread/bread7.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="breadbtn7" runat="server" imageurl="recipe/Bread/bread7.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="breadbtn_Click"/>
                  <div class="image-overlay">
                       bread 7
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn8" runat="server" imageurl="recipe/Bread/bread8.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="breadbtn8" runat="server" imageurl="recipe/Bread/bread8.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="breadbtn_Click"/>
                  <div class="image-overlay">
                       bread 8
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:imagebutton id="breadbtn9" runat="server" imageurl="recipe/Bread/bread9.jpg" cssclass="auto-style6" height="270px" width="291px" />
+                 <asp:imagebutton id="breadbtn9" runat="server" imageurl="recipe/Bread/bread9.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="breadbtn_Click"/>
                  <div class="image-overlay">
                       bread 9
                  </div>
@@ -183,6 +183,18 @@
             font-size: 20px;
             cursor: pointer;
         }
+
+        .booking_button {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            padding: 10px; 
+            background-color: #4CAF50; 
+            color: white; 
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
     </style>
 
 <script type="text/javascript">
@@ -200,6 +212,11 @@
         } else {
             console.error('breadDetailsContent not found.');
         }
+    }
+
+    function redirectToBookingPage() {
+        // Assuming "BookingPage.aspx" is the desired booking page
+        window.location.href = 'EnrollCourse.aspx';
     }
 
     // Function to close the bread Details Modal

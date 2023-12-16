@@ -5,21 +5,21 @@
          <tr>
              <td class="auto-style17">
                 <div class="image-container">
-                   <asp:ImageButton ID="cookiebtn1" runat="server" ImageUrl="recipe/cookie/cookie1.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn1_Click" />
+                   <asp:ImageButton ID="cookiebtn1" runat="server" ImageUrl="recipe/cookie/cookie1.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click" />
                     <div class="image-overlay">
                      cookie 1
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
-                  <asp:ImageButton ID="cookiebtn2" runat="server" ImageUrl="recipe/cookie/cookie2.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                  <asp:ImageButton ID="cookiebtn2" runat="server" ImageUrl="recipe/cookie/cookie2.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
                   <div class="image-overlay">
                      cookie 2
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="cookiebtn3" runat="server" ImageUrl="recipe/cookie/cookie3.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cookiebtn3" runat="server" ImageUrl="recipe/cookie/cookie3.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
                  <div class="image-overlay">
                      cookie 3
                 </div>
@@ -28,21 +28,21 @@
          <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:ImageButton ID="cookiebtn4" runat="server" ImageUrl="recipe/cookie/cookie4.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cookiebtn4" runat="server" ImageUrl="recipe/cookie/cookie4.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
                  <div class="image-overlay">
                       cookie 4
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:ImageButton ID="cookiebtn5" runat="server" ImageUrl="recipe/cookie/cookie5.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cookiebtn5" runat="server" ImageUrl="recipe/cookie/cookie5.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
                  <div class="image-overlay">
                       cookie 5
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
-                 <asp:ImageButton ID="cookiebtn6" runat="server" ImageUrl="recipe/cookie/cookie6.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cookiebtn6" runat="server" ImageUrl="recipe/cookie/cookie6.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
                  <div class="image-overlay">
                       cookie 6
                  </div>
@@ -51,21 +51,21 @@
           <tr>
               <td class="auto-style17">
                  <div class="image-container">
-                 <asp:ImageButton ID="cookiebtn7" runat="server" ImageUrl="recipe/cookie/cookie7.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cookiebtn7" runat="server" ImageUrl="recipe/cookie/cookie7.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
                  <div class="image-overlay">
                       cookie 7
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
-                 <asp:ImageButton ID="cookiebtn8" runat="server" ImageUrl="recipe/cookie/cookie8.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+                 <asp:ImageButton ID="cookiebtn8" runat="server" ImageUrl="recipe/cookie/cookie8.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
                  <div class="image-overlay">
                       cookie 8
                  </div>
                  </div></td>
               <td class="auto-style18">
              <div class="image-container">
-             <asp:ImageButton ID="cookiebtn9" runat="server" ImageUrl="recipe/cookie/cookie9.jpg" CssClass="auto-style6" Height="270px" Width="291px" />
+             <asp:ImageButton ID="cookiebtn9" runat="server" ImageUrl="recipe/cookie/cookie9.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
              <div class="image-overlay">
                       cookie 9
             </div>
@@ -183,6 +183,18 @@
             font-size: 20px;
             cursor: pointer;
         }
+
+        .booking_button {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            padding: 10px; /* Add padding for better visibility */
+            background-color: #4CAF50; /* Add a background color */
+            color: white; /* Set text color to white */
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
     </style>
 
 <script type="text/javascript">
@@ -200,6 +212,11 @@
         } else {
             console.error('cookieDetailsContent not found.');
         }
+    }
+
+    function redirectToBookingPage() {
+        // Assuming "BookingPage.aspx" is the desired booking page
+        window.location.href = 'EnrollCourse.aspx';
     }
 
     // Function to close the cookie Details Modal

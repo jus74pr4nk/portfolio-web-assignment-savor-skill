@@ -52,9 +52,11 @@ namespace Savor___Skill
 
             // SQL query to join Course and Schedule tables and include the courseID
             string query = "SELECT Course.courseID, Course.foodName, Course.courseDescription, Course.coursePrice, " +
-                           "Schedule.courseDate, Schedule.courseTime, Schedule.courseTeacher " +
-                           "FROM Course " +
-                           "JOIN Schedule ON Course.courseID = Schedule.courseID";
+               "Schedule.courseDate, Schedule.courseTime, Schedule.courseTeacher " +
+               "FROM Course " +
+               "JOIN Schedule ON Course.courseID = Schedule.courseID " +  // Add space here
+               "WHERE Course.category = 'Cake'";
+
 
             // List to store CakeDetail objects
             List<CakeDetail> cakeDetails = new List<CakeDetail>();
