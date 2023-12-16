@@ -13,15 +13,94 @@
         .auto-style3 {
             margin-left: 40px;
         }
+
+         .Title h2 {
+            
+            font-size: 50px;
+         }
+
+        .Title{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #345C75;
+            font-family: sans-serif;
+            padding-bottom:30px;
+
+        }
+
+        hr{
+            background: #345C75;
+            height: 5px;
+            border:0;
+            margin:15px auto;
+            width: 60%;
+        }
+
+        .explore-button {
+            background-color: #FF4081;
+            color: #FFFBE5;
+            border: none;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+        .explore-button:hover {
+            background-color: #FF99CC;
+        }
+
+        .Schedule{
+            font-family: sans-serif;
+    
+        }
+
+                .title-text{
+            padding-top:30px;
+            text-align: center;
+            padding-bottom:100px;
+
+        }
+
+        .title-text p{
+            margin:auto;
+            font-size: 20px;
+            color:#ffffff;
+            font-weight: bold;
+            position: relative;
+            z-index:1;
+            display: inline-block;
+            padding-left: 10px;
+        }
+
+        .title-text p::after {
+            content: '';
+            width: 137px;
+            height: 75px;
+            background: linear-gradient(#FDEA9F,#FF7396);
+            position: absolute;
+            top: -30px;
+            left: 0;
+            z-index: -1;
+            transform: rotate(10deg);
+            border-top-left-radius: 87.5px;
+            border-bottom-right-radius: 87.5px;
+        }
+
     </style>
 
-        <div>
+        <div class="Schedule">
+            <div class="Title"> 
+                <h2>Schedule Management</h2>
+                <br />
+                <hr> 
+            </div>
             <table style="width:100%;">
+
                 <tr>
-                    <td colspan="3"><h4>Schedule Management</h4></td>
-                </tr>
-                <tr>
-                    <td colspan="3">Add course schedule</td>
+                    <td colspan="3" class="title-text"><p>Add course</p></td>
+                    
                 </tr>
                 <tr>
                     <td class="auto-style1">1. Select a Course</td>
@@ -36,7 +115,7 @@
                     <td class="auto-style1">2. Select a date</td>
                     <td class="auto-style2">:</td>
                     <td>
-                        <asp:Calendar ID="cldDate" runat="server"></asp:Calendar>
+                        <asp:Calendar ID="cldDate" runat="server" BackColor="#FF99CC" BorderColor="#FF0066"></asp:Calendar>
                         <asp:Label ID="lblSelectDate" runat="server"></asp:Label>
                         <br />
                         <asp:Label ID="lblCalendarMsg" runat="server" ForeColor="Red" Text="The selected date cannot larger than today"></asp:Label>
@@ -128,9 +207,9 @@
                     <td class="auto-style1">&nbsp;</td>
                     <td class="auto-style2">&nbsp;</td>
                     <td class="auto-style3">
-                        <asp:Button ID="btnSubmit" runat="server" Text="Submit" OnClick="btnSubmit_Click" />
+                        <asp:Button ID="btnSubmit" runat="server" Text="Submit" OnClick="btnSubmit_Click" CssClass="explore-button" />
 &nbsp;&nbsp;
-                        <asp:Button ID="btnCancel" runat="server" Text="Cancel" />
+                        <asp:Button ID="btnCancel" runat="server" Text="Cancel" CssClass="explore-button" />
                     </td>
                 </tr>
                 <tr>
@@ -141,22 +220,23 @@
                     </td>
                 </tr>
             </table>
-        </div>
+        
         <asp:SqlDataSource ID="sdsCourseList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT [courseID], [courseTitle] FROM [Course]"></asp:SqlDataSource>
         <br />
         <table style="width:100%;">
             <tr>
-                <td colspan="3">Edit / Delete Schedule</td>
+                <td colspan="3" class="title-text"><p>Edit / Delete</p></td>
+                
             </tr>
             <tr>
-                <td colspan="3">Select the schedule you want to edit / delete</td>
+                <td colspan="3 ">Select the schedule you want to edit / delete</td>
             </tr>
             <tr>
                 <td colspan="3">&nbsp;</td>
             </tr>
             <tr>
                 <td colspan="3">
-                    <asp:GridView ID="gvScheduleList" runat="server" AutoGenerateColumns="False" DataKeyNames="scheduleID" DataSourceID="sdsScheduleList">
+                    <asp:GridView ID="gvScheduleList" runat="server" AutoGenerateColumns="False" DataKeyNames="scheduleID" DataSourceID="sdsScheduleList" Width="369px">
                         <Columns>
                             <asp:CommandField ShowDeleteButton="True" ShowSelectButton="True" />
                             <asp:BoundField DataField="scheduleID" HeaderText="scheduleID" ReadOnly="True" SortExpression="scheduleID" />
@@ -177,7 +257,7 @@
             </tr>
             <tr>
                 <td colspan="3">
-                    <asp:DetailsView ID="dvScheduleList" runat="server" AutoGenerateRows="False" DataKeyNames="scheduleID" DataSourceID="sdsScheduleDetail" Height="50px" Width="125px">
+                    <asp:DetailsView ID="dvScheduleList" runat="server" AutoGenerateRows="False" DataKeyNames="scheduleID" DataSourceID="sdsScheduleDetail" Height="50px" Width="125px" BorderColor="#FF0066">
                         <Fields>
                             <asp:BoundField DataField="scheduleID" HeaderText="scheduleID" ReadOnly="True" SortExpression="scheduleID" />
                             <asp:BoundField DataField="courseID" HeaderText="courseID" SortExpression="courseID" />
@@ -202,4 +282,5 @@
             </tr>
         </table>
         <br />
+            </div>
 </asp:Content>

@@ -9,32 +9,121 @@
         .auto-style2 {
             width: 16px;
         }
+
+         .Title h2 {
+            
+            font-size: 50px;
+         }
+
+        .Title{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #345C75;
+            font-family: sans-serif;
+            padding-bottom:30px;
+
+        }
+
+        hr{
+            background: #345C75;
+            height: 5px;
+            border:0;
+            margin:15px auto;
+            width: 60%;
+        }
+
+        .explore-button {
+            background-color: #FF4081;
+            color: #FFFBE5;
+            border: none;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+        .explore-button:hover {
+            background-color: #FF99CC;
+        }
+
+        .CourseMan{
+            font-family: sans-serif;
+            
+        }
+
+        .GridView{
+            text-align:center;
+        }
+
+        .title-text{
+            padding-top:30px;
+            text-align: center;
+            padding-bottom:100px;
+
+        }
+
+        .title-text p{
+            margin:auto;
+            font-size: 20px;
+            color:#ffffff;
+            font-weight: bold;
+            position: relative;
+            z-index:1;
+            display: inline-block;
+            padding-left: 10px;
+        }
+
+        .title-text p::after {
+            content: '';
+            width: 137px;
+            height: 75px;
+            background: linear-gradient(#FDEA9F,#FF7396);
+            position: absolute;
+            top: -30px;
+            left: 0;
+            z-index: -1;
+            transform: rotate(10deg);
+            border-top-left-radius: 87.5px;
+            border-bottom-right-radius: 87.5px;
+        }
+
     </style>
 
    
-        <div>
-            <h4>Course Management</h4>
-            <br />
+        <div class="CourseMan">
+            <div class="Title"> 
+                <h2>COURSE MANAGEMENT</h2>
+                <br />
+                <hr> 
+             </div>
+          
+            
             <table style="width:100%;">
                 <tr>
-                    <td colspan="3">List Course</td>
+                    <td colspan="3" class="title-text"><p>List Course</p></td>
+
+                
                 </tr>
                 <tr>
                     <td colspan="3">
-                        <asp:Button ID="btnCourseList" runat="server" Text="Get Course List" OnClick="btnCourseList_Click" />
+                        <asp:Button ID="btnCourseList" runat="server" Text="Get Course List" OnClick="btnCourseList_Click" CssClass="explore-button" />
                     </td>
                 </tr>
                 <tr>
                     <td colspan="3">
                         <br />
-                        <asp:GridView ID="gvCourseList" runat="server" AutoGenerateColumns="False" DataKeyNames="courseID" DataSourceID="sdsCourseList">
-                            <Columns>
+                        <div class="GridView">
+                        <asp:GridView ID="gvCourseList" runat="server" AutoGenerateColumns="False" DataKeyNames="courseID" DataSourceID="sdsCourseList" Width="1257px" BorderColor="#FF0066" BorderStyle="Dotted">
+                            <Columns >
                                 <asp:CommandField ShowDeleteButton="True" ShowEditButton="True" ShowSelectButton="True" />
                                 <asp:BoundField DataField="courseID" HeaderText="courseID" ReadOnly="True" SortExpression="courseID" />
                                 <asp:BoundField DataField="courseTitle" HeaderText="courseTitle" SortExpression="courseTitle" />
                                 <asp:BoundField DataField="foodName" HeaderText="foodName" SortExpression="foodName" />
                             </Columns>
                         </asp:GridView>
+
+                        </div>
                         <br />
                         <asp:SqlDataSource ID="sdsCourseList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" DeleteCommand="DELETE FROM [Course] WHERE [courseID] = @courseID" InsertCommand="INSERT INTO [Course] ([courseID], [courseTitle], [foodName]) VALUES (@courseID, @courseTitle, @foodName)" ProviderName="System.Data.SqlClient" SelectCommand="SELECT [courseID], [courseTitle], [foodName] FROM [Course]" UpdateCommand="UPDATE [Course] SET [courseTitle] = @courseTitle, [foodName] = @foodName WHERE [courseID] = @courseID">
                             <DeleteParameters>
@@ -76,7 +165,7 @@
                     </td>
                 </tr>
                 <tr>
-                    <td class="auto-style1">Add Course</td>
+                    <td colspan="3" class="title-text"><p>Add Course</p></td>
                     <td class="auto-style2">&nbsp;</td>
                     <td>&nbsp;</td>
                 </tr>
@@ -158,7 +247,7 @@
                     <td class="auto-style1">&nbsp;</td>
                     <td class="auto-style2">&nbsp;</td>
                     <td>
-                        <asp:Button ID="btnAddCourse" runat="server" OnClick="btnAddCourse_Click" Text="Add" />
+                        <asp:Button ID="btnAddCourse" runat="server" OnClick="btnAddCourse_Click" Text="Add" CssClass="explore-button"  />
                     </td>
                 </tr>
                 <tr>

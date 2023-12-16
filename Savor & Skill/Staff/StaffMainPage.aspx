@@ -64,7 +64,7 @@
                             OnMouseOver="this.src='../Admin&Staff/Course1.jpg'" 
                             OnMouseOut="this.src='../Admin&Staff/Course.jpg'" CssClass="ImageButtonStyle" PostBackUrl="~/Staff/CourseManagement.aspx"/>
                             <br />
-                        <h3 style="text-align:center">COURSE</h3>
+                        <h3 style="text-align:center">COURSE MANAGEMENT</h3>
                             <hr> 
                             </div>
 
@@ -83,14 +83,7 @@
                     </td>
 
                     <td>
-                        <div class="cat-category">
-                        <asp:ImageButton ID="ImageButton1" runat="server" ImageUrl="" 
-                            OnMouseOver="this.src=''" 
-                            OnMouseOut="this.src=''" CssClass="ImageButtonStyle"/>
-                            <br />
-                        <h3 style="text-align:center"></h3>
-                        <hr>    
-                            </div>
+                        
                         </td>
                   </tr>
         </table>
