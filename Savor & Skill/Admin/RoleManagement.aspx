@@ -1,18 +1,12 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="RoleManagement.aspx.cs" Inherits="Savor___Skill.Admin.RoleManagement" %>
+﻿<%@ Page Language="C#" MasterPageFile="~/Admin&Staff.Master" AutoEventWireup="true" CodeBehind="RoleManagement.aspx.cs" Inherits="Savor___Skill.Admin.RoleManagement" %>
 
-<!DOCTYPE html>
-
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head runat="server">
-    <title></title>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
     <style type="text/css">
         .auto-style1 {
             width: 296px;
         }
     </style>
-</head>
-<body>
-    <form id="form1" runat="server">
+
         <div>
             <table style="width:100%;">
                 <tr>
@@ -95,6 +89,4 @@
                 </tr>
             </table>
         </div>
-    </form>
-</body>
-</html>
+</asp:Content>

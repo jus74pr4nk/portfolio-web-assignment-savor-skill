@@ -11,7 +11,14 @@ namespace Savor___Skill
     {
         protected void Page_Load(object sender, EventArgs e)
         {
+            if (PreviousPage != null && PreviousPage.IsCrossPagePostBack)
+            {
+                EnrollCourse enrollCoursePage = PreviousPage as EnrollCourse;
+                CheckBoxList cblBreadList = enrollCoursePage.BreadList;
 
+
+                this.Session.Add("BreadList", cblBreadList.Items);
+            }
         }
 
         protected void DropDownList1_SelectedIndexChanged(object sender, EventArgs e)

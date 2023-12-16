@@ -68,8 +68,22 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="AboutUs.aspx" />
+    <Content Include="Admin&amp;Staff\AccessStaff.jpg" />
+    <Content Include="Admin&amp;Staff\AccessStaff1.jpg" />
+    <Content Include="Admin&amp;Staff\AccManage.jpg" />
+    <Content Include="Admin&amp;Staff\AccManage1.jpg" />
+    <Content Include="Admin&amp;Staff\Course.jpg" />
+    <Content Include="Admin&amp;Staff\Course1.jpg" />
+    <Content Include="Admin&amp;Staff\HOME.jpeg" />
+    <Content Include="Admin&amp;Staff\RoleManage.jpg" />
+    <Content Include="Admin&amp;Staff\RoleManage1.jpg" />
+    <Content Include="Admin&amp;Staff\Schedule.jpg" />
+    <Content Include="Admin&amp;Staff\Schedule1.jpg" />
+    <Content Include="AdminMainPage.aspx" />
+    <Content Include="Admin\AccountManagement.aspx" />
     <Content Include="Admin\ManageRole.aspx" />
     <Content Include="Admin\RoleManagement.aspx" />
+    <Content Include="Admin\StaffFeatures.aspx" />
     <Content Include="App_Data\SAVORSKILLDB.mdf" />
     <Content Include="App_Data\SAVORSKILLDB_log.ldf">
       <DependentUpon>SAVORSKILLDB.mdf</DependentUpon>
@@ -168,6 +182,7 @@
     <Content Include="Staff\CourseManagement.aspx" />
     <Content Include="Staff\FeedbackView.aspx" />
     <Content Include="Staff\ScheduleManagement.aspx" />
+    <Content Include="Staff\StaffMainPage.aspx" />
     <Content Include="Web.config" />
     <Content Include="SideDish.aspx" />
   </ItemGroup>
@@ -178,6 +193,27 @@
     </Compile>
     <Compile Include="AboutUs.aspx.designer.cs">
       <DependentUpon>AboutUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin&amp;Staff.Master.cs">
+      <DependentUpon>Admin&amp;Staff.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin&amp;Staff.Master.designer.cs">
+      <DependentUpon>Admin&amp;Staff.Master</DependentUpon>
+    </Compile>
+    <Compile Include="AdminMainPage.aspx.cs">
+      <DependentUpon>AdminMainPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminMainPage.aspx.designer.cs">
+      <DependentUpon>AdminMainPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AccountManagement.aspx.cs">
+      <DependentUpon>AccountManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AccountManagement.aspx.designer.cs">
+      <DependentUpon>AccountManagement.aspx</DependentUpon>
     </Compile>
     <Compile Include="Admin\ManageRole.aspx.cs">
       <DependentUpon>ManageRole.aspx</DependentUpon>
@@ -192,6 +228,13 @@
     </Compile>
     <Compile Include="Admin\RoleManagement.aspx.designer.cs">
       <DependentUpon>RoleManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\StaffFeatures.aspx.cs">
+      <DependentUpon>StaffFeatures.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\StaffFeatures.aspx.designer.cs">
+      <DependentUpon>StaffFeatures.aspx</DependentUpon>
     </Compile>
     <Compile Include="Bread.aspx.cs">
       <DependentUpon>Bread.aspx</DependentUpon>
@@ -334,11 +377,19 @@
     <Compile Include="Staff\ScheduleManagement.aspx.designer.cs">
       <DependentUpon>ScheduleManagement.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Staff\StaffMainPage.aspx.cs">
+      <DependentUpon>StaffMainPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Staff\StaffMainPage.aspx.designer.cs">
+      <DependentUpon>StaffMainPage.aspx</DependentUpon>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <Content Include="Main.Master" />
     <Content Include="Admin\Web.config" />
     <Content Include="MyProfile\Web.config" />
+    <Content Include="Admin&amp;Staff.Master" />
     <None Include="packages.config" />
     <Content Include="Staff\Web.config" />
     <None Include="Web.Debug.config">
