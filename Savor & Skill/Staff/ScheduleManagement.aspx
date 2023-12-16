@@ -146,7 +146,7 @@
         <br />
         <table style="width:100%;">
             <tr>
-                <td colspan="3">Edit / Delete Schedule</td>
+                <td colspan="3">Delete Schedule</td>
             </tr>
             <tr>
                 <td colspan="3">Select the schedule you want to edit / delete</td>
