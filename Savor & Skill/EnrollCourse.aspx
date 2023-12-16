@@ -16,6 +16,7 @@
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+    
     <table style="width:100%;">
         <tr>
             <td><h4>Enroll to Course</h4></td>
@@ -98,7 +99,8 @@
             </td>
         </tr>
         <tr>
-            <td class="auto-style7">&nbsp;</td>
+            <td class="auto-style7">
+                &nbsp;</td>
             <td class="auto-style8">&nbsp;</td>
             <td>
                 <asp:Label ID="lblTotal" runat="server"></asp:Label>
@@ -124,6 +126,15 @@
             <td class="auto-style8">&nbsp;</td>
             <td>
                 <asp:Label ID="lblNoCourseSelected" runat="server" ForeColor="Red" Text="* You cannot enroll 0 course." Visible="False"></asp:Label>
+                <br />
+                <asp:Label ID="lblProceed" runat="server"></asp:Label>
+            </td>
+        </tr>
+        <tr>
+            <td class="auto-style7">&nbsp;</td>
+            <td class="auto-style8">&nbsp;</td>
+            <td>
+                <asp:Button ID="btnProceed" runat="server" Enabled="False" OnClick="btnProceed_Click" PostBackUrl="~/Payment.aspx" Text="Proceed" />
             </td>
         </tr>
     </table>
