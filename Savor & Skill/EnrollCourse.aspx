@@ -13,14 +13,59 @@
         .auto-style9 {
             width: 191px;
         }
+
+                .Title h2 {
+            
+            font-size: 50px;
+         }
+
+        .Title{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #345C75;
+            font-family: sans-serif;
+            padding-bottom:30px;
+
+        }
+
+        hr{
+            background: #345C75;
+            height: 5px;
+            border:0;
+            margin:15px auto;
+            width: 60%;
+        }
+
+        .explore-button {
+            background-color: #FF4081;
+            color: #FFFBE5;
+            border: none;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+        .explore-button:hover {
+            background-color: #FF99CC;
+        }
+
+        .Enroll{
+            font-family: sans-serif;
+        }
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
     
+    <div class="Enroll">
+    <div class="Title"> 
+    <h2>Enroll to Course</h2>
+    <br />
+     <hr> 
+    </div>
     <table style="width:100%;">
-        <tr>
-            <td><h4>Enroll to Course</h4></td>
-        </tr>
+        
         <tr>
             <td>Choose the course you want to enroll for...</td>
         </tr>
@@ -116,9 +161,9 @@
             <td class="auto-style7">&nbsp;</td>
             <td class="auto-style8">&nbsp;</td>
             <td>
-    <asp:Button ID="btnEnroll" runat="server" Text="Enroll" OnClick="btnEnroll_Click" />
+    <asp:Button ID="btnEnroll" runat="server" Text="Enroll" OnClick="btnEnroll_Click" CssClass="explore-button"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-    <asp:Button ID="btnCancel" runat="server" Text="Cancel" OnClick="btnCancel_Click" />
+    <asp:Button ID="btnCancel" runat="server" Text="Cancel" OnClick="btnCancel_Click" CssClass="explore-button"/>
             </td>
         </tr>
         <tr>
@@ -134,7 +179,7 @@
             <td class="auto-style7">&nbsp;</td>
             <td class="auto-style8">&nbsp;</td>
             <td>
-                <asp:Button ID="btnProceed" runat="server" Enabled="False" OnClick="btnProceed_Click" PostBackUrl="~/Payment.aspx" Text="Proceed" />
+                <asp:Button ID="btnProceed" runat="server" Enabled="False" OnClick="btnProceed_Click" PostBackUrl="~/Payment.aspx" Text="Proceed" CssClass="explore-button"/>
             </td>
         </tr>
     </table>
