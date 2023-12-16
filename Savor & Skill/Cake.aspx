@@ -73,7 +73,7 @@
                  </div></td>
          </tr>
      </table>
-     <!-- <asp:SqlDataSource ID="SqlDataSource1" runat="server"></asp:SqlDataSource>  >
+  
       <!-- Modal Popup for Cake Details -->
     <div id="cakeDetailsModal" class="modal">
         <div class="modal-content">
