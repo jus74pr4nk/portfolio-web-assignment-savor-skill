@@ -1,5 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Configuration;
+using System.Data.SqlClient;
+using System.Diagnostics;
 using System.Linq;
 using System.Web;
 using System.Web.UI;
@@ -15,7 +18,18 @@ namespace Savor___Skill
             {
                 EnrollCourse enrollCoursePage = PreviousPage as EnrollCourse;
                 CheckBoxList cblBreadList = enrollCoursePage.BreadList;
+                CheckBoxList cblCakeList = enrollCoursePage.CakeList;
+                CheckBoxList cblCookieList = enrollCoursePage.CookieList;
+                CheckBoxList cblDessertList = enrollCoursePage.DessertList;
+                CheckBoxList cblMainDishList = enrollCoursePage.MainDishList;
+                CheckBoxList cblSideDishList = enrollCoursePage.SideDishList;
                 this.Session.Add("BreadList", cblBreadList.Items);
+                this.Session.Add("CakeList", cblCakeList.Items);
+                this.Session.Add("CookieList", cblCookieList.Items);
+                this.Session.Add("DessertList", cblDessertList.Items);
+                this.Session.Add("MainDishList", cblMainDishList.Items);
+                this.Session.Add("SideDishList", cblSideDishList.Items);
+                this.Session["total"] = enrollCoursePage.Total;
             }
         }
 
@@ -36,6 +50,289 @@ namespace Savor___Skill
 
         protected void txtCardName_TextChanged(object sender, EventArgs e)
         {
+
+        }
+
+        protected void btnProceed_Click(object sender, EventArgs e)
+        {
+            //Read item from session
+            CheckBoxList cblBreadList = new CheckBoxList();
+            CheckBoxList cblCakeList = new CheckBoxList();
+            CheckBoxList cblCookieList = new CheckBoxList();
+            CheckBoxList cblDessertList = new CheckBoxList();
+            CheckBoxList cblMainDishList = new CheckBoxList();
+            CheckBoxList cblSideDishList = new CheckBoxList();
+
+            if (Session["BreadList"] != null)
+            {
+                foreach (ListItem item in (ListItemCollection)Session["BreadList"])
+                {
+                    cblBreadList.Items.Add(item);
+                }
+            }
+
+            if (Session["CakeList"] != null)
+            {
+                foreach (ListItem item in (ListItemCollection)Session["CakeList"])
+                {
+                    cblCakeList.Items.Add(item);
+                }
+            }
+
+            if (Session["CookieList"] != null)
+            {
+                foreach (ListItem item in (ListItemCollection)Session["CookieList"])
+                {
+                    cblCookieList.Items.Add(item);
+                }
+            }
+
+            if (Session["DessertList"] != null)
+            {
+                foreach (ListItem item in (ListItemCollection)Session["DessertList"])
+                {
+                    cblDessertList.Items.Add(item);
+                }
+            }
+
+            if (Session["MainDishList"] != null)
+            {
+                foreach (ListItem item in (ListItemCollection)Session["MainDishList"])
+                {
+                    cblMainDishList.Items.Add(item);
+                }
+            }
+
+            if (Session["SideDishList"] != null)
+            {
+                foreach (ListItem item in (ListItemCollection)Session["SideDishList"])
+                {
+                    cblSideDishList.Items.Add(item);
+                }
+            }
+
+            double total = 0.00f;
+            total = Convert.ToDouble(this.Session["total"]);
+
+            //SQL Statement
+            SqlConnection conn;
+            string strCon = ConfigurationManager.ConnectionStrings["LocalSqlServer"].ConnectionString;
+            //"SAVORSKILLDB";
+            conn = new SqlConnection(strCon);
+            conn.Open();
+
+            //Create new Payment ID
+            string strRetrieve = "SELECT TOP 1 paymentID FROM Payment ORDER BY paymentID DESC;";
+            SqlCommand sqlCmd = new SqlCommand(strRetrieve, conn);
+            string lastPaymentID = Convert.ToString(sqlCmd.ExecuteScalar());
+
+            string retrieveNum = "";
+            string idStart = "";
+            int num = 0;
+            string newPaymentID = "";
+
+            if (lastPaymentID.Length == 0)
+            {
+                retrieveNum = "0";
+            }
+            else
+            {
+                for (int i = 0; i < lastPaymentID.Length; i++)
+                {
+                    if (!(lastPaymentID[i] == 'P'))
+                    {
+                        retrieveNum += lastPaymentID[i];
+                    }
+                }
+            }
+
+            num = Convert.ToInt32(retrieveNum);
+            num += 1;
+            retrieveNum = Convert.ToString(num);
+            int length = retrieveNum.Length;
+
+            if (length == 1)
+            {
+                idStart = "P000";
+            }
+            else if (length == 2)
+            {
+                idStart = "P00";
+            }
+            else if (length == 3)
+            {
+                idStart = "P0";
+            }
+            else
+            {
+                idStart = "P";
+            }
+
+            newPaymentID = idStart + num;
+
+            //Create Payment Description content
+            //Course Title
+            string title = "Course Title__";
+
+            for(int i = 0; i < cblBreadList.Items.Count; i++)
+            {
+                if (cblBreadList.Items[i].Selected)
+                {
+                    title += cblBreadList.Items[i].Text.ToString() + "__";
+                }
+            }
+
+            for (int i = 0; i < cblCakeList.Items.Count; i++)
+            {
+                if (cblCakeList.Items[i].Selected)
+                {
+                    title += cblCakeList.Items[i].Text.ToString() + "__";
+                }
+            }
+
+            for (int i = 0; i < cblCookieList.Items.Count; i++)
+            {
+                if (cblCookieList.Items[i].Selected)
+                {
+                    title += cblCookieList.Items[i].Text.ToString() + "__";
+                }
+            }
+
+            for (int i = 0; i < cblDessertList.Items.Count; i++)
+            {
+                if (cblDessertList.Items[i].Selected)
+                {
+                    title += cblDessertList.Items[i].Text.ToString() + "__";
+                }
+            }
+
+            for (int i = 0; i < cblMainDishList.Items.Count; i++)
+            {
+                if (cblMainDishList.Items[i].Selected)
+                {
+                    title += cblMainDishList.Items[i].Text.ToString() + "__";
+                }
+            }
+
+            for (int i = 0; i < cblSideDishList.Items.Count; i++)
+            {
+                if (cblSideDishList.Items[i].Selected)
+                {
+                    title += cblSideDishList.Items[i].Text.ToString() + "__";
+                }
+            }
+
+            title += "Total: RM " + total.ToString("0.00") + "__";
+
+            //Payment Date
+            DateTime todayDateTime = DateTime.Now;
+            string date = todayDateTime.ToShortDateString();
+
+            //Payment Time
+            string time = todayDateTime.ToShortTimeString();
+
+            //Payment Status
+            string status = "Success";
+
+            //Payment Amount
+            //Refer to total variable
+
+            //Insert new record into payment table
+            string strInsert = "INSERT INTO Payment VALUES (@paymentID, @paymentDescription, @paymentDate, @paymentTime, @paymentStatus, @paymentAmount);";
+            sqlCmd = new SqlCommand(strInsert, conn);
+            sqlCmd.Parameters.AddWithValue("@paymentID", newPaymentID);
+            sqlCmd.Parameters.AddWithValue("@paymentDescription", title);
+            sqlCmd.Parameters.AddWithValue("@paymentDate", Convert.ToDateTime(date));
+            sqlCmd.Parameters.AddWithValue("@paymentTime", Convert.ToDateTime(time));
+            sqlCmd.Parameters.AddWithValue("@paymentStatus", status);
+            sqlCmd.Parameters.AddWithValue("@paymentAmount", total);
+            int result = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
+
+            //Update noOfSeat in Schedule Table
+            for (int i = 0; i < cblBreadList.Items.Count; i++)
+            {
+                if (cblBreadList.Items[i].Selected)
+                {
+                    updateNoOfSeat(cblBreadList.Items[i].Value.ToString());
+                }
+            }
+
+            for (int i = 0; i < cblCakeList.Items.Count; i++)
+            {
+                if (cblCakeList.Items[i].Selected)
+                {
+                    updateNoOfSeat(cblCakeList.Items[i].Value.ToString());
+                }
+            }
+
+            for (int i = 0; i < cblCookieList.Items.Count; i++)
+            {
+                if (cblCookieList.Items[i].Selected)
+                {
+                    updateNoOfSeat(cblCookieList.Items[i].Value.ToString());
+                }
+            }
+
+            for (int i = 0; i < cblDessertList.Items.Count; i++)
+            {
+                if (cblDessertList.Items[i].Selected)
+                {
+                    updateNoOfSeat(cblDessertList.Items[i].Value.ToString());
+                }
+            }
+
+            for (int i = 0; i < cblMainDishList.Items.Count; i++)
+            {
+                if (cblMainDishList.Items[i].Selected)
+                {
+                    updateNoOfSeat(cblMainDishList.Items[i].Value.ToString());
+                }
+            }
+
+            for (int i = 0; i < cblSideDishList.Items.Count; i++)
+            {
+                if (cblSideDishList.Items[i].Selected)
+                {
+                    updateNoOfSeat(cblSideDishList.Items[i].Value.ToString());
+                }
+            }
+
+            //Add new record(s) into Registration table
+        }
+
+        private void updateNoOfSeat(string scheduleID)
+        {
+            //SQL Statement
+            SqlConnection conn;
+            string strCon = ConfigurationManager.ConnectionStrings["LocalSqlServer"].ConnectionString;
+            //"SAVORSKILLDB";
+            conn = new SqlConnection(strCon);
+            conn.Open();
+
+            //Retrieve original no of seat
+            string strRetrieve = "SELECT noSeatLeft FROM Schedule WHERE scheduleID = @scheduleID;";
+            SqlCommand sqlCmd = new SqlCommand(strRetrieve, conn);
+            sqlCmd.Parameters.AddWithValue("@scheduleID", scheduleID);
+            int NoOfSeat= Convert.ToInt32(sqlCmd.ExecuteScalar());
+
+            //Update no of seat
+            NoOfSeat--;
+
+            //Update Statement
+            string strUpdate = "UPDATE Schedule SET noSeatLeft = @NoOfSeat WHERE scheduleID = @scheduleID";
+            sqlCmd = new SqlCommand(strUpdate, conn);
+            sqlCmd.Parameters.AddWithValue("@NoOfSeat", NoOfSeat);
+            sqlCmd.Parameters.AddWithValue("@scheduleID", scheduleID);
+            int result = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
+
+            if(result == 1)
+            {
+                string msg = "Success";
+            }
+            else
+            {
+                string msg = "Fail";
+            }
 
         }
     }

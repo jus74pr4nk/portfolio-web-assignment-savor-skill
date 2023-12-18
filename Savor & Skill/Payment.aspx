@@ -80,14 +80,15 @@
     <tr>
         <td class="auto-style9">
             <asp:DropDownList ID="ddlBankType" runat="server" OnSelectedIndexChanged="DropDownList1_SelectedIndexChanged" Width="223px">
-                <asp:ListItem>--Please Select Bank--</asp:ListItem>
+                <asp:ListItem Value="nil">--Please Select Bank--</asp:ListItem>
                 <asp:ListItem>MayBank</asp:ListItem>
                 <asp:ListItem>Public Bank</asp:ListItem>
                 <asp:ListItem>AmBank</asp:ListItem>
             </asp:DropDownList>
+            <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="ddlBankType" ErrorMessage="Please select the bank type" ForeColor="Red" InitialValue="nil">*</asp:RequiredFieldValidator>
         </td>
         <td class="auto-style7">
-        </td>
+            &nbsp;</td>
     </tr>
     <tr>
         <td class="auto-style8">&nbsp;</td>
@@ -148,7 +149,7 @@
             /
             <asp:TextBox ID="txtCardYear" runat="server" placeholder="YY" Width="54px"></asp:TextBox>
             <asp:RequiredFieldValidator ID="rfvCardYear" runat="server" ErrorMessage="Please enter the year of expiration date (YY)." ControlToValidate="txtCardYear" ForeColor="Red">*</asp:RequiredFieldValidator>
-            <asp:RegularExpressionValidator ID="revCardYear" runat="server" ControlToValidate="txtCardYear" ErrorMessage="The year of expiration date should be in YY and only contain numbers." ForeColor="Red">*</asp:RegularExpressionValidator>
+            <asp:RegularExpressionValidator ID="revCardYear" runat="server" ControlToValidate="txtCardYear" ErrorMessage="The year of expiration date should be in YY and only contain numbers." ForeColor="Red" ValidationExpression="\d{2}">*</asp:RegularExpressionValidator>
         </td>
         <td class="auto-style7">
             <asp:TextBox ID="txtCardCode" runat="server" OnTextChanged="txtCardCode_TextChanged" placeholder="XXX or XXXX" Width="92px"></asp:TextBox>
@@ -161,7 +162,7 @@
             <asp:ValidationSummary ID="vsPayment" runat="server" ForeColor="Red" />
         </td>
         <td>
-            <asp:Button ID="btnProceed" runat="server" Text="Proceed" BackColor="#FF3399" ForeColor="White" />
+            <asp:Button ID="btnProceed" runat="server" Text="Proceed" BackColor="#FF3399" ForeColor="White" OnClick="btnProceed_Click" />
         </td>
     </tr>
 </table>

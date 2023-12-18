@@ -18,9 +18,11 @@ namespace Savor___Skill
             if (!IsPostBack)
             {
                 this.Session["noOfCourse"] = "0";
+                this.Session["total"] = "0";
                 lblSelectedCourse.Text = (String)this.Session["str"];
                 lblNoOfCourse.Text = string.Empty;
                 lblNoCourseSelected.Visible = false;
+                btnProceed.Visible = false;
                 btnProceed.Enabled = false;
                 lblProceed.Text = string.Empty;
             }
@@ -34,6 +36,7 @@ namespace Savor___Skill
         protected CheckBoxList ErC_cblDessertList;
         protected CheckBoxList ErC_cblMainDishList;
         protected CheckBoxList ErC_cblSideDishList;
+        protected double ErC_Total = 0.00f;
 
         // Expose the CheckBoxList as a property
         public CheckBoxList BreadList
@@ -64,6 +67,11 @@ namespace Savor___Skill
         public CheckBoxList SideDishList
         {
             get { return ErC_cblSideDishList; }
+        }
+
+        public double Total
+        {
+            get { return ErC_Total; }
         }
 
         //------------------------------------------------------------------------------
@@ -173,6 +181,7 @@ namespace Savor___Skill
             lblSelectedCourse.Text = (String)this.Session["str"];
             lblNoOfCourse.Text = "You have selected " + j + " course(s).";
             lblTotal.Text = "Total: RM " + total.ToString("0.00");
+            this.Session["total"] = total.ToString("0.00");
             this.Session["noOfCourse"] = j;
         }
 
@@ -204,12 +213,14 @@ namespace Savor___Skill
             {
                 lblNoCourseSelected.Visible = true;
                 lblProceed.Text = "Please check again before proceed to payment.";
+                btnProceed.Visible = false;
                 btnProceed.Enabled = false;
             }
             else
             {
                 lblNoCourseSelected.Visible = false;
                 lblProceed.Text = "You can proceed to payment. Welcome! Press the button below.";
+                btnProceed.Visible = true;
                 btnProceed.Enabled = true;
             }
         }
@@ -281,6 +292,7 @@ namespace Savor___Skill
             ErC_cblDessertList = cblDessertList;
             ErC_cblMainDishList = cblMainDishList;
             ErC_cblSideDishList = cblSideDishList;
+            ErC_Total = Convert.ToDouble(this.Session["total"]);
         }
     }
 }

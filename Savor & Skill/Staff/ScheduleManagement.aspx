@@ -108,7 +108,7 @@
                     <td>
                         <asp:DropDownList ID="ddlSelectCourse" runat="server" DataSourceID="sdsCourseList" DataTextField="courseTitle" DataValueField="courseID">
                         </asp:DropDownList>
-                        <asp:RequiredFieldValidator ID="RequiredFieldValidator3" runat="server" ControlToValidate="ddlSelectCourse" ErrorMessage="Please select a course" ForeColor="Red" SetFocusOnError="True">*</asp:RequiredFieldValidator>
+                        <asp:RequiredFieldValidator ID="rfvSelectCourse" runat="server" ControlToValidate="ddlSelectCourse" ErrorMessage="Please select a course" ForeColor="Red" SetFocusOnError="True">*</asp:RequiredFieldValidator>
                     </td>
                 </tr>
                 <tr>

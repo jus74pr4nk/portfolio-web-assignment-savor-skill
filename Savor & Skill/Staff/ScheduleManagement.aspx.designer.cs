@@ -24,13 +24,13 @@ namespace Savor___Skill.Staff
         protected global::System.Web.UI.WebControls.DropDownList ddlSelectCourse;
 
         /// <summary>
-        /// RequiredFieldValidator3 control.
+        /// rfvSelectCourse control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.RequiredFieldValidator RequiredFieldValidator3;
+        protected global::System.Web.UI.WebControls.RequiredFieldValidator rfvSelectCourse;
 
         /// <summary>
         /// cldDate control.
