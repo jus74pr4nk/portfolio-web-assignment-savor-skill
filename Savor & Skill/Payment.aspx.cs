@@ -7,6 +7,7 @@ using System.Linq;
 using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
+using System.Collections;
 
 namespace Savor___Skill
 {
@@ -174,11 +175,15 @@ namespace Savor___Skill
             //Course Title
             string title = "Course Title__";
 
+            //Array List to record schedule ID
+            ArrayList listScheduleID = new ArrayList();
+
             for(int i = 0; i < cblBreadList.Items.Count; i++)
             {
                 if (cblBreadList.Items[i].Selected)
                 {
                     title += cblBreadList.Items[i].Text.ToString() + "__";
+                    listScheduleID.Add(cblBreadList.Items[i].Value.ToString());
                 }
             }
 
@@ -187,6 +192,7 @@ namespace Savor___Skill
                 if (cblCakeList.Items[i].Selected)
                 {
                     title += cblCakeList.Items[i].Text.ToString() + "__";
+                    listScheduleID.Add(cblCakeList.Items[i].Value.ToString());
                 }
             }
 
@@ -195,6 +201,7 @@ namespace Savor___Skill
                 if (cblCookieList.Items[i].Selected)
                 {
                     title += cblCookieList.Items[i].Text.ToString() + "__";
+                    listScheduleID.Add(cblCookieList.Items[i].Value.ToString());
                 }
             }
 
@@ -203,6 +210,7 @@ namespace Savor___Skill
                 if (cblDessertList.Items[i].Selected)
                 {
                     title += cblDessertList.Items[i].Text.ToString() + "__";
+                    listScheduleID.Add(cblDessertList.Items[i].Value.ToString());
                 }
             }
 
@@ -211,6 +219,7 @@ namespace Savor___Skill
                 if (cblMainDishList.Items[i].Selected)
                 {
                     title += cblMainDishList.Items[i].Text.ToString() + "__";
+                    listScheduleID.Add(cblMainDishList.Items[i].Value.ToString());
                 }
             }
 
@@ -219,6 +228,7 @@ namespace Savor___Skill
                 if (cblSideDishList.Items[i].Selected)
                 {
                     title += cblSideDishList.Items[i].Text.ToString() + "__";
+                    listScheduleID.Add(cblSideDishList.Items[i].Value.ToString());
                 }
             }
 
@@ -298,6 +308,46 @@ namespace Savor___Skill
             }
 
             //Add new record(s) into Registration table
+            //1) Retrieve custID
+            string userName = Page.User.Identity.Name;
+
+            strRetrieve = "SELECT UserId FROM aspnet_Users WHERE UserName = @UserName;";
+            sqlCmd = new SqlCommand(strRetrieve, conn);
+            sqlCmd.Parameters.AddWithValue("@UserName", userName);
+            string custID = Convert.ToString(sqlCmd.ExecuteScalar());
+
+            //2) Get all selected Schedule ID(s)
+            //listScheduleID
+
+            //3) Get Date and Time
+            //Refer to paymentDate and paymentTime (line 242,245), variable name: date, time
+
+            //4) Get Payment ID
+            //newPaymentID
+
+            //5) Insert new record for each schedule ID in the list
+            //SQL Insert statement to be used:
+            string strInsertSchedule = "INSERT INTO Registration VALUES (@custID, @scheduleID, @regDate, @regTime, @paymentID);";
+
+            for (int i = 0; i < listScheduleID.Count; i++)
+            {
+                SqlCommand scheduleInsertCmd = new SqlCommand(strInsertSchedule, conn);
+                scheduleInsertCmd.Parameters.AddWithValue("@custID", custID);
+                scheduleInsertCmd.Parameters.AddWithValue("@scheduleID", listScheduleID[i].ToString());
+                scheduleInsertCmd.Parameters.AddWithValue("@regDate", Convert.ToDateTime(date));
+                scheduleInsertCmd.Parameters.AddWithValue("@regTime", Convert.ToDateTime(time));
+                scheduleInsertCmd.Parameters.AddWithValue("@paymentID", newPaymentID);
+                int insertResult = Convert.ToInt32(scheduleInsertCmd.ExecuteNonQuery());
+
+                if(insertResult == 1)
+                {
+                    string success;
+                }else
+                {
+                    string fail;
+                }
+            }
+
         }
 
         private void updateNoOfSeat(string scheduleID)

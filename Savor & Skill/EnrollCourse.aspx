@@ -79,6 +79,7 @@
                 <asp:CheckBoxList ID="cblBreadList" runat="server" DataSourceID="sdsBreadSchedule" DataTextField="Bread_Schedule" DataValueField="scheduleID" OnSelectedIndexChanged="cblBreadList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
                 <asp:SqlDataSource ID="sdsBreadSchedule" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(Course.courseTitle, ' Date: '), CAST(Schedule.courseDate AS VARCHAR)), ' Time: '), Schedule.courseTime), ' Number of Seat Left: '), CAST(Schedule.noSeatLeft AS VARCHAR)), ' Price: RM '), CAST(CAST(Course.coursePrice AS decimal(10,2)) AS VARCHAR)) AS Bread_Schedule, Schedule.scheduleID FROM Course INNER JOIN Schedule ON Course.courseID = Schedule.courseID WHERE (Course.category = 'Bread') AND (Schedule.noSeatLeft &gt; 0)"></asp:SqlDataSource>
+                <asp:Label ID="lblBreadNoCourse" runat="server" Text="Currently there is no course available in bread category." Visible="False"></asp:Label>
             </td>
         </tr>
         <tr>
@@ -88,6 +89,7 @@
                 <asp:CheckBoxList ID="cblCakeList" runat="server" DataSourceID="sdsCakeSchedule" DataTextField="Cake_Schedule" DataValueField="scheduleID" OnSelectedIndexChanged="cblCakeList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
                 <asp:SqlDataSource ID="sdsCakeSchedule" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(Course.courseTitle, ' Date: '), CAST(Schedule.courseDate AS VARCHAR)), ' Time: '), Schedule.courseTime), ' Number of Seat Left: '), CAST(Schedule.noSeatLeft AS VARCHAR)), ' Price: RM '), CAST(CAST(Course.coursePrice AS decimal(10,2)) AS VARCHAR)) AS Cake_Schedule, Schedule.scheduleID FROM Course INNER JOIN Schedule ON Course.courseID = Schedule.courseID WHERE (Course.category = 'Cake') AND (Schedule.noSeatLeft &gt; 0)"></asp:SqlDataSource>
+                <asp:Label ID="lblCakeNoCourse" runat="server" Text="Currently there is no course available in cake category." Visible="False"></asp:Label>
             </td>
         </tr>
         <tr>
@@ -97,6 +99,7 @@
                 <asp:CheckBoxList ID="cblCookieList" runat="server" DataSourceID="sdsCookieSchedule" DataTextField="Cookie_Schedule" DataValueField="scheduleID" OnSelectedIndexChanged="cblCookieList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
                 <asp:SqlDataSource ID="sdsCookieSchedule" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(Course.courseTitle, ' Date: '), CAST(Schedule.courseDate AS VARCHAR)), ' Time: '), Schedule.courseTime), ' Number of Seat Left: '), CAST(Schedule.noSeatLeft AS VARCHAR)), ' Price: RM '), CAST(CAST(Course.coursePrice AS decimal(10,2)) AS VARCHAR)) AS Cookie_Schedule, Schedule.scheduleID FROM Course INNER JOIN Schedule ON Course.courseID = Schedule.courseID WHERE (Course.category = 'Cookie') AND (Schedule.noSeatLeft &gt; 0)"></asp:SqlDataSource>
+                <asp:Label ID="lblCookieNoCourse" runat="server" Text="Currently there is no course available in cookie category." Visible="False"></asp:Label>
             </td>
         </tr>
         <tr>
@@ -106,6 +109,7 @@
                 <asp:CheckBoxList ID="cblDessertList" runat="server" DataSourceID="sdsDessertSchedule" DataTextField="Dessert_Schedule" DataValueField="scheduleID" OnSelectedIndexChanged="cblDessertList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
                 <asp:SqlDataSource ID="sdsDessertSchedule" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(Course.courseTitle, ' Date: '), CAST(Schedule.courseDate AS VARCHAR)), ' Time: '), Schedule.courseTime), ' Number of Seat Left: '), CAST(Schedule.noSeatLeft AS VARCHAR)), ' Price: RM '), CAST(CAST(Course.coursePrice AS decimal(10,2)) AS VARCHAR)) AS Dessert_Schedule, Schedule.scheduleID FROM Course INNER JOIN Schedule ON Course.courseID = Schedule.courseID WHERE (Course.category = 'Dessert') AND (Schedule.noSeatLeft &gt; 0)"></asp:SqlDataSource>
+                <asp:Label ID="lblDessertNoCourse" runat="server" Text="Currently there is no course available in dessert category." Visible="False"></asp:Label>
             </td>
         </tr>
         <tr>
@@ -115,6 +119,7 @@
                 <asp:CheckBoxList ID="cblMainDishList" runat="server" DataSourceID="sdsMainDishSchedule" DataTextField="Main_Dish_Schedule" DataValueField="scheduleID" OnSelectedIndexChanged="cblMainDishList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
                 <asp:SqlDataSource ID="sdsMainDishSchedule" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(Course.courseTitle, ' Date: '), CAST(Schedule.courseDate AS VARCHAR)), ' Time: '), Schedule.courseTime), ' Number of Seat Left: '), CAST(Schedule.noSeatLeft AS VARCHAR)), ' Price: RM '), CAST(CAST(Course.coursePrice AS decimal(10,2)) AS VARCHAR)) AS Main_Dish_Schedule, Schedule.scheduleID FROM Course INNER JOIN Schedule ON Course.courseID = Schedule.courseID WHERE (Course.category = 'Main Dish') AND (Schedule.noSeatLeft &gt; 0)"></asp:SqlDataSource>
+                <asp:Label ID="lblMainDishNoCourse" runat="server" Text="Currently there is no course available in main dish category." Visible="False"></asp:Label>
             </td>
         </tr>
         <tr>
@@ -124,6 +129,7 @@
                 <asp:CheckBoxList ID="cblSideDishList" runat="server" DataSourceID="sdsSideDishSchedule" DataTextField="Side_Dish_Schedule" DataValueField="scheduleID" OnSelectedIndexChanged="cblSideDishList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
                 <asp:SqlDataSource ID="sdsSideDishSchedule" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(Course.courseTitle, ' Date: '), CAST(Schedule.courseDate AS VARCHAR)), ' Time: '), Schedule.courseTime), ' Number of Seat Left: '), CAST(Schedule.noSeatLeft AS VARCHAR)), ' Price: RM '), CAST(CAST(Course.coursePrice AS decimal(10,2)) AS VARCHAR)) AS Side_Dish_Schedule, Schedule.scheduleID FROM Course INNER JOIN Schedule ON Course.courseID = Schedule.courseID WHERE (Course.category = 'Side Dish') AND (Schedule.noSeatLeft &gt; 0)"></asp:SqlDataSource>
+                <asp:Label ID="lblSideDishNoCourse" runat="server" Text="Currently there is no course available in side dish category." Visible="False"></asp:Label>
             </td>
         </tr>
     </table>

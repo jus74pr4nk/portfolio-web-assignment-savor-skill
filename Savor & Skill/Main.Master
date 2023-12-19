@@ -223,7 +223,8 @@
                                     
                                 <li><a href="AboutUs.aspx">About Us</a></li>
                                 <li>
-                                    <asp:HyperLink ID="login" runat="server" NavigateUrl="~/Profile.aspx">Profile</asp:HyperLink></li>
+                                    <asp:HyperLink ID="login" runat="server" NavigateUrl="~/Profile.aspx">Profile</asp:HyperLink>
+                                </li>
                             </ul>
                             
                             

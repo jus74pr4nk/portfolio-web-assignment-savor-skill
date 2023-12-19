@@ -33,6 +33,15 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.SqlDataSource sdsBreadSchedule;
 
         /// <summary>
+        /// lblBreadNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblBreadNoCourse;
+
+        /// <summary>
         /// cblCakeList control.
         /// </summary>
         /// <remarks>
@@ -49,6 +58,15 @@ namespace Savor___Skill
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.SqlDataSource sdsCakeSchedule;
+
+        /// <summary>
+        /// lblCakeNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblCakeNoCourse;
 
         /// <summary>
         /// cblCookieList control.
@@ -69,6 +87,15 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.SqlDataSource sdsCookieSchedule;
 
         /// <summary>
+        /// lblCookieNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblCookieNoCourse;
+
+        /// <summary>
         /// cblDessertList control.
         /// </summary>
         /// <remarks>
@@ -85,6 +112,15 @@ namespace Savor___Skill
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.SqlDataSource sdsDessertSchedule;
+
+        /// <summary>
+        /// lblDessertNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblDessertNoCourse;
 
         /// <summary>
         /// cblMainDishList control.
@@ -105,6 +141,15 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.SqlDataSource sdsMainDishSchedule;
 
         /// <summary>
+        /// lblMainDishNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblMainDishNoCourse;
+
+        /// <summary>
         /// cblSideDishList control.
         /// </summary>
         /// <remarks>
@@ -121,6 +166,15 @@ namespace Savor___Skill
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.SqlDataSource sdsSideDishSchedule;
+
+        /// <summary>
+        /// lblSideDishNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblSideDishNoCourse;
 
         /// <summary>
         /// lblSelectedCourse control.

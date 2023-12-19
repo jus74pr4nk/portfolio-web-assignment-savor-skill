@@ -1,5 +1,5 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Main.Master" AutoEventWireup="true" CodeBehind="Profile.aspx.cs" Inherits="Savor___Skill.Profile" %>
-<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
     <style type="text/css">
     .auto-style6 {
         width: 348px;
@@ -66,7 +66,9 @@
             <td class="auto-style6">&nbsp;</td>
             <td class="auto-style7">&nbsp;</td>
             <td>
-                <asp:LoginName ID="LoginName1" runat="server" Visible="False" />
+                <asp:LoginName ID="LoginName1" runat="server" ForeColor="Black" />
+                <br />
+                <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/EnrollCourse.aspx">HyperLink</asp:HyperLink>
             </td>
         </tr>
         <tr>
