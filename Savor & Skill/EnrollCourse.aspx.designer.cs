@@ -204,6 +204,15 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.Label lblTotal;
 
         /// <summary>
+        /// lblAlreadyEnroll control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblAlreadyEnroll;
+
+        /// <summary>
         /// btnEnroll control.
         /// </summary>
         /// <remarks>

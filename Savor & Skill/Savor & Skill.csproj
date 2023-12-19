@@ -180,7 +180,6 @@
     <Content Include="recipe\SideDish\SideDish9.jpg" />
     <Content Include="slider.xml" />
     <Content Include="Staff\CourseManagement.aspx" />
-    <Content Include="Staff\FeedbackView.aspx" />
     <Content Include="Staff\ScheduleManagement.aspx" />
     <Content Include="Staff\StaffMainPage.aspx" />
     <Content Include="Web.config" />
@@ -355,13 +354,6 @@
     </Compile>
     <Compile Include="Staff\CourseManagement.aspx.designer.cs">
       <DependentUpon>CourseManagement.aspx</DependentUpon>
-    </Compile>
-    <Compile Include="Staff\FeedbackView.aspx.cs">
-      <DependentUpon>FeedbackView.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="Staff\FeedbackView.aspx.designer.cs">
-      <DependentUpon>FeedbackView.aspx</DependentUpon>
     </Compile>
     <Compile Include="SideDish.aspx.cs">
       <DependentUpon>SideDish.aspx</DependentUpon>

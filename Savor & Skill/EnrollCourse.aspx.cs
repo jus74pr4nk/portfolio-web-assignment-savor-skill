@@ -8,6 +8,7 @@ using System.Web.UI.WebControls;
 using System.Configuration;
 using System.Data.SqlClient;
 using System.Reflection;
+using System.Collections;
 
 namespace Savor___Skill
 {
@@ -19,12 +20,43 @@ namespace Savor___Skill
             {
                 this.Session["noOfCourse"] = "0";
                 this.Session["total"] = "0";
+                
                 lblSelectedCourse.Text = (String)this.Session["str"];
                 lblNoOfCourse.Text = string.Empty;
                 lblNoCourseSelected.Visible = false;
                 btnProceed.Visible = false;
                 btnProceed.Enabled = false;
                 lblProceed.Text = string.Empty;
+
+                //Check which course current user has enrolled
+                SqlConnection conn;
+                string strCon = ConfigurationManager.ConnectionStrings["LocalSqlServer"].ConnectionString;
+                //"SAVORSKILLDB";
+                conn = new SqlConnection(strCon);
+                conn.Open();
+
+                //1) Retrieve custID
+                string userName = Page.User.Identity.Name;//Current user login name
+                string strRetrieve = "SELECT UserId FROM aspnet_Users WHERE UserName = @UserName;";
+                SqlCommand sqlCmd = new SqlCommand(strRetrieve, conn);
+                sqlCmd.Parameters.AddWithValue("@UserName", userName);
+                string custID = Convert.ToString(sqlCmd.ExecuteScalar());
+
+                //2) Retrieve all scheduleID from Registration table
+                string retrieveScheduleID = "SELECT scheduleID FROM Registration WHERE custID = @custID;";
+                sqlCmd = new SqlCommand(retrieveScheduleID, conn);
+                sqlCmd.Parameters.AddWithValue("@custID", custID);
+                SqlDataReader scheduleIDList = sqlCmd.ExecuteReader();
+
+                //3) Store scheduleID into session variable to prevent lost because of loading master page
+                int count = 0;
+                while(scheduleIDList.Read())
+                {
+                    this.Session.Add("scheduleIDList", scheduleIDList["scheduleID"]);
+                    count++;
+                }
+
+                this.Session["count"] = count.ToString();
             }
         }
 
@@ -209,10 +241,44 @@ namespace Savor___Skill
         protected void btnEnroll_Click(object sender, EventArgs e)
         {
             int noOfCourse = Convert.ToInt32(this.Session["noOfCourse"]);
+            int noOfEnrolledCourse = Convert.ToInt32(this.Session["count"]);
+            //ArrayList listScheduleID = new ArrayList();
+            string[] listScheduleID = new string[noOfEnrolledCourse];
+
             if (noOfCourse < 1)
             {
                 lblNoCourseSelected.Visible = true;
                 lblProceed.Text = "Please check again before proceed to payment.";
+                btnProceed.Visible = false;
+                btnProceed.Enabled = false;
+            }//Determine which schedule has been registered. if user chooses the same one, prompt message
+            else if(noOfEnrolledCourse > 0)
+            {
+                lblAlreadyEnroll.Text = "You cannot proceed to payment. Because you already have enrolled in the course below: " + "<br />";
+                int startIndex = 0;
+                //--------------------------------------------------------------------------------------------------------CONTINUE HERE
+                foreach (ListItem item in (ListItemCollection)Session["scheduleIDList"])
+                {
+                    if(startIndex < noOfEnrolledCourse)
+                    {
+                        listScheduleID[startIndex] = item.Text;
+                        startIndex++;
+                    }
+                }
+
+                int numbering = 1;
+                //Bread
+                for (int i = 0; i < cblBreadList.Items.Count; i++)
+                {
+                    if (cblBreadList.Items[i].Selected)
+                    {
+                        if (listScheduleID[i].Equals(cblBreadList.Items[i].Value.ToString()))
+                        {
+                            lblAlreadyEnroll.Text += numbering + ") " + cblBreadList.Items[i].Text + "<br />";
+                        }
+                    }
+                }
+
                 btnProceed.Visible = false;
                 btnProceed.Enabled = false;
             }

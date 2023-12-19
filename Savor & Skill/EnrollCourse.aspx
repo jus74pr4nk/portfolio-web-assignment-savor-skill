@@ -161,7 +161,8 @@
             <td class="auto-style7">&nbsp;</td>
             <td class="auto-style8">&nbsp;</td>
             <td>
-                &nbsp;</td>
+                <asp:Label ID="lblAlreadyEnroll" runat="server"></asp:Label>
+            </td>
         </tr>
         <tr>
             <td class="auto-style7">&nbsp;</td>

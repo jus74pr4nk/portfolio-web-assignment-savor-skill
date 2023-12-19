@@ -8,6 +8,7 @@ using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 using System.Collections;
+using System.Data.SqlTypes;
 
 namespace Savor___Skill
 {
@@ -342,11 +343,14 @@ namespace Savor___Skill
                 if(insertResult == 1)
                 {
                     string success;
+                    updateNoLessonReg(custID);
                 }else
                 {
                     string fail;
                 }
             }
+
+            conn.Close();
 
         }
 
@@ -384,6 +388,31 @@ namespace Savor___Skill
                 string msg = "Fail";
             }
 
+        }
+
+        private void updateNoLessonReg(string custID)
+        {
+            //SQL Statement
+            SqlConnection conn;
+            string strCon = ConfigurationManager.ConnectionStrings["LocalSqlServer"].ConnectionString;
+            //"SAVORSKILLDB";
+            conn = new SqlConnection(strCon);
+            conn.Open();
+
+            //Update Statement
+            string strUpdate = "UPDATE Profile SET noLessonReg = noLessonReg + 1 WHERE custID = @custID";
+            SqlCommand sqlCmd = new SqlCommand(strUpdate, conn);
+            sqlCmd.Parameters.AddWithValue("@custID", custID);
+            int result = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
+
+            if (result == 1)
+            {
+                string msg = "Success";
+            }
+            else
+            {
+                string msg = "Fail";
+            }
         }
     }
 }
