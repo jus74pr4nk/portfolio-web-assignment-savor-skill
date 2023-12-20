@@ -229,7 +229,7 @@
                 
             </tr>
             <tr>
-                <td colspan="3 ">Select the schedule you want to edit / delete</td>
+                <td colspan="3 ">Select the schedule you want to delete</td>
             </tr>
             <tr>
                 <td colspan="3">&nbsp;</td>

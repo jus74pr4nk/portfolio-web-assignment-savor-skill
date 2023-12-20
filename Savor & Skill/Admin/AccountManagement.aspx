@@ -2,4 +2,110 @@
 
 
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-        </asp:Content>
+
+    <table style="width:100%;">
+        <tr>
+            <td colspan="3">Account Management</td>
+        </tr>
+        <tr>
+            <td colspan="3">Delete the account if the account is inactive for a long time.</td>
+        </tr>
+        <tr>
+            <td colspan="3">1) List of accounts:</td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <asp:GridView ID="gvAccountList" runat="server" AllowPaging="True" AllowSorting="True" AutoGenerateColumns="False" DataKeyNames="custID" DataSourceID="sdsAccountList">
+                    <Columns>
+                        <asp:CommandField ShowSelectButton="True" />
+                        <asp:BoundField DataField="custID" HeaderText="custID" ReadOnly="True" SortExpression="custID" />
+                        <asp:BoundField DataField="UserName" HeaderText="UserName" SortExpression="UserName" />
+                        <asp:BoundField DataField="custName" HeaderText="custName" SortExpression="custName" />
+                        <asp:BoundField DataField="LastActivityDate" HeaderText="LastActivityDate" SortExpression="LastActivityDate" />
+                    </Columns>
+                </asp:GridView>
+                <asp:SqlDataSource ID="sdsAccountList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT Profile.custID, aspnet_Users.UserName, Profile.custName, aspnet_Users.LastActivityDate FROM Profile INNER JOIN aspnet_Users ON Profile.custID = aspnet_Users.UserId"></asp:SqlDataSource>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3">Choose an account row by clicking the &quot;Select&quot; to view the Profile information of the account selected.<br />
+                Click the cell header to apply sorting.</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+        <tr>
+            <td colspan="3">2) Detail of the account</td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <asp:DetailsView ID="dvAccountDetails" runat="server" Height="50px" Width="125px" AutoGenerateRows="False" DataKeyNames="custID" DataSourceID="sdsAccountDetails">
+                    <Fields>
+                        <asp:BoundField DataField="custID" HeaderText="custID" ReadOnly="True" SortExpression="custID" />
+                        <asp:BoundField DataField="custName" HeaderText="custName" SortExpression="custName" />
+                        <asp:BoundField DataField="custDOB" HeaderText="custDOB" SortExpression="custDOB" />
+                        <asp:BoundField DataField="joinDate" HeaderText="joinDate" SortExpression="joinDate" />
+                        <asp:BoundField DataField="noLessonReg" HeaderText="noLessonReg" SortExpression="noLessonReg" />
+                        <asp:BoundField DataField="custAddress" HeaderText="custAddress" SortExpression="custAddress" />
+                        <asp:BoundField DataField="custContact" HeaderText="custContact" SortExpression="custContact" />
+                    </Fields>
+                </asp:DetailsView>
+                <asp:SqlDataSource ID="sdsAccountDetails" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT custID, custName, custDOB, joinDate, noLessonReg, custAddress, custContact FROM Profile WHERE (custID = @custID)">
+                    <SelectParameters>
+                        <asp:ControlParameter ControlID="gvAccountList" Name="custID" PropertyName="SelectedValue" />
+                    </SelectParameters>
+                </asp:SqlDataSource>
+            </td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+        <tr>
+            <td colspan="3">Your account selection based on &nbsp;&quot;1)&quot;.</td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <asp:DetailsView ID="dvSelectedAccount" runat="server" AutoGenerateRows="False" DataKeyNames="custID" DataSourceID="sdsSelectedAccount" Height="50px" Width="125px">
+                    <Fields>
+                        <asp:BoundField DataField="custID" HeaderText="custID" ReadOnly="True" SortExpression="custID" />
+                        <asp:BoundField DataField="UserName" HeaderText="UserName" SortExpression="UserName" />
+                        <asp:BoundField DataField="custName" HeaderText="custName" SortExpression="custName" />
+                        <asp:BoundField DataField="LastActivityDate" HeaderText="LastActivityDate" SortExpression="LastActivityDate" />
+                    </Fields>
+                </asp:DetailsView>
+                <asp:SqlDataSource ID="sdsSelectedAccount" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT Profile.custID, aspnet_Users.UserName, Profile.custName, aspnet_Users.LastActivityDate FROM aspnet_Users INNER JOIN Profile ON aspnet_Users.UserId = Profile.custID WHERE (Profile.custID = @custID)">
+                    <SelectParameters>
+                        <asp:ControlParameter ControlID="gvAccountList" Name="custID" PropertyName="SelectedValue" />
+                    </SelectParameters>
+                </asp:SqlDataSource>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <asp:Button ID="btnDelete" runat="server" OnClick="btnDelete_Click" Text="Delete" />
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3">&nbsp;</td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                <asp:Label ID="lblConfirm" runat="server" ForeColor="Red" Text="Are you sure you want to delete this account? &lt;br /&gt; (Note: The process is irreversible after the account is deleted)"></asp:Label>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <asp:Button ID="btnYes" runat="server" OnClick="btnYes_Click" Text="Yes" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <asp:Button ID="btnNo" runat="server" OnClick="btnNo_Click" Text="No" />
+            </td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </table>
+
+</asp:Content>
