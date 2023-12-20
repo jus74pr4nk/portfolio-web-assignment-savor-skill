@@ -22,51 +22,52 @@
             <td class="auto-style6">Name</td>
             <td class="auto-style7">:</td>
             <td>
-                <asp:TextBox ID="TextBox1" runat="server"></asp:TextBox>
-                <asp:RequiredFieldValidator ID="rfvName" runat="server" ErrorMessage="Please enter a name">*</asp:RequiredFieldValidator>
+                <asp:TextBox ID="txtName" runat="server" AutoPostBack="True" OnTextChanged="txtName_TextChanged"></asp:TextBox>
+                <asp:RequiredFieldValidator ID="rfvName" runat="server" ErrorMessage="Please enter a name" ControlToValidate="txtName" ForeColor="Red">*</asp:RequiredFieldValidator>
             </td>
         </tr>
         <tr>
             <td class="auto-style6">Date of Birth</td>
             <td class="auto-style7">:</td>
             <td>
-                <asp:Calendar ID="Calendar1" runat="server"></asp:Calendar>
+                <asp:Calendar ID="cldDOB" runat="server" OnSelectionChanged="cldDOB_SelectionChanged"></asp:Calendar>
                 <br />
                 Selected Date:
                 <asp:Label ID="lblSelectDOB" runat="server"></asp:Label>
                 <br />
                 <br />
-                <asp:Label ID="lblDOBErrMsg" runat="server"></asp:Label>
+                <asp:Label ID="lblDOBErrMsg" runat="server" ForeColor="Red">* Bith date should not greater than today&#39;s date</asp:Label>
             </td>
         </tr>
         <tr>
             <td class="auto-style6">Address</td>
             <td class="auto-style7">:</td>
             <td>
-                <asp:TextBox ID="TextBox2" runat="server"></asp:TextBox>
-                <asp:RequiredFieldValidator ID="rfvAddress" runat="server" ErrorMessage="Please enter an address">*</asp:RequiredFieldValidator>
+                <asp:TextBox ID="txtAddress" runat="server" AutoPostBack="True" OnTextChanged="txtAddress_TextChanged" TextMode="MultiLine"></asp:TextBox>
+                <asp:RequiredFieldValidator ID="rfvAddress" runat="server" ErrorMessage="Please enter an address" ControlToValidate="txtAddress" ForeColor="Red">*</asp:RequiredFieldValidator>
             </td>
         </tr>
         <tr>
             <td class="auto-style6">Contact</td>
             <td class="auto-style7">:</td>
             <td>
-                <asp:TextBox ID="TextBox3" runat="server"></asp:TextBox>
-                <asp:RequiredFieldValidator ID="rfvContact" runat="server" ErrorMessage="Please enter a contact number">*</asp:RequiredFieldValidator>
+                <asp:TextBox ID="txtContact" runat="server" AutoPostBack="True" OnTextChanged="txtContact_TextChanged"></asp:TextBox>
+                <asp:RequiredFieldValidator ID="rfvContact" runat="server" ErrorMessage="Please enter a contact number" ControlToValidate="txtContact" ForeColor="Red">*</asp:RequiredFieldValidator>
+                <asp:RegularExpressionValidator ID="revContact" runat="server" ControlToValidate="txtContact" ErrorMessage="Please enter a valid contact number" ForeColor="Red" ValidationExpression="\d{10,11}">*</asp:RegularExpressionValidator>
             </td>
         </tr>
         <tr>
             <td class="auto-style6">&nbsp;</td>
             <td class="auto-style7">&nbsp;</td>
             <td>
-                <asp:ValidationSummary ID="ValidationSummary1" runat="server" />
+                <asp:ValidationSummary ID="ValidationSummary1" runat="server" ForeColor="Red" />
             </td>
         </tr>
         <tr>
             <td class="auto-style6">&nbsp;</td>
             <td class="auto-style7">&nbsp;</td>
             <td>
-                <asp:Button ID="btnSubmit" runat="server" Text="Submit" />
+                <asp:Button ID="btnSubmit" runat="server" Text="Submit" OnClick="btnSubmit_Click" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
                 <asp:Button ID="btnCancel" runat="server" Text="Cancel" />
             </td>

@@ -66,8 +66,6 @@
             <td class="auto-style6">&nbsp;</td>
             <td class="auto-style7">&nbsp;</td>
             <td>
-                <asp:LoginName ID="LoginName1" runat="server" ForeColor="Black" />
-                <br />
                 <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/EnrollCourse.aspx">HyperLink</asp:HyperLink>
             </td>
         </tr>
@@ -76,6 +74,9 @@
             <td class="auto-style7">&nbsp;</td>
             <td>
                 <asp:Button ID="btnEditProfile" runat="server" Text="Edit Profile" OnClick="btnEditProfile_Click" PostBackUrl="~/MyProfile/EditProfile.aspx" />
+                <br />
+                <br />
+                <asp:LoginStatus ID="LoginStatus1" runat="server" />
             </td>
         </tr>
     </table>

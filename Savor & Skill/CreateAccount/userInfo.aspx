@@ -195,7 +195,7 @@
         <asp:Label ID="AddressLabel" runat="server">Address*:</asp:Label>
     </td>
     <td>
-        <asp:TextBox ID="txtAddress" runat="server" BackColor="#FFE4ED" AutoPostBack="True" OnTextChanged="txtAddress_TextChanged"></asp:TextBox>
+        <asp:TextBox ID="txtAddress" runat="server" BackColor="#FFE4ED" AutoPostBack="True" OnTextChanged="txtAddress_TextChanged" TextMode="MultiLine"></asp:TextBox>
         <asp:RequiredFieldValidator ID="AddressRequired" runat="server" ErrorMessage="You must enter your home address" ControlToValidate="txtAddress" ForeColor="Red">*</asp:RequiredFieldValidator>
     </td>
 </tr>
@@ -221,7 +221,7 @@
 </tr>
             </table>
             <br />
-            <asp:Button ID="btnNext" runat="server" OnClick="btnNext_Click" Text="Next" PostBackUrl="~/CreateAccount/CreateAccount.aspx" />
+            <asp:Button ID="btnNext" runat="server" Text="Next" PostBackUrl="~/CreateAccount/CreateAccount.aspx" />
         </div>
     </div>
     </form>
