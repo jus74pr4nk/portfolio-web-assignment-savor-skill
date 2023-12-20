@@ -388,6 +388,8 @@ namespace Savor___Skill
                 string msg = "Fail";
             }
 
+            conn.Close();
+
         }
 
         private void updateNoLessonReg(string custID)
@@ -413,6 +415,8 @@ namespace Savor___Skill
             {
                 string msg = "Fail";
             }
+
+            conn.Close();
         }
     }
 }

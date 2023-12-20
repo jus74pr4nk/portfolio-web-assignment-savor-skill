@@ -56,7 +56,48 @@ namespace Savor___Skill.MyProfile
 
         protected void btnSubmit_Click(object sender, EventArgs e)
         {
-            //Continue here --- Update Profile table record
+            //Read the new input
+            string newName = txtName.Text;
+            DateTime date = cldDOB.SelectedDate;
+            string newDateStr = date.ToShortDateString();
+            string newAddress = txtAddress.Text;
+            string newContact = txtContact.Text;
+
+            //Retrieve authenticated user's profile information from Profile table
+            SqlConnection conn;
+            string strCon = ConfigurationManager.ConnectionStrings["LocalSqlServer"].ConnectionString;
+            //"SAVORSKILLDB";
+            conn = new SqlConnection(strCon);
+            conn.Open();
+
+            //1) Retrieve custID
+            string userName = Page.User.Identity.Name;//Current user login name
+            string strRetrieve = "SELECT UserId FROM aspnet_Users WHERE UserName = @UserName;";
+            SqlCommand sqlCmd = new SqlCommand(strRetrieve, conn);
+            sqlCmd.Parameters.AddWithValue("@UserName", userName);
+            string custID = Convert.ToString(sqlCmd.ExecuteScalar());
+
+            //2) Update statement
+            string updateStatement = "UPDATE Profile SET custName = @custName, custDOB = @custDOB, custAddress = @custAddress, custContact = @custContact WHERE custID = @custID;";
+            SqlCommand updateCommand = new SqlCommand(updateStatement, conn);
+            updateCommand.Parameters.AddWithValue("@custName", newName);
+            updateCommand.Parameters.AddWithValue("@custDOB", Convert.ToDateTime(newDateStr));
+            updateCommand.Parameters.AddWithValue("@custAddress", newAddress);
+            updateCommand.Parameters.AddWithValue("@custContact", newContact);
+            updateCommand.Parameters.AddWithValue("@custID", custID);
+            int result = Convert.ToInt32(updateCommand.ExecuteNonQuery());
+
+            if(result == 1)
+            {
+                string msg = "Success";
+            }else
+            {
+                string msg = "Fail";
+            }
+
+            conn.Close();
+
+            Response.Redirect("~/Profile.aspx");
         }
 
         protected void cldDOB_SelectionChanged(object sender, EventArgs e)
@@ -184,6 +225,16 @@ namespace Savor___Skill.MyProfile
         protected void txtContact_TextChanged(object sender, EventArgs e)
         {
             checkAllInput();
+        }
+
+        protected void btnCancel_Click(object sender, EventArgs e)
+        {
+            txtName.Text = string.Empty;
+            cldDOB.SelectedDate = DateTime.Now.AddDays(1);
+            txtContact.Text = string.Empty;
+            txtAddress.Text = string.Empty;
+
+            Response.Redirect("~/Profile.aspx");
         }
     }
 }
