@@ -49,12 +49,16 @@ namespace Savor___Skill
                 SqlDataReader scheduleIDList = sqlCmd.ExecuteReader();
 
                 //3) Store scheduleID into session variable to prevent lost because of loading master page
+                Session["scheduleIDList"] = new ArrayList();
+                ArrayList arrayID = new ArrayList();
                 int count = 0;
                 while(scheduleIDList.Read())
                 {
-                    this.Session.Add("scheduleIDList", scheduleIDList["scheduleID"]);
+                    arrayID.Add(scheduleIDList["scheduleID"].ToString());
                     count++;
                 }
+
+                Session["scheduleIDList"] = arrayID;
 
                 this.Session["count"] = count.ToString();
             }
@@ -143,13 +147,14 @@ namespace Savor___Skill
             btnProceed.Enabled = false;
             double total = 0.00f;
             this.Session["str"] = "";
+
             int j = 0;
             //Bread
             for (int i = 0; i < cblBreadList.Items.Count; i++)
             {
                 if (cblBreadList.Items[i].Selected)
                 {
-                    this.Session["str"] += (j + 1) + ") " + cblBreadList.Items[i].Text.ToString() + "\n";
+                    this.Session["str"] += (j + 1) + ") " + cblBreadList.Items[i].Text.ToString() + "<br />";
                     total += getPrice(cblBreadList.Items[i].Value.ToString());
                     j++;
                 }
@@ -160,7 +165,7 @@ namespace Savor___Skill
             {
                 if (cblCakeList.Items[i].Selected)
                 {
-                    this.Session["str"] += (j + 1) + ") " + cblCakeList.Items[i].Text.ToString() + "\n";
+                    this.Session["str"] += (j + 1) + ") " + cblCakeList.Items[i].Text.ToString() + "<br />";
                     total += getPrice(cblCakeList.Items[i].Value.ToString());
                     j++;
                 }
@@ -171,7 +176,7 @@ namespace Savor___Skill
             {
                 if (cblCookieList.Items[i].Selected)
                 {
-                    this.Session["str"] += (j + 1) + ") " + cblCookieList.Items[i].Text.ToString() + "\n";
+                    this.Session["str"] += (j + 1) + ") " + cblCookieList.Items[i].Text.ToString() + "<br />";
                     total += getPrice(cblCookieList.Items[i].Value.ToString());
                     j++;
                 }
@@ -182,7 +187,7 @@ namespace Savor___Skill
             {
                 if (cblDessertList.Items[i].Selected)
                 {
-                    this.Session["str"] += (j + 1) + ") " + cblDessertList.Items[i].Text.ToString() + "\n";
+                    this.Session["str"] += (j + 1) + ") " + cblDessertList.Items[i].Text.ToString() + "<br />";
                     total += getPrice(cblDessertList.Items[i].Value.ToString());
                     j++;
                 }
@@ -193,7 +198,7 @@ namespace Savor___Skill
             {
                 if (cblMainDishList.Items[i].Selected)
                 {
-                    this.Session["str"] += (j + 1) + ") " + cblMainDishList.Items[i].Text.ToString() + "\n";
+                    this.Session["str"] += (j + 1) + ") " + cblMainDishList.Items[i].Text.ToString() + "<br />";
                     total += getPrice(cblMainDishList.Items[i].Value.ToString());
                     j++;
                 }
@@ -204,7 +209,7 @@ namespace Savor___Skill
             {
                 if (cblSideDishList.Items[i].Selected)
                 {
-                    this.Session["str"] += (j + 1) + ") " + cblSideDishList.Items[i].Text.ToString() + "\n";
+                    this.Session["str"] += (j + 1) + ") " + cblSideDishList.Items[i].Text.ToString() + "<br />";
                     total += getPrice(cblSideDishList.Items[i].Value.ToString());
                     j++;
                 }
@@ -256,12 +261,14 @@ namespace Savor___Skill
             {
                 lblAlreadyEnroll.Text = "You cannot proceed to payment. Because you already have enrolled in the course below: " + "<br />";
                 int startIndex = 0;
-                //--------------------------------------------------------------------------------------------------------CONTINUE HERE
-                foreach (ListItem item in (ListItemCollection)Session["scheduleIDList"])
+                ArrayList scheduleIDArray = new ArrayList();
+                scheduleIDArray = (ArrayList)Session["scheduleIDList"];
+                
+                foreach (var item in scheduleIDArray)
                 {
-                    if(startIndex < noOfEnrolledCourse)
+                    if (startIndex < noOfEnrolledCourse)
                     {
-                        listScheduleID[startIndex] = item.Text;
+                        listScheduleID[startIndex] = item.ToString();
                         startIndex++;
                     }
                 }
@@ -272,9 +279,29 @@ namespace Savor___Skill
                 {
                     if (cblBreadList.Items[i].Selected)
                     {
-                        if (listScheduleID[i].Equals(cblBreadList.Items[i].Value.ToString()))
+                        for(int j = 0; j < listScheduleID.Length; j++)
                         {
-                            lblAlreadyEnroll.Text += numbering + ") " + cblBreadList.Items[i].Text + "<br />";
+                            if (listScheduleID[j].Equals(cblBreadList.Items[i].Value.ToString()))
+                            {
+                                lblAlreadyEnroll.Text += numbering + ") " + cblBreadList.Items[i].Text + "<br />";
+                                numbering++;
+                            }
+                        }
+                    }
+                }
+
+                //Cake
+                for (int i = 0; i < cblCakeList.Items.Count; i++)
+                {
+                    if (cblCakeList.Items[i].Selected)
+                    {
+                        for (int j = 0; j < listScheduleID.Length; j++)
+                        {
+                            if (listScheduleID[j].Equals(cblCakeList.Items[i].Value.ToString()))
+                            {
+                                lblAlreadyEnroll.Text += numbering + ") " + cblCakeList.Items[i].Text + "<br />";
+                                numbering++;
+                            }
                         }
                     }
                 }
@@ -347,6 +374,15 @@ namespace Savor___Skill
                     cblSideDishList.Items[i].Selected = false;
                 }
             }
+
+            lblSelectedCourse.Text = "";
+            lblNoOfCourse.Text = "";
+            lblNoCourseSelected.Visible = false;
+            lblAlreadyEnroll.Text = "";
+            lblTotal.Text = "";
+            lblProceed.Text = "";
+            btnProceed.Visible = false;
+            btnProceed.Enabled = false;
         }
 
         protected void btnProceed_Click(object sender, EventArgs e)
