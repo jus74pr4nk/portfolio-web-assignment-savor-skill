@@ -90,7 +90,9 @@
             </td>
         </tr>
         <tr>
-            <td colspan="3">&nbsp;</td>
+            <td colspan="3">
+                <asp:Label ID="lblNoAccount" runat="server" ForeColor="Red"></asp:Label>
+            </td>
         </tr>
         <tr>
             <td colspan="3">
@@ -102,6 +104,13 @@
                 <asp:Button ID="btnYes" runat="server" OnClick="btnYes_Click" Text="Yes" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
                 <asp:Button ID="btnNo" runat="server" OnClick="btnNo_Click" Text="No" />
+            </td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>
+                <asp:Label ID="lblUserInRole" runat="server"></asp:Label>
             </td>
             <td>&nbsp;</td>
             <td>&nbsp;</td>

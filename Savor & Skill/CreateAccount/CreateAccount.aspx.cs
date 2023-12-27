@@ -58,7 +58,7 @@ namespace Savor___Skill.CreateAccount
             sqlCmd.Parameters.AddWithValue("@userID", userID);
             sqlCmd.Parameters.AddWithValue("@userName", name);
             sqlCmd.Parameters.AddWithValue("@DOB", Convert.ToDateTime(dateBirth));
-            sqlCmd.Parameters.AddWithValue("@joinDate", dateTime.ToShortDateString());
+            sqlCmd.Parameters.AddWithValue("@joinDate", Convert.ToDateTime(dateTime.ToShortDateString()));
             sqlCmd.Parameters.AddWithValue("@numOfLesson", initLesson);
             sqlCmd.Parameters.AddWithValue("@address", userAddress);
             sqlCmd.Parameters.AddWithValue("@contact", userContact);

@@ -78,6 +78,15 @@ namespace Savor___Skill.Admin
         protected global::System.Web.UI.WebControls.Button btnDelete;
 
         /// <summary>
+        /// lblNoAccount control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblNoAccount;
+
+        /// <summary>
         /// lblConfirm control.
         /// </summary>
         /// <remarks>
@@ -103,5 +112,14 @@ namespace Savor___Skill.Admin
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Button btnNo;
+
+        /// <summary>
+        /// lblUserInRole control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblUserInRole;
     }
 }
