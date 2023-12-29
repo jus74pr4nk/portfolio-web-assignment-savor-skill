@@ -93,6 +93,7 @@
     <Content Include="Cookie.aspx" />
     <Content Include="Course.aspx" />
     <Content Include="CreateAccount\CreateAccount.aspx" />
+    <Content Include="CreateAccount\ProfileInfo.aspx" />
     <Content Include="CreateAccount\userInfo.aspx" />
     <Content Include="Dessert.aspx" />
     <Content Include="EnrollCourse.aspx" />
@@ -270,6 +271,13 @@
     </Compile>
     <Compile Include="CreateAccount\CreateAccount.aspx.designer.cs">
       <DependentUpon>CreateAccount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateAccount\ProfileInfo.aspx.cs">
+      <DependentUpon>ProfileInfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateAccount\ProfileInfo.aspx.designer.cs">
+      <DependentUpon>ProfileInfo.aspx</DependentUpon>
     </Compile>
     <Compile Include="CreateAccount\userInfo.aspx.cs">
       <DependentUpon>userInfo.aspx</DependentUpon>

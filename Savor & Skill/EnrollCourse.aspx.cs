@@ -52,6 +52,7 @@ namespace Savor___Skill
                 Session["scheduleIDList"] = new ArrayList();
                 ArrayList arrayID = new ArrayList();
                 int count = 0;
+                
                 while(scheduleIDList.Read())
                 {
                     arrayID.Add(scheduleIDList["scheduleID"].ToString());
@@ -150,13 +151,20 @@ namespace Savor___Skill
 
             int j = 0;
             //Bread
-            for (int i = 0; i < cblBreadList.Items.Count; i++)
+            if (cblBreadList.Items.Count < 1)
             {
-                if (cblBreadList.Items[i].Selected)
+                lblBreadNoCourse.Visible = true;
+            }
+            else
+            {
+                for (int i = 0; i < cblBreadList.Items.Count; i++)
                 {
-                    this.Session["str"] += (j + 1) + ") " + cblBreadList.Items[i].Text.ToString() + "<br />";
-                    total += getPrice(cblBreadList.Items[i].Value.ToString());
-                    j++;
+                    if (cblBreadList.Items[i].Selected)
+                    {
+                        this.Session["str"] += (j + 1) + ") " + cblBreadList.Items[i].Text.ToString() + "<br />";
+                        total += getPrice(cblBreadList.Items[i].Value.ToString());
+                        j++;
+                    }
                 }
             }
 
@@ -257,13 +265,14 @@ namespace Savor___Skill
                 btnProceed.Visible = false;
                 btnProceed.Enabled = false;
             }//Determine which schedule has been registered. if user chooses the same one, prompt message
-            else if(noOfEnrolledCourse > 0)
+            else
             {
-                lblAlreadyEnroll.Text = "You cannot proceed to payment. Because you already have enrolled in the course below: " + "<br />";
+                string msg = "";
                 int startIndex = 0;
+                int enrolledCourseNo = 0;
                 ArrayList scheduleIDArray = new ArrayList();
                 scheduleIDArray = (ArrayList)Session["scheduleIDList"];
-                
+
                 foreach (var item in scheduleIDArray)
                 {
                     if (startIndex < noOfEnrolledCourse)
@@ -279,11 +288,12 @@ namespace Savor___Skill
                 {
                     if (cblBreadList.Items[i].Selected)
                     {
-                        for(int j = 0; j < listScheduleID.Length; j++)
+                        for (int j = 0; j < listScheduleID.Length; j++)
                         {
                             if (listScheduleID[j].Equals(cblBreadList.Items[i].Value.ToString()))
                             {
-                                lblAlreadyEnroll.Text += numbering + ") " + cblBreadList.Items[i].Text + "<br />";
+                                enrolledCourseNo++;
+                                msg += numbering + ") " + cblBreadList.Items[i].Text + "<br />";
                                 numbering++;
                             }
                         }
@@ -299,22 +309,95 @@ namespace Savor___Skill
                         {
                             if (listScheduleID[j].Equals(cblCakeList.Items[i].Value.ToString()))
                             {
-                                lblAlreadyEnroll.Text += numbering + ") " + cblCakeList.Items[i].Text + "<br />";
+                                enrolledCourseNo++;
+                                msg += numbering + ") " + cblCakeList.Items[i].Text + "<br />";
                                 numbering++;
                             }
                         }
                     }
                 }
 
-                btnProceed.Visible = false;
-                btnProceed.Enabled = false;
-            }
-            else
-            {
-                lblNoCourseSelected.Visible = false;
-                lblProceed.Text = "You can proceed to payment. Welcome! Press the button below.";
-                btnProceed.Visible = true;
-                btnProceed.Enabled = true;
+                //Cookie
+                for (int i = 0; i < cblCookieList.Items.Count; i++)
+                {
+                    if (cblCookieList.Items[i].Selected)
+                    {
+                        for (int j = 0; j < listScheduleID.Length; j++)
+                        {
+                            if (listScheduleID[j].Equals(cblCookieList.Items[i].Value.ToString()))
+                            {
+                                enrolledCourseNo++;
+                                msg += numbering + ") " + cblCookieList.Items[i].Text + "<br />";
+                                numbering++;
+                            }
+                        }
+                    }
+                }
+
+                //Dessert
+                for (int i = 0; i < cblDessertList.Items.Count; i++)
+                {
+                    if (cblDessertList.Items[i].Selected)
+                    {
+                        for (int j = 0; j < listScheduleID.Length; j++)
+                        {
+                            if (listScheduleID[j].Equals(cblDessertList.Items[i].Value.ToString()))
+                            {
+                                enrolledCourseNo++;
+                                msg += numbering + ") " + cblDessertList.Items[i].Text + "<br />";
+                                numbering++;
+                            }
+                        }
+                    }
+                }
+
+                //Main Dish
+                for (int i = 0; i < cblMainDishList.Items.Count; i++)
+                {
+                    if (cblMainDishList.Items[i].Selected)
+                    {
+                        for (int j = 0; j < listScheduleID.Length; j++)
+                        {
+                            if (listScheduleID[j].Equals(cblMainDishList.Items[i].Value.ToString()))
+                            {
+                                enrolledCourseNo++;
+                                msg += numbering + ") " + cblMainDishList.Items[i].Text + "<br />";
+                                numbering++;
+                            }
+                        }
+                    }
+                }
+
+                //Side Dish
+                for (int i = 0; i < cblSideDishList.Items.Count; i++)
+                {
+                    if (cblSideDishList.Items[i].Selected)
+                    {
+                        for (int j = 0; j < listScheduleID.Length; j++)
+                        {
+                            if (listScheduleID[j].Equals(cblSideDishList.Items[i].Value.ToString()))
+                            {
+                                enrolledCourseNo++;
+                                msg += numbering + ") " + cblSideDishList.Items[i].Text + "<br />";
+                                numbering++;
+                            }
+                        }
+                    }
+                }
+
+                if (enrolledCourseNo > 0)
+                { //Cannot proceed to payment
+                    lblAlreadyEnroll.Text = "You cannot proceed to payment. Because you already have enrolled in the course below: <br />" + msg;
+                    btnProceed.Visible = false;
+                    btnProceed.Enabled = false;
+                }
+                else
+                { //Proceed to payment
+                    lblNoCourseSelected.Visible = false;
+                    lblProceed.Text = "You can proceed to payment. Welcome! Press the button below.";
+                    btnProceed.Visible = true;
+                    btnProceed.Enabled = true;
+                }
             }
         }
 
