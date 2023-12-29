@@ -191,7 +191,7 @@
                     <td>
                         <asp:TextBox ID="txtPrice" runat="server"></asp:TextBox>
                         <asp:RequiredFieldValidator ID="rfvPrice" runat="server" ControlToValidate="txtPrice" ErrorMessage="Please enter a price for this course" ForeColor="Red">*</asp:RequiredFieldValidator>
-                        <asp:RangeValidator ID="RangeValidator1" runat="server" ControlToValidate="txtPrice" ErrorMessage="Please enter a price in range 5.00 - 300.00" ForeColor="Red" MaximumValue="5.00" MinimumValue="300.00">*</asp:RangeValidator>
+                        <asp:RangeValidator ID="RangeValidator1" runat="server" ControlToValidate="txtPrice" ErrorMessage="Please enter a price in range 5.00 - 300.00" ForeColor="Red" MaximumValue="300.00" MinimumValue="5.00" Type="Double">*</asp:RangeValidator>
                     </td>
                 </tr>
                 <tr>

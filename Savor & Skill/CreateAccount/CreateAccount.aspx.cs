@@ -17,23 +17,36 @@ namespace Savor___Skill.CreateAccount
         {
             if (PreviousPage != null && PreviousPage.IsCrossPagePostBack)
             {
-                TextBox name = PreviousPage.FindControl("txtName") as TextBox;
-                Calendar DOB = PreviousPage.FindControl("cldDOB") as Calendar;
-                TextBox address = PreviousPage.FindControl("txtAddress") as TextBox;
-                TextBox contact = PreviousPage.FindControl("txtContact") as TextBox;
-                lblUserName.Text = name.Text.Trim();
-                lblDOB.Text = DOB.SelectedDate.ToShortDateString();
-                lblAddress.Text = address.Text.Trim();
-                lblContact.Text = contact.Text.Trim();
+                //TextBox name = PreviousPage.FindControl("txtName") as TextBox;
+                //Calendar DOB = PreviousPage.FindControl("cldDOB") as Calendar;
+                //TextBox address = PreviousPage.FindControl("txtAddress") as TextBox;
+                //TextBox contact = PreviousPage.FindControl("txtContact") as TextBox;
+                //lblUserName.Text = name.Text.Trim();
+                //lblDOB.Text = DOB.SelectedDate.ToShortDateString();
+                //lblAddress.Text = address.Text.Trim();
+                //lblContact.Text = contact.Text.Trim();
+
+                ProfileInfo profileInfoPage = PreviousPage as ProfileInfo;
+                TextBox txtName = profileInfoPage.Name;
+                Calendar cldDOB = profileInfoPage.DOB;
+                TextBox txtAddress = profileInfoPage.Address;
+                TextBox txtContact = profileInfoPage.Contact;
+
+                lblUserName.Text = txtName.Text;
+
+                this.Session["txtName"] = txtName.Text;
+                this.Session["DOB"] = cldDOB.SelectedDate.ToShortDateString();
+                this.Session["txtAddress"] = txtAddress.Text;
+                this.Session["txtContact"] = txtContact.Text;
             }
         }
 
         protected void CreateUserWizard1_CreatedUser(object sender, EventArgs e)
         {
-            string name = lblUserName.Text;
-            string dateBirth = lblDOB.Text;
-            string userAddress = lblAddress.Text;
-            string userContact = lblContact.Text;
+            string name = Session["txtName"].ToString();
+            string dateBirth = Session["DOB"].ToString();
+            string userAddress = Session["txtAddress"].ToString();
+            string userContact = Session["txtContact"].ToString();
             SqlConnection conn;
             string strCon = ConfigurationManager.ConnectionStrings["LocalSqlServer"].ConnectionString;
             //"SAVORSKILLDB";

@@ -66,8 +66,7 @@
             <td class="auto-style6">&nbsp;</td>
             <td class="auto-style7">&nbsp;</td>
             <td>
-                <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/EnrollCourse.aspx">HyperLink</asp:HyperLink>
-            </td>
+                &nbsp;</td>
         </tr>
         <tr>
             <td class="auto-style6">&nbsp;</td>
