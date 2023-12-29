@@ -143,6 +143,56 @@ namespace Savor___Skill
             addCourseText();
         }
 
+        //---------------------------------------------------------------------------------
+        //Check number of items in each check box after data binding, if no courses, then show no course label for each of the following category
+        protected void cblBreadList_DataBound(object sender, EventArgs e)
+        {
+            if(cblBreadList.Items.Count < 1)
+            {
+                lblBreadNoCourse.Visible = true; //Currently there is no course available in bread category.
+            }
+        }
+
+        protected void cblCakeList_DataBound(object sender, EventArgs e)
+        {
+            if (cblCakeList.Items.Count < 1)
+            {
+                lblCakeNoCourse.Visible = true;
+            }
+        }
+
+        protected void cblCookieList_DataBound(object sender, EventArgs e)
+        {
+            if (cblCookieList.Items.Count < 1)
+            {
+                lblCookieNoCourse.Visible = true;
+            }
+        }
+
+        protected void cblDessertList_DataBound(object sender, EventArgs e)
+        {
+            if (cblDessertList.Items.Count < 1)
+            {
+                lblDessertNoCourse.Visible = true;
+            }
+        }
+
+        protected void cblMainDishList_DataBound(object sender, EventArgs e)
+        {
+            if (cblMainDishList.Items.Count < 1)
+            {
+                lblMainDishNoCourse.Visible = true;
+            }
+        }
+
+        protected void cblSideDishList_DataBound(object sender, EventArgs e)
+        {
+            if (cblSideDishList.Items.Count < 1)
+            {
+                lblSideDishNoCourse.Visible = true;
+            }
+        }
+
         private void addCourseText()
         {
             btnProceed.Enabled = false;
@@ -151,22 +201,16 @@ namespace Savor___Skill
 
             int j = 0;
             //Bread
-            if (cblBreadList.Items.Count < 1)
+            for (int i = 0; i < cblBreadList.Items.Count; i++)
             {
-                lblBreadNoCourse.Visible = true;
-            }
-            else
-            {
-                for (int i = 0; i < cblBreadList.Items.Count; i++)
+                if (cblBreadList.Items[i].Selected)
                 {
-                    if (cblBreadList.Items[i].Selected)
-                    {
-                        this.Session["str"] += (j + 1) + ") " + cblBreadList.Items[i].Text.ToString() + "<br />";
-                        total += getPrice(cblBreadList.Items[i].Value.ToString());
-                        j++;
-                    }
+                    this.Session["str"] += (j + 1) + ") " + cblBreadList.Items[i].Text.ToString() + "<br />";
+                    total += getPrice(cblBreadList.Items[i].Value.ToString());
+                    j++;
                 }
             }
+            
 
             //Cake
             for (int i = 0; i < cblCakeList.Items.Count; i++)
@@ -393,6 +437,7 @@ namespace Savor___Skill
                 }
                 else
                 { //Proceed to payment
+                    lblAlreadyEnroll.Text = string.Empty;
                     lblNoCourseSelected.Visible = false;
                     lblProceed.Text = "You can proceed to payment. Welcome! Press the button below.";
                     btnProceed.Visible = true;
