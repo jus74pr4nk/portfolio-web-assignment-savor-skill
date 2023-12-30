@@ -8,7 +8,7 @@
             <td colspan="3">Account Management</td>
         </tr>
         <tr>
-            <td colspan="3">Delete the account if the account is inactive for a long time.</td>
+            <td colspan="3">Delete the account if the account is inactive for a long time or any desired reason.</td>
         </tr>
         <tr>
             <td colspan="3">1) List of accounts:</td>
@@ -18,10 +18,10 @@
                 <asp:GridView ID="gvAccountList" runat="server" AllowPaging="True" AllowSorting="True" AutoGenerateColumns="False" DataKeyNames="custID" DataSourceID="sdsAccountList">
                     <Columns>
                         <asp:CommandField ShowSelectButton="True" />
-                        <asp:BoundField DataField="custID" HeaderText="custID" ReadOnly="True" SortExpression="custID" />
+                        <asp:BoundField DataField="custID" HeaderText="Customer ID" ReadOnly="True" SortExpression="custID" />
                         <asp:BoundField DataField="UserName" HeaderText="UserName" SortExpression="UserName" />
-                        <asp:BoundField DataField="custName" HeaderText="custName" SortExpression="custName" />
-                        <asp:BoundField DataField="LastActivityDate" HeaderText="LastActivityDate" SortExpression="LastActivityDate" />
+                        <asp:BoundField DataField="custName" HeaderText="Customer Name" SortExpression="custName" />
+                        <asp:BoundField DataField="LastActivityDate" HeaderText="Last Activity Date" SortExpression="LastActivityDate" />
                     </Columns>
                 </asp:GridView>
                 <asp:SqlDataSource ID="sdsAccountList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT Profile.custID, aspnet_Users.UserName, Profile.custName, aspnet_Users.LastActivityDate FROM Profile INNER JOIN aspnet_Users ON Profile.custID = aspnet_Users.UserId"></asp:SqlDataSource>
@@ -43,13 +43,13 @@
             <td colspan="3">
                 <asp:DetailsView ID="dvAccountDetails" runat="server" Height="50px" Width="125px" AutoGenerateRows="False" DataKeyNames="custID" DataSourceID="sdsAccountDetails">
                     <Fields>
-                        <asp:BoundField DataField="custID" HeaderText="custID" ReadOnly="True" SortExpression="custID" />
-                        <asp:BoundField DataField="custName" HeaderText="custName" SortExpression="custName" />
-                        <asp:BoundField DataField="custDOB" HeaderText="custDOB" SortExpression="custDOB" />
-                        <asp:BoundField DataField="joinDate" HeaderText="joinDate" SortExpression="joinDate" />
-                        <asp:BoundField DataField="noLessonReg" HeaderText="noLessonReg" SortExpression="noLessonReg" />
-                        <asp:BoundField DataField="custAddress" HeaderText="custAddress" SortExpression="custAddress" />
-                        <asp:BoundField DataField="custContact" HeaderText="custContact" SortExpression="custContact" />
+                        <asp:BoundField DataField="custID" HeaderText="Customer ID" ReadOnly="True" SortExpression="custID" />
+                        <asp:BoundField DataField="custName" HeaderText="Customer Name" SortExpression="custName" />
+                        <asp:BoundField DataField="custDOB" HeaderText="Date Of Birth" SortExpression="custDOB" />
+                        <asp:BoundField DataField="joinDate" HeaderText="Join Date" SortExpression="joinDate" />
+                        <asp:BoundField DataField="noLessonReg" HeaderText="Number of Lesson Registered" SortExpression="noLessonReg" />
+                        <asp:BoundField DataField="custAddress" HeaderText="Address" SortExpression="custAddress" />
+                        <asp:BoundField DataField="custContact" HeaderText="Contact" SortExpression="custContact" />
                     </Fields>
                 </asp:DetailsView>
                 <asp:SqlDataSource ID="sdsAccountDetails" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT custID, custName, custDOB, joinDate, noLessonReg, custAddress, custContact FROM Profile WHERE (custID = @custID)">
@@ -71,10 +71,10 @@
             <td colspan="3">
                 <asp:DetailsView ID="dvSelectedAccount" runat="server" AutoGenerateRows="False" DataKeyNames="custID" DataSourceID="sdsSelectedAccount" Height="50px" Width="125px">
                     <Fields>
-                        <asp:BoundField DataField="custID" HeaderText="custID" ReadOnly="True" SortExpression="custID" />
+                        <asp:BoundField DataField="custID" HeaderText="Customer ID" ReadOnly="True" SortExpression="custID" />
                         <asp:BoundField DataField="UserName" HeaderText="UserName" SortExpression="UserName" />
-                        <asp:BoundField DataField="custName" HeaderText="custName" SortExpression="custName" />
-                        <asp:BoundField DataField="LastActivityDate" HeaderText="LastActivityDate" SortExpression="LastActivityDate" />
+                        <asp:BoundField DataField="custName" HeaderText="Customer Name" SortExpression="custName" />
+                        <asp:BoundField DataField="LastActivityDate" HeaderText="Last Activity Date" SortExpression="LastActivityDate" />
                     </Fields>
                 </asp:DetailsView>
                 <asp:SqlDataSource ID="sdsSelectedAccount" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT Profile.custID, aspnet_Users.UserName, Profile.custName, aspnet_Users.LastActivityDate FROM aspnet_Users INNER JOIN Profile ON aspnet_Users.UserId = Profile.custID WHERE (Profile.custID = @custID)">
@@ -110,7 +110,7 @@
         </tr>
         <tr>
             <td>
-                <asp:Label ID="lblUserInRole" runat="server"></asp:Label>
+                <asp:Label ID="lblUserInRole" runat="server" ForeColor="Red"></asp:Label>
             </td>
             <td>&nbsp;</td>
             <td>&nbsp;</td>

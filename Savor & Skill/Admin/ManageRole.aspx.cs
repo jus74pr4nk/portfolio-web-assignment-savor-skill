@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Configuration;
 using System.Data.SqlClient;
 using System.Linq;
+using System.Text.RegularExpressions;
 using System.Web;
 using System.Web.Security;
 using System.Web.UI;
@@ -30,37 +31,77 @@ namespace Savor___Skill.Admin
 
         protected void btnCreateRole_Click(object sender, EventArgs e)
         {
+            Boolean valid = false;
             string roleName = txtRole.Text.Trim().ToLower();
 
-            try
+            if(Regex.IsMatch(roleName, @"^[a-zA-Z]+$"))
             {
-                if (Roles.RoleExists(roleName))
+                valid = true;
+            }
+
+            if (valid)
+            {
+                try
                 {
-                    //Display Error Message
-                    lblCreateRoleErrMsg.Text = "Role Existed";
-                    return;
+                    if (Roles.RoleExists(roleName))
+                    {
+                        //Display Error Message
+                        lblCreateRoleErrMsg.Text = "Role Existed";
+                    }
+                    else
+                    {
+                        //Create a new role
+                        Roles.CreateRole(roleName);
+                        //Refresh role list
+                        lstRole.DataSource = Roles.GetAllRoles();
+                        lstRole.DataBind();
+                        lblCreateRoleErrMsg.Text = "New Role Created";
+                    }
                 }
-                else
+                catch (Exception ex)
                 {
-                    //Create a new role
-                    Roles.CreateRole(roleName);
-                    //Refresh role list
-                    lstRole.DataSource = Roles.GetAllRoles();
-                    lstRole.DataBind();
-                    lblCreateRoleErrMsg.Text = "New Role Created";
+                    //Display error
+                    lblCreateRoleErrMsg.Text = "Role creation failed<br />Please enter a valid role";
                 }
             }
-            catch (Exception ex)
+            else
             {
-                //Display error
-                lblCreateRoleErrMsg.Text = "Role creation failed";
-                return;
+                lblCreateRoleErrMsg.Text = "Role creation failed<br />Please enter a valid role";
             }
         }
 
         protected void btnAssignRole_Click(object sender, EventArgs e)
         {
-            if (!(lstUsers.SelectedItem.Text == "" || lstRole.SelectedItem.Text == ""))
+            Boolean userSelected = false;
+            Boolean roleSelected = false;
+
+            for(int i = 0; i < lstUsers.Items.Count; i++)
+            {
+                if (lstUsers.Items[i].Selected)
+                {
+                    userSelected = true;
+                    break;
+                }
+                else
+                {
+                    userSelected = false;
+                }
+            }
+
+            for (int i = 0; i < lstRole.Items.Count; i++)
+            {
+                if (lstRole.Items[i].Selected)
+                {
+                    roleSelected = true;
+                    break;
+                }
+                else
+                {
+                    roleSelected = false;
+                }
+            }
+
+            if (userSelected && roleSelected)
             {
                 lblAssignRoleErrMsg.Text = "";
                 Roles.AddUserToRole(lstUsers.SelectedItem.Text, lstRole.SelectedItem.Text);
@@ -72,7 +113,36 @@ namespace Savor___Skill.Admin
 
         protected void btnRemoveRole_Click(object sender, EventArgs e)
         {
-            if (!(lstUsers.SelectedItem.Text == "" || lstRole.SelectedItem.Text == ""))
+            Boolean userSelected = false;
+            Boolean roleSelected = false;
+
+            for (int i = 0; i < lstUsers.Items.Count; i++)
+            {
+                if (lstUsers.Items[i].Selected)
+                {
+                    userSelected = true;
+                    break;
+                }
+                else
+                {
+                    userSelected = false;
+                }
+            }
+
+            for (int i = 0; i < lstRole.Items.Count; i++)
+            {
+                if (lstRole.Items[i].Selected)
+                {
+                    roleSelected = true;
+                    break;
+                }
+                else
+                {
+                    roleSelected = false;
+                }
+            }
+
+            if (userSelected && roleSelected)
             {
                 lblRemoveUserErrMsg.Text = "";
 
@@ -128,7 +198,22 @@ namespace Savor___Skill.Admin
 
         protected void btnGetUser_Click1(object sender, EventArgs e)
         {
-            if (!(lstRole.SelectedItem.Text == ""))
+            Boolean roleSelected = false;
+
+            for (int i = 0; i < lstRole.Items.Count; i++)
+            {
+                if (lstRole.Items[i].Selected)
+                {
+                    roleSelected = true;
+                    break;
+                }
+                else
+                {
+                    roleSelected = false;
+                }
+            }
+
+            if (roleSelected)
             {
                 lblGetUserInRoleErrMsg.Text = "";
                 lstRoleUsers.DataSource = Roles.GetUsersInRole(lstRole.SelectedItem.Text);

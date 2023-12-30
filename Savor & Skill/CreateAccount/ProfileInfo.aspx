@@ -68,7 +68,7 @@
 </tr>
             </table>
             <br />
-            <asp:Button ID="btnNext" runat="server" Text="Next" PostBackUrl="~/CreateAccount/CreateAccount.aspx" />
+            <asp:Button ID="btnNext" runat="server" Text="Next" PostBackUrl="~/CreateAccount/CreateAccount.aspx" OnClick="btnNext_Click" />
         </div>
     </div>
 </asp:Content>

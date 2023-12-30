@@ -36,7 +36,7 @@
                 <asp:Label ID="lblSelectDOB" runat="server"></asp:Label>
                 <br />
                 <br />
-                <asp:Label ID="lblDOBErrMsg" runat="server" ForeColor="Red">* Bith date should not greater than today&#39;s date</asp:Label>
+                <asp:Label ID="lblDOBErrMsg" runat="server" ForeColor="Red">* Birth date should not greater than today&#39;s date</asp:Label>
             </td>
         </tr>
         <tr>

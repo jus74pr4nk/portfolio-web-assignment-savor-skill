@@ -22,6 +22,33 @@ namespace Savor___Skill.CreateAccount
             }
         }
 
+        //ProfileInfo Class property used for crosspagepostback
+        private TextBox PfI_txtName;
+        private Calendar PfI_cldDOB;
+        private TextBox PfI_txtAddress;
+        private TextBox PfI_txtContact;
+
+        //Expose all the properties
+        public TextBox Name
+        {
+            get { return PfI_txtName; }
+        }
+
+        public Calendar DOB
+        {
+            get { return PfI_cldDOB; }
+        }
+
+        public TextBox Address
+        {
+            get { return PfI_txtAddress; }
+        }
+
+        public TextBox Contact
+        {
+            get { return PfI_txtContact; }
+        }
+
         protected void txtName_TextChanged(object sender, EventArgs e)
         {
             checkAllInput();
@@ -156,6 +183,15 @@ namespace Savor___Skill.CreateAccount
             { //Valid info entered
                 btnNext.Enabled = true;
             }
+        }
+
+        protected void btnNext_Click(object sender, EventArgs e)
+        {
+            //Purpose Postback to CreateAccount
+            PfI_txtName = txtName;
+            PfI_cldDOB = cldDOB;
+            PfI_txtAddress = txtAddress;
+            PfI_txtContact = txtContact;
         }
     }
 }
