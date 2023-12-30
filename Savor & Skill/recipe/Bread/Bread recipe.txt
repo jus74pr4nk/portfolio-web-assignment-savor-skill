@@ -2,6 +2,7 @@
 bread1
 ~~~~~~
 Hong Kong style puff pastry pineapple buns
+120
 
 Ingredients:
 High-gluten flour: 250g
@@ -33,6 +34,7 @@ After making, put them into baking sheets one by one and ferment until 1.5 times
 bread2
 ~~~~~~
 Buttered Pulled Bread
+100
 
 Ingredients:
 High gluten flour 200g
@@ -57,6 +59,7 @@ Steps:
 bread3
 ~~~~~~
 Strawberry Cheese Grain Bread
+100
 
 Ingredients:
 Hot seed:
@@ -101,6 +104,7 @@ Bread making method:
 bread4
 ~~~~~~
 Roti Boy
+80
 
 Ingredients:
 Main dough:
@@ -134,6 +138,7 @@ Steps:
 bread5
 ~~~~~~
 Danish tree ring record bread
+80
 
 Ingredients:
 Dough:
@@ -176,6 +181,7 @@ Make the old noodles overnight in advance. Knead the dough evenly and ferment at
 bread6
 ~~~~~~
 baguette
+70
 
 Ingredients:
 30g oatmeal
@@ -209,6 +215,7 @@ Steps:
 bread7
 ~~~~~~
 Almond mille-feuille
+90
 
 Ingredients:
 120g refrigerated butter
@@ -233,6 +240,7 @@ Steps:
 bread8
 ~~~~~~
 Milky hand-shredded toast
+50
 
 Ingredients:
 Dough ingredients:
@@ -266,6 +274,7 @@ Steps:
 bread9
 ~~~~~~
 Garlic bread
+60
 
 Ingredients:
 (2-3 loaves of bread)

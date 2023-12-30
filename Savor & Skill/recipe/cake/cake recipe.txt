@@ -2,6 +2,7 @@
 cake1
 ~~~~~~
 mini strawberry towel roll
+price 200
 
 Ingredients:
 2 eggs
@@ -31,6 +32,7 @@ Just send all the materials together
 cake2
 ~~~~~~
 Oreo Matcha Cheesecake
+180
 
 Ingredients:
 135g Oreos
@@ -61,6 +63,7 @@ step:
 cake3
 ~~~~~~
 Retro Strawberry Layer Cake
+190
 
 Ingredients:
 4 eggs
@@ -89,6 +92,7 @@ step:
 cake4
 ~~~~~~
 Summer square green tea matcha cake
+170
 
 Ingredients:
 
@@ -120,6 +124,7 @@ step:
 cake5
 ~~~~~~
 Peach Crispy Cake Roll
+180
 
 Ingredients:
 
@@ -160,6 +165,7 @@ Use a knife to gently draw a circle along the edge of the core on the side with 
 cake6
 ~~~~~~
 Matcha Basque cheesecake
+140.00
 
 Ingredients:
 Cream cheese 225 grams
@@ -193,6 +199,7 @@ step:
 cake7
 ~~~~~~
 Strawberry sandwich nude cake
+160.00
 
 Ingredients:
 
@@ -231,8 +238,10 @@ Pour the egg whites and lemon juice into a clean basin, beat the egg whites unti
 ~~~~~~
 cake8
 ~~~~~~
-Sweet and sour blueberry hug rolls
+Sweet n sour blueberry roll
+130
 
+.
 Ingredients:
 
 3 eggs
@@ -259,6 +268,7 @@ step:
 cake9
 ~~~~~~
 Fried Taro Cake
+150
 
 Ingredients:
 

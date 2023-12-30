@@ -8,6 +8,7 @@ using System.Web.UI;
 using System.Web.UI.HtmlControls;
 using System.Web.UI.WebControls;
 using static Savor___Skill.Categories;
+using static Savor___Skill.dessert;
 
 namespace Savor___Skill
 {
@@ -21,11 +22,12 @@ namespace Savor___Skill
             public string Description { get; set; }
             public List<string> Dates { get; set; } = new List<string>();
             public string Time { get; set; }
-            public string Teacher { get; set; }
+            public List<string> Teacher { get; set; } = new List<string>();
             public decimal Price { get; set; }
             public SideDishDetail()
             {
                 Dates = new List<string>();
+                Teacher = new List<string>();
             }
         }
 
@@ -90,7 +92,7 @@ namespace Savor___Skill
                                         Name = reader["foodName"].ToString(),
                                         Description = reader["courseDescription"].ToString(),
                                         Time = reader["courseTime"].ToString(),
-                                        Teacher = reader["courseTeacher"].ToString(),
+                                      
                                         Price = Convert.ToDecimal(reader["coursePrice"])
                                     };
 
@@ -104,6 +106,9 @@ namespace Savor___Skill
 
                                 // Add the formatted date to the list
                                 SideDishDetail.Dates.Add(formattedDate);
+
+                                // Add the teacher to the list
+                                SideDishDetail.Teacher.Add(reader["courseTeacher"].ToString());
 
                                 // Print debug information
                                 Debug.WriteLine($"Retrieved CourseID from database: {SideDishDetail.CourseID}");
@@ -178,13 +183,14 @@ namespace Savor___Skill
             {
                 // Join the list of dates into a comma-separated string
                 string dates = string.Join(" or ", selectedSideDish.Dates);
+                string Teachers = string.Join(" or ", selectedSideDish.Teacher);
 
                 ((HtmlGenericControl)SideDishDetailsContent).InnerHtml =
                     $"<p>{selectedSideDish.Name}</p>" +
                     $"<p>{selectedSideDish.Description}</p>" +
                     $"<p>Dates: {dates}</p>" +  // Display all dates
                     $"<p>Time: {selectedSideDish.Time}</p>" +
-                    $"<p>Teacher: {selectedSideDish.Teacher}</p>" +
+                    $"<p>Teacher: {Teachers}</p>" +
                     $"<p>Price: {selectedSideDish.Price}</p>" +
                     $"<button type= 'button' class='booking_button' onclick='redirectToBookingPage()'> Register now</button> ";
             }

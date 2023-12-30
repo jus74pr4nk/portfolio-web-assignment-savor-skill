@@ -9,6 +9,7 @@ using System.Web.UI;
 using System.Web.UI.HtmlControls;
 using System.Web.UI.WebControls;
 using static Savor___Skill.Categories;
+using static Savor___Skill.cookie;
 
 namespace Savor___Skill
 {
@@ -21,11 +22,12 @@ namespace Savor___Skill
             public string Description { get; set; }
             public List<string> Dates { get; set; } = new List<string>(); 
             public string Time { get; set; }
-            public string Teacher { get; set; }
+            public List<string> Teacher { get; set; } = new List<string>();
             public decimal Price { get; set; }
             public CakeDetail()
             {
                 Dates = new List<string>();
+                Teacher = new List<string>();
             }
         }
 
@@ -54,7 +56,7 @@ namespace Savor___Skill
             string query = "SELECT Course.courseID, Course.foodName, Course.courseDescription, Course.coursePrice, " +
                "Schedule.courseDate, Schedule.courseTime, Schedule.courseTeacher " +
                "FROM Course " +
-               "JOIN Schedule ON Course.courseID = Schedule.courseID " +  // Add space here
+               "JOIN Schedule ON Course.courseID = Schedule.courseID " +  
                "WHERE Course.category = 'Cake'";
 
 
@@ -90,7 +92,6 @@ namespace Savor___Skill
                                         Name = reader["foodName"].ToString(),
                                         Description = reader["courseDescription"].ToString(),
                                         Time = reader["courseTime"].ToString(),
-                                        Teacher = reader["courseTeacher"].ToString(),
                                         Price = Convert.ToDecimal(reader["coursePrice"])
                                     };
 
@@ -105,10 +106,14 @@ namespace Savor___Skill
                                 // Add the formatted date to the list
                                 cakeDetail.Dates.Add(formattedDate);
 
+                                // Add the teacher to the list
+                                cakeDetail.Teacher.Add(reader["courseTeacher"].ToString());
+
                                 // Print debug information
                                 Debug.WriteLine($"Retrieved CourseID from database: {cakeDetail.CourseID}");
                                 Debug.WriteLine($"Formatted Date: {formattedDate}");
                                 Debug.WriteLine($"Dates list count: {cakeDetail.Dates.Count}");
+                                Debug.WriteLine($"Teachers list count: {cakeDetail.Teacher.Count}");
                             }
                         }
                     }
@@ -178,13 +183,14 @@ namespace Savor___Skill
             {
                 // Join the list of dates into a comma-separated string
                 string dates = string.Join(" or ", selectedCake.Dates);
+                string Teachers = string.Join(" or ", selectedCake.Teacher);
 
                 ((HtmlGenericControl)cakeDetailsContent).InnerHtml =
                     $"<p>{selectedCake.Name}</p>" +
                     $"<p>{selectedCake.Description}</p>" +
-                    $"<p>Dates: {dates}</p>" +  // Display all dates
+                    $"<p>Dates: {dates}</p>" +  
                     $"<p>Time: {selectedCake.Time}</p>" +
-                    $"<p>Teacher: {selectedCake.Teacher}</p>" +
+                    $"<p>Teacher: {Teachers}</p>" +
                     $"<p>Price: {selectedCake.Price}</p>" + 
                     $"<button type= 'button' class='booking_button' onclick='redirectToBookingPage()'> Register now</button> ";
             }

@@ -22,11 +22,12 @@ namespace Savor___Skill
             public string Description { get; set; }
             public List<string> Dates { get; set; } = new List<string>();
             public string Time { get; set; }
-            public string Teacher { get; set; }
+            public List<string> Teacher { get; set; } = new List<string>();
             public decimal Price { get; set; }
             public cookieDetail()
             {
                 Dates = new List<string>();
+                Teacher = new List<string>();
             }
         }
 
@@ -90,7 +91,7 @@ namespace Savor___Skill
                                         Name = reader["foodName"].ToString(),
                                         Description = reader["courseDescription"].ToString(),
                                         Time = reader["courseTime"].ToString(),
-                                        Teacher = reader["courseTeacher"].ToString(),
+                                    
                                         Price = Convert.ToDecimal(reader["coursePrice"])
                                     };
 
@@ -104,6 +105,9 @@ namespace Savor___Skill
 
                                 // Add the formatted date to the list
                                 cookieDetail.Dates.Add(formattedDate);
+
+                                // Add the teacher to the list
+                                cookieDetail.Teacher.Add(reader["courseTeacher"].ToString());
 
                                 // Print debug information
                                 Debug.WriteLine($"Retrieved CourseID from database: {cookieDetail.CourseID}");
@@ -178,13 +182,14 @@ namespace Savor___Skill
             {
                 // Join the list of dates into a comma-separated string
                 string dates = string.Join(" or ", selectedcookie.Dates);
+                string Teachers = string.Join(" or ", selectedcookie.Teacher);
 
                 ((HtmlGenericControl)cookieDetailsContent).InnerHtml =
                     $"<p>{selectedcookie.Name}</p>" +
                     $"<p>{selectedcookie.Description}</p>" +
                     $"<p>Dates: {dates}</p>" +  // Display all dates
                     $"<p>Time: {selectedcookie.Time}</p>" +
-                    $"<p>Teacher: {selectedcookie.Teacher}</p>" +
+                    $"<p>Teacher: {Teachers}</p>" +
                     $"<p>Price: {selectedcookie.Price}</p>" +
                     $"<button type= 'button' class='booking_button' onclick='redirectToBookingPage()'> Register now</button> ";
             }

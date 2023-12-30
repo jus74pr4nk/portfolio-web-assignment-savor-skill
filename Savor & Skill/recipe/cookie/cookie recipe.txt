@@ -2,9 +2,9 @@
 cookie1
 ~~~~~~~~
 Three colour cookie
+90
 
 Ingredients:
-
 Unsalted butter 200
 Powdered sugar 50
 Normal temperature whole egg liquid 75g
@@ -31,9 +31,14 @@ Production steps:
 cookie2
 ~~~~~~~~
 cranberrie cookie
+90
 
 Ingredients:
-180g low-gluten flour, 110g butter, 28g whole egg liquid, 50g dried cranberries, 60g powdered sugar
+180g low-gluten flour
+110g butter
+28g whole egg liquid
+50g dried cranberries
+60g powdered sugar
 
 specific methods:
 1. Soften the butter at room temperature until you can easily poke a hole with your finger
@@ -52,6 +57,7 @@ Tips:
 cookie3
 ~~~~~~~~
 cartoon margarita cookies
+110
 
 Ingredients:
 50g butter
@@ -72,9 +78,9 @@ step:
 cookie4
 ~~~~~~~~
 flower cookies
+100
 
 Ingredients:
-
 Sugar substitute 6g
 Milk powder 38g
 Corn starch 15g
@@ -94,9 +100,9 @@ step:
 cookie5
 ~~~~~~~~
 Butter Sandwich Cookies
+100
 
 Ingredients:
-
 Fillings:
 Butter 150g
 40g powdered sugar
@@ -114,7 +120,6 @@ step:
 2. Pour in sugar and stir until pale.
 3. Pour in white chocolate and mix evenly
 4. Pour into the plate and spread evenly
-
 5. 80g butter softened and added sugar
 6. Stir until there is no dry matter and pour in the egg liquid
 7. Sift in the low-gluten flour and knead it into a ball.
@@ -129,9 +134,9 @@ step:
 cookie6
 ~~~~~~~~
 Soft Lemon Curd Cookies
+170
 
 Ingredients:
-
 Lemon Cookies:
 130g sugar
 1g salt
@@ -187,6 +192,7 @@ Bake in the oven at 165 degrees for about 12 minutes. (Preheat to 185 degrees)
 cookie7
 ~~~~~~~~
 Chocolate Caramel Cookies
+170
 
 Ingredients:
 Milk 80g
@@ -209,6 +215,7 @@ Step:
 cookie8
 ~~~~~~~~
 Chocolate Mochi Cookies
+180
 
 Ingredients:
 Mochi:
@@ -236,9 +243,9 @@ step:
 cookie9
 ~~~~~~~~
 Peanut cookie
+180
 
 Ingredients:
-
 Roasted Crushed Peanuts 190 g g
 Plain flour 155 g
 Peanut Oil 90g
@@ -250,17 +257,10 @@ Egg Yolk 1 piece
 Water half teaspoon
 
 steps:
-
 1. Pour the crushed peanuts into a large basin. (I bought roasted and ground peanuts, which is very convenient.) If you don’t buy ready-made peanuts, you can spread the peanuts on a baking sheet and bake them in a preheated oven at 180 degrees Celsius for about 15 minutes. Peel them and stir them. Crush - Do not crush the peanuts for too long to avoid oil from the peanuts.
-
 2. Sift in flour, salt, and powdered sugar, and mix evenly with a whisk. The butter mixture will fade from dark to light yellow.
-
 3. Slowly pour in the peanut oil and mix evenly by pressing with a spatula. Then press gently with your hands to form a ball. Remember there is no need to knead the dough, just mix it into a dough. Press the dough lightly with your fingers so that it won't spread and the dough won't be too soft.
-
 4. Take a small portion of the dough (about 8 to 10 grams each), roll it into a round ball in the palm of your hand, and place it on the baking sheet (one inch apart between the cakes).
-
 5. Use a straw to gently press onto the center of the dough to make patterns.
-
 6. Beat the egg yolks and add water and mix well. Dip the egg wash into the brush and spread evenly on the cake.
-
 7. Preheat the oven to 170 degrees Celsius and bake for 15-20 minutes (reminder: it depends on the oven temperature at home) and pay attention to the discoloration of the cookies. Remove from the oven and let cool on the baking sheet for 5 to 8 minutes! Move to a cooling rack and let cool completely before tasting! Remember to store in an airtight container at room temperature.

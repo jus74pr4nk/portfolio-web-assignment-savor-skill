@@ -22,11 +22,12 @@ namespace Savor___Skill
             public string Description { get; set; }
             public List<string> Dates { get; set; } = new List<string>();
             public string Time { get; set; }
-            public string Teacher { get; set; }
+            public List<string> Teacher { get; set; } = new List<string>();
             public decimal Price { get; set; }
             public breadDetail()
             {
                 Dates = new List<string>();
+                Teacher = new List<string>();
             }
         }
 
@@ -90,7 +91,7 @@ namespace Savor___Skill
                                         Name = reader["foodName"].ToString(),
                                         Description = reader["courseDescription"].ToString(),
                                         Time = reader["courseTime"].ToString(),
-                                        Teacher = reader["courseTeacher"].ToString(),
+                                        
                                         Price = Convert.ToDecimal(reader["coursePrice"])
                                     };
 
@@ -104,6 +105,9 @@ namespace Savor___Skill
 
                                 // Add the formatted date to the list
                                 breadDetail.Dates.Add(formattedDate);
+
+                                // Add the teacher to the list
+                                breadDetail.Teacher.Add(reader["courseTeacher"].ToString());
 
                                 // Print debug information
                                 Debug.WriteLine($"Retrieved CourseID from database: {breadDetail.CourseID}");
@@ -176,13 +180,14 @@ namespace Savor___Skill
             {
                 // Join the list of dates into a comma-separated string
                 string dates = string.Join(" or ", selectedbread.Dates);
+                string Teachers = string.Join(" or ", selectedbread.Teacher);
 
                 ((HtmlGenericControl)breadDetailsContent).InnerHtml =
                     $"<p>{selectedbread.Name}</p>" +
                     $"<p>{selectedbread.Description}</p>" +
                     $"<p>Dates: {dates}</p>" +  // Display all dates
                     $"<p>Time: {selectedbread.Time}</p>" +
-                    $"<p>Teacher: {selectedbread.Teacher}</p>" +
+                    $"<p>Teacher: {Teachers}</p>" +
                     $"<p>Price: {selectedbread.Price}</p>" +
                     $"<button type= 'button' class='booking_button' onclick='redirectToBookingPage()'> Register now</button> ";
             }

@@ -2,6 +2,7 @@
 dessert1
 ~~~~~~~~~
 chocolate lava cake
+180
 
 Ingredients:
 1 egg yolk
@@ -21,9 +22,9 @@ step:
 dessert2
 ~~~~~~~~~
 oreo cheese mochi 
+160
 
 Ingredient:
-
 Glutinous rice skin:
 milk 180g
 Butterfly bean flower 5g
@@ -54,6 +55,7 @@ step:
 dessert3
 ~~~~~~~~~
 smol flower tart
+170
 
 Ingredients: 
 10 tart crusts
@@ -71,8 +73,11 @@ Step:
 dessert4
 ~~~~~~~~~
 pumpkin sweet rice pancake
+150
 Ingredients: 
-Pumpkin, glutinous rice flour, brown sugar powder
+Pumpkin
+glutinous rice flour
+brown sugar powder
 
 step: 
 1. Prepare fillings: two spoons of flour, 40g brown sugar powder, appropriate amount of black sesame seeds and mix well 
@@ -85,6 +90,7 @@ step:
 dessert5
 ~~~~~~~~~
 itali churros
+180
 
 Ingredients: 
 chocolate sauce -
@@ -116,6 +122,7 @@ dessert6
 ~~~~~~~~~
 
 cream puff
+170
 
 Ingredient:
 Vanilla Pudding Mix 1 pack (50g)

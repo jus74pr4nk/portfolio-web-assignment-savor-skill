@@ -2,9 +2,12 @@
 mainDish1
 ~~~~~~~~~~~~
 Stewed Beef Brisket Tomato & Potato
+150
 
 Ingredients:
-500g beef brisket, 2 potatoes, 4 tomatoes
+500g beef brisket
+2 potatoes
+4 tomatoes
 (The tomatoes I used are relatively small, 2 large tomatoes are enough)
 
 
@@ -27,13 +30,25 @@ step:
 mainDish2
 ~~~~~~~~~~~~
 Tomato Rice
+160
 
 Ingredients:
-6 tomatoes, 1/4 onion, 1 clove garlic, 1 sausage, corn kernels, rice, mozzarella cheese, cheese slices
+6 tomatoes
+1/4 onion
+1 clove garlic
+1 sausage
+corn kernels
+rice
+mozzarella cheese
+cheese slices
 
 
 Seasoning:
-Cooking oil, butter, Heinz tomato sauce, light soy sauce, black pepper
+Cooking oil
+butter
+Heinz tomato sauce
+light soy sauce
+black pepper
 
 
 step:
@@ -50,10 +65,22 @@ mainDish3
 Salmon with Lemon
 
 Ingredients:
-Salmon, mushrooms, spinach, onions, garlic, parsley, lemon
+Salmon
+mushrooms
+spinach
+onions
+garlic
+parsley
+lemon
 
 seasoning:
-Olive oil, butter, salt, black pepper, 60ml white wine, 120ml light cream, Parmesan cheese powder
+Olive oil
+butter
+salt
+black pepper
+60ml white wine
+120ml light cream
+Parmesan cheese powder
 
 step:
 1. Marinate the salmon with a little salt, black pepper and olive oil for 15 minutes
@@ -70,13 +97,23 @@ mainDish4
 Korean BuckWHeat Noodles
 
 Ingredients:
-Tomato, cucumber, braised beef tendon, apple, pickles,
-Egg, 90g soba noodles
+Tomato
+cucumber
+braised beef tendon
+apple
+pickles
+Egg
+90g soba noodles
 
 
 Cold noodle soup:
-1 spoon of light soy sauce, 1.5 spoon of balsamic vinegar, 1 spoon of sugar substitute, 1 spoon of Korean hot sauce,
-1 spoon of white sesame seeds, 150ml of sugar-free Sprite, 150ml of mineral water
+1 spoon of light soy sauce
+1.5 spoon of balsamic vinegar
+1 spoon of sugar substitute
+1 spoon of Korean hot sauce
+1 spoon of white sesame seeds
+150ml of sugar-free Sprite
+150ml of mineral water
 
 
 step:

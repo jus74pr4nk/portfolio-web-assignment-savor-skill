@@ -2,9 +2,9 @@
 SideDish1
 ~~~~~~~~~~~~
 Fried thumb buns
+170
 
 Ingredients:
-
 500g Chicken stuffing
 green onion
 ginger
@@ -33,6 +33,7 @@ step:
 SideDish2
 ~~~~~~~~~~~~
 Golden Potato and Shrimp Balls
+190
 
 Ingredients:
 10 shrimps
@@ -63,9 +64,9 @@ Tips:
 SideDish3
 ~~~~~~~~~~~~
 Crispy fried salmon
+210
 
 Ingredients:
-
 Sashimi grade salmon
 egg
 flour
@@ -100,6 +101,7 @@ Guide to avoid pitfalls:
 SideDish4
 ~~~~~~~~~~~~
 Japanese croquette
+170
 
 Ingredients:
 2 potatoes
@@ -124,9 +126,15 @@ step:
 SideDish5
 ~~~~~~~~~~~~
 Egg Golden Ball
+180
 
 Ingredients: 
-5 eggs, 5 crab sticks, 2 spoons of mayonnaise, flour, bread crumbs, 1 egg liquid
+5 eggs
+5 crab sticks
+2 spoons of mayonnaise
+flour
+bread crumbs
+1 egg liquid
 
 1) Wash the eggs, boil the water, turn down the heat and cook for 8 minutes, take out and soak in ice water
 2) 5 crab fillets, blanch for 30 seconds, remove and chop into pieces, add 2 tablespoons of mayonnaise, mix well and set aside
@@ -140,6 +148,7 @@ Ingredients:
 SideDish6
 ~~~~~~~~~~~~
 Crispy sweet potato balls
+160
 
 Ingredients:
 Sugar 45g
@@ -161,6 +170,7 @@ step:
 SideDish7
 ~~~~~~~~~~~~
 chess hotdog
+180
 
 Ingredients:
 Gluten flour 300g
@@ -206,6 +216,7 @@ Squeeze on the tomato sauce and it’s ready to go
 SideDish8
 ~~~~~~~~~~~~
 Crispy Fried milk
+180
 
 Ingredients:
 fresh milk 250cc
@@ -237,6 +248,7 @@ step:
 SideDish9
 ~~~~~~~~~~~~
 Takoyaki
+190
 
 Ingredients:
 Cooked octopus 170g

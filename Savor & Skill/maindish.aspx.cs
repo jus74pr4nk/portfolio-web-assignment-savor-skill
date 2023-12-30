@@ -22,11 +22,12 @@ namespace Savor___Skill
             public string Description { get; set; }
             public List<string> Dates { get; set; } = new List<string>();
             public string Time { get; set; }
-            public string Teacher { get; set; }
+            public List<string> Teacher { get; set; } = new List<string>();
             public decimal Price { get; set; }
             public maindishDetail()
             {
                 Dates = new List<string>();
+                Teacher = new List<string>();
             }
         }
 
@@ -91,7 +92,7 @@ namespace Savor___Skill
                                         Name = reader["foodName"].ToString(),
                                         Description = reader["courseDescription"].ToString(),
                                         Time = reader["courseTime"].ToString(),
-                                        Teacher = reader["courseTeacher"].ToString(),
+                                 
                                         Price = Convert.ToDecimal(reader["coursePrice"])
                                     };
 
@@ -105,6 +106,9 @@ namespace Savor___Skill
 
                                 // Add the formatted date to the list
                                 maindishDetail.Dates.Add(formattedDate);
+
+                                // Add the teacher to the list
+                                maindishDetail.Teacher.Add(reader["courseTeacher"].ToString());
 
                                 // Print debug information
                                 Debug.WriteLine($"Retrieved CourseID from database: {maindishDetail.CourseID}");
@@ -179,13 +183,14 @@ namespace Savor___Skill
             {
                 // Join the list of dates into a comma-separated string
                 string dates = string.Join(" or ", selectedmaindish.Dates);
+                string Teachers = string.Join(" or ", selectedmaindish.Teacher);
 
                 ((HtmlGenericControl)maindishDetailsContent).InnerHtml =
                     $"<p>{selectedmaindish.Name}</p>" +
                     $"<p>{selectedmaindish.Description}</p>" +
                     $"<p>Dates: {dates}</p>" +  // Display all dates
                     $"<p>Time: {selectedmaindish.Time}</p>" +
-                    $"<p>Teacher: {selectedmaindish.Teacher}</p>" +
+                    $"<p>Teacher: {Teachers}</p>" +
                     $"<p>Price: {selectedmaindish.Price}</p>" +
                     $"<button type= 'button' class='booking_button' onclick='redirectToBookingPage()'> Register now</button> ";
             }
