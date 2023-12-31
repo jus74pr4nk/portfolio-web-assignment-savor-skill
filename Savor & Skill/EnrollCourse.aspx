@@ -67,14 +67,18 @@
     <table style="width:100%;">
         
         <tr>
-            <td>Choose the course you want to enroll for...</td>
+            <td style="text-align: center">Choose the course you want to enroll for...</td>
         </tr>
         </table>
-    <br />
     <table style="width:100%;">
         <tr>
-            <td class="auto-style9">Bread</td>
-            <td class="auto-style6">:</td>
+            <td colspan="3" style="vertical-align: top">
+                <hr />
+            </td>
+        </tr>
+        <tr>
+            <td class="auto-style9" style="vertical-align: top">Bread</td>
+            <td class="auto-style6" style="vertical-align: top">:</td>
             <td>
                 <asp:CheckBoxList ID="cblBreadList" runat="server" DataSourceID="sdsBreadSchedule" DataTextField="Bread_Schedule" DataValueField="scheduleID" OnDataBound="cblBreadList_DataBound" OnSelectedIndexChanged="cblBreadList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
@@ -83,8 +87,11 @@
             </td>
         </tr>
         <tr>
-            <td class="auto-style9">Cake</td>
-            <td class="auto-style6">:</td>
+            <td colspan="3" style="vertical-align: top">&nbsp;</td>
+        </tr>
+        <tr>
+            <td class="auto-style9" style="vertical-align: top">Cake</td>
+            <td class="auto-style6" style="vertical-align: top">:</td>
             <td>
                 <asp:CheckBoxList ID="cblCakeList" runat="server" DataSourceID="sdsCakeSchedule" DataTextField="Cake_Schedule" DataValueField="scheduleID" OnDataBound="cblCakeList_DataBound" OnSelectedIndexChanged="cblCakeList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
@@ -93,8 +100,14 @@
             </td>
         </tr>
         <tr>
-            <td class="auto-style9">Cookie</td>
-            <td class="auto-style6">:</td>
+            <td class="auto-style9" style="vertical-align: top">&nbsp;</td>
+            <td class="auto-style6" style="vertical-align: top">&nbsp;</td>
+            <td>
+                &nbsp;</td>
+        </tr>
+        <tr>
+            <td class="auto-style9" style="vertical-align: top">Cookie</td>
+            <td class="auto-style6" style="vertical-align: top">:</td>
             <td>
                 <asp:CheckBoxList ID="cblCookieList" runat="server" DataSourceID="sdsCookieSchedule" DataTextField="Cookie_Schedule" DataValueField="scheduleID" OnDataBound="cblCookieList_DataBound" OnSelectedIndexChanged="cblCookieList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
@@ -103,8 +116,14 @@
             </td>
         </tr>
         <tr>
-            <td class="auto-style9">Dessert</td>
-            <td class="auto-style6">:</td>
+            <td class="auto-style9" style="vertical-align: top">&nbsp;</td>
+            <td class="auto-style6" style="vertical-align: top">&nbsp;</td>
+            <td>
+                &nbsp;</td>
+        </tr>
+        <tr>
+            <td class="auto-style9" style="vertical-align: top">Dessert</td>
+            <td class="auto-style6" style="vertical-align: top">:</td>
             <td>
                 <asp:CheckBoxList ID="cblDessertList" runat="server" DataSourceID="sdsDessertSchedule" DataTextField="Dessert_Schedule" DataValueField="scheduleID" OnDataBound="cblDessertList_DataBound" OnSelectedIndexChanged="cblDessertList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
@@ -113,8 +132,14 @@
             </td>
         </tr>
         <tr>
-            <td class="auto-style9">Main Dish</td>
-            <td class="auto-style6">:</td>
+            <td class="auto-style9" style="vertical-align: top">&nbsp;</td>
+            <td class="auto-style6" style="vertical-align: top">&nbsp;</td>
+            <td>
+                &nbsp;</td>
+        </tr>
+        <tr>
+            <td class="auto-style9" style="vertical-align: top">Main Dish</td>
+            <td class="auto-style6" style="vertical-align: top">:</td>
             <td>
                 <asp:CheckBoxList ID="cblMainDishList" runat="server" DataSourceID="sdsMainDishSchedule" DataTextField="Main_Dish_Schedule" DataValueField="scheduleID" OnDataBound="cblMainDishList_DataBound" OnSelectedIndexChanged="cblMainDishList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
@@ -123,8 +148,14 @@
             </td>
         </tr>
         <tr>
-            <td class="auto-style9">Side Dish</td>
-            <td class="auto-style6">:</td>
+            <td class="auto-style9" style="vertical-align: top">&nbsp;</td>
+            <td class="auto-style6" style="vertical-align: top">&nbsp;</td>
+            <td>
+                &nbsp;</td>
+        </tr>
+        <tr>
+            <td class="auto-style9" style="vertical-align: top">Side Dish</td>
+            <td class="auto-style6" style="vertical-align: top">:</td>
             <td>
                 <asp:CheckBoxList ID="cblSideDishList" runat="server" DataSourceID="sdsSideDishSchedule" DataTextField="Side_Dish_Schedule" DataValueField="scheduleID" OnDataBound="cblSideDishList_DataBound" OnSelectedIndexChanged="cblSideDishList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
