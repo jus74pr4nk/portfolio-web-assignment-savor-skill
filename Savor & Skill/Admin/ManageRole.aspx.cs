@@ -107,7 +107,7 @@ namespace Savor___Skill.Admin
                 Roles.AddUserToRole(lstUsers.SelectedItem.Text, lstRole.SelectedItem.Text);
             } else
             {
-                lblAssignRoleErrMsg.Text = "Please select a role and a user";
+                lblAssignRoleErrMsg.Text = "Please select a role and a user from role list and user list respectively.";
             }
         }
 
@@ -182,7 +182,7 @@ namespace Savor___Skill.Admin
                 conn.Close();
             } else
             {
-                lblRemoveUserErrMsg.Text = "Please select a role and a user";
+                lblRemoveUserErrMsg.Text = "Please select a role and a user from role list and user list respectively.";
             }
         }
 
@@ -220,7 +220,7 @@ namespace Savor___Skill.Admin
                 lstRoleUsers.DataBind();
             } else
             {
-                lblGetUserInRoleErrMsg.Text = "Please select a role";
+                lblGetUserInRoleErrMsg.Text = "Please select a role from the role list.";
             }
         }
     }
