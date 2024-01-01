@@ -103,17 +103,18 @@
     <Content Include="MyProfile\EditProfile.aspx" />
     <Content Include="Payment.aspx" />
     <Content Include="Profile.aspx" />
-    <Content Include="recipe\Bread\Bread recipe.txt" />
-    <Content Include="recipe\Bread\bread1.jpg" />
-    <Content Include="recipe\Bread\bread10.jpg" />
-    <Content Include="recipe\Bread\bread2.jpg" />
-    <Content Include="recipe\Bread\bread3.jpg" />
-    <Content Include="recipe\Bread\bread4.jpg" />
-    <Content Include="recipe\Bread\bread5.jpg" />
-    <Content Include="recipe\Bread\bread6.jpg" />
-    <Content Include="recipe\Bread\bread7.jpg" />
-    <Content Include="recipe\Bread\bread8.jpg" />
-    <Content Include="recipe\Bread\bread9.jpg" />
+    <Content Include="recipe.aspx" />
+    <Content Include="recipe\bread\Bread recipe.txt" />
+    <Content Include="recipe\bread\bread1.jpg" />
+    <Content Include="recipe\bread\bread10.jpg" />
+    <Content Include="recipe\bread\bread2.jpg" />
+    <Content Include="recipe\bread\bread3.jpg" />
+    <Content Include="recipe\bread\bread4.jpg" />
+    <Content Include="recipe\bread\bread5.jpg" />
+    <Content Include="recipe\bread\bread6.jpg" />
+    <Content Include="recipe\bread\bread7.jpg" />
+    <Content Include="recipe\bread\bread8.jpg" />
+    <Content Include="recipe\bread\bread9.jpg" />
     <Content Include="recipe\cake\cake recipe.txt" />
     <Content Include="recipe\cake\cake1.jpg" />
     <Content Include="recipe\cake\cake2.jpg" />
@@ -136,13 +137,13 @@
     <Content Include="recipe\cookie\cookie7.jpg" />
     <Content Include="recipe\cookie\cookie8.jpg" />
     <Content Include="recipe\dessert\dessert recipe.txt" />
-    <Content Include="recipe\dessert\Dessert1.jpg" />
-    <Content Include="recipe\dessert\Dessert2.1.jpg" />
-    <Content Include="recipe\dessert\Dessert2.jpg" />
-    <Content Include="recipe\dessert\Dessert3.jpg" />
-    <Content Include="recipe\dessert\Dessert4.jpg" />
-    <Content Include="recipe\dessert\Dessert5.jpg" />
-    <Content Include="recipe\dessert\Dessert6.jpg" />
+    <Content Include="recipe\dessert\dessert1.jpg" />
+    <Content Include="recipe\dessert\dessert2.1.jpg" />
+    <Content Include="recipe\dessert\dessert2.jpg" />
+    <Content Include="recipe\dessert\dessert3.jpg" />
+    <Content Include="recipe\dessert\dessert4.jpg" />
+    <Content Include="recipe\dessert\dessert5.jpg" />
+    <Content Include="recipe\dessert\dessert6.jpg" />
     <Content Include="recipe\HomePageImg\logo.png" />
     <Content Include="recipe\HomePageImg\BREAD.jpg" />
     <Content Include="recipe\HomePageImg\BREAD1.jpg" />
@@ -161,23 +162,23 @@
     <Content Include="recipe\HomePageImg\SIDEdish1.jpg" />
     <Content Include="recipe\Iconcss.txt" />
     <Content Include="recipe\main dish\mainDish Recipe.txt" />
-    <Content Include="recipe\main dish\mainDish1.1.jpg" />
-    <Content Include="recipe\main dish\mainDish1.jpg" />
-    <Content Include="recipe\main dish\mainDish2.jpg" />
-    <Content Include="recipe\main dish\mainDish3.jpg" />
-    <Content Include="recipe\main dish\mainDish4.jpg" />
-    <Content Include="recipe\main dish\mainDish5.jpg" />
-    <Content Include="recipe\main dish\mainDish6.jpg" />
-    <Content Include="recipe\SideDish\SideDish recipe.txt" />
-    <Content Include="recipe\SideDish\SideDish1.jpg" />
-    <Content Include="recipe\SideDish\SideDish2.jpg" />
-    <Content Include="recipe\SideDish\SideDish3.jpg" />
-    <Content Include="recipe\SideDish\SideDish4.jpg" />
-    <Content Include="recipe\SideDish\SideDish5.jpg" />
-    <Content Include="recipe\SideDish\SideDish6.jpg" />
-    <Content Include="recipe\SideDish\SideDish7.jpg" />
-    <Content Include="recipe\SideDish\SideDish8.jpg" />
-    <Content Include="recipe\SideDish\SideDish9.jpg" />
+    <Content Include="recipe\main dish\main dish1.1.jpg" />
+    <Content Include="recipe\main dish\main dish1.jpg" />
+    <Content Include="recipe\main dish\main dish2.jpg" />
+    <Content Include="recipe\main dish\main dish3.jpg" />
+    <Content Include="recipe\main dish\main dish4.jpg" />
+    <Content Include="recipe\main dish\main dish5.jpg" />
+    <Content Include="recipe\main dish\main dish6.jpg" />
+    <Content Include="recipe\side dish\SideDish recipe.txt" />
+    <Content Include="recipe\side dish\side dish1.jpg" />
+    <Content Include="recipe\side dish\side dish2.jpg" />
+    <Content Include="recipe\side dish\side dish3.jpg" />
+    <Content Include="recipe\side dish\side dish4.jpg" />
+    <Content Include="recipe\side dish\side dish5.jpg" />
+    <Content Include="recipe\side dish\side dish6.jpg" />
+    <Content Include="recipe\side dish\side dish7.jpg" />
+    <Content Include="recipe\side dish\side dish8.jpg" />
+    <Content Include="recipe\side dish\side dish9.jpg" />
     <Content Include="slider.xml" />
     <Content Include="Staff\CourseManagement.aspx" />
     <Content Include="Staff\ScheduleManagement.aspx" />
@@ -349,6 +350,13 @@
       <DependentUpon>Profile.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="recipe.aspx.cs">
+      <DependentUpon>recipe.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="recipe.aspx.designer.cs">
+      <DependentUpon>recipe.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Staff\CourseManagement.aspx.cs">
       <DependentUpon>CourseManagement.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
