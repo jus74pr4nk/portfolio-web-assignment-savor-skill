@@ -102,6 +102,7 @@
     <Content Include="MyProfile\EditProfile.aspx" />
     <Content Include="Payment.aspx" />
     <Content Include="Profile.aspx" />
+    <Content Include="recipe\404-Error-Page-Donut-Template.jpg" />
     <Content Include="recipe\Bread\Bread recipe.txt" />
     <Content Include="recipe\Bread\bread1.jpg" />
     <Content Include="recipe\Bread\bread10.jpg" />
@@ -167,6 +168,7 @@
     <Content Include="recipe\main dish\mainDish4.jpg" />
     <Content Include="recipe\main dish\mainDish5.jpg" />
     <Content Include="recipe\main dish\mainDish6.jpg" />
+    <Content Include="recipe\PleaseLogin.png" />
     <Content Include="recipe\SideDish\SideDish recipe.txt" />
     <Content Include="recipe\SideDish\SideDish1.jpg" />
     <Content Include="recipe\SideDish\SideDish2.jpg" />
@@ -177,11 +179,15 @@
     <Content Include="recipe\SideDish\SideDish7.jpg" />
     <Content Include="recipe\SideDish\SideDish8.jpg" />
     <Content Include="recipe\SideDish\SideDish9.jpg" />
+    <Content Include="recipe\success_icon.png" />
     <Content Include="slider.xml" />
     <Content Include="Staff\CourseManagement.aspx" />
     <Content Include="Staff\ScheduleManagement.aspx" />
     <Content Include="Staff\StaffMainPage.aspx" />
     <Content Include="Staff\ViewParticipants.aspx" />
+    <Content Include="StatusPage\404notFoundPage.aspx" />
+    <Content Include="StatusPage\PaymentSuccessful.aspx" />
+    <Content Include="StatusPage\PleaseLoginPage.aspx" />
     <Content Include="Web.config" />
     <Content Include="SideDish.aspx" />
   </ItemGroup>
@@ -375,6 +381,27 @@
     </Compile>
     <Compile Include="Staff\ViewParticipants.aspx.designer.cs">
       <DependentUpon>ViewParticipants.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StatusPage\404notFoundPage.aspx.cs">
+      <DependentUpon>404notFoundPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StatusPage\404notFoundPage.aspx.designer.cs">
+      <DependentUpon>404notFoundPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StatusPage\PaymentSuccessful.aspx.cs">
+      <DependentUpon>PaymentSuccessful.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StatusPage\PaymentSuccessful.aspx.designer.cs">
+      <DependentUpon>PaymentSuccessful.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StatusPage\PleaseLoginPage.aspx.cs">
+      <DependentUpon>PleaseLoginPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StatusPage\PleaseLoginPage.aspx.designer.cs">
+      <DependentUpon>PleaseLoginPage.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
