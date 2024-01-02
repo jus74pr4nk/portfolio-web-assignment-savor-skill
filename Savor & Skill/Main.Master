@@ -229,7 +229,7 @@
                                     <asp:Menu ID="Menu1" runat="server" DataSourceID="SiteMapDataSource1"></asp:Menu>
                                 </li>
                                 
-                                <asp:SiteMapDataSource ID="SiteMapDataSource1" runat="server" />
+                                <asp:SiteMapDataSource ID="SiteMapDataSource1" runat="server" ShowStartingNode="false"/>
                                 
                             </ul>
                             
