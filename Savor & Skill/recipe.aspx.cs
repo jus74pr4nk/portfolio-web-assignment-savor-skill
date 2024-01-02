@@ -13,6 +13,7 @@ namespace Savor___Skill
     {
         protected void Page_Load(object sender, EventArgs e)
         {
+
             if (!IsPostBack)
             {
                 // Retrieve the selected course from session
@@ -26,8 +27,8 @@ namespace Savor___Skill
                     lblfoodname.Text = selectedCourse.FoodName;
                     lbldate.Text = selectedCourse.CourseDate;
                     lbltime.Text = selectedCourse.CourseTime;
-                    lblingredient.Text = selectedCourse.Ingredient;
-                    lblrecipe.Text = selectedCourse.Recipe;
+                    Literalingredient.Text = selectedCourse.Ingredient;
+                    Literalrecipe.Text = selectedCourse.Recipe;
                 }
             }
         }

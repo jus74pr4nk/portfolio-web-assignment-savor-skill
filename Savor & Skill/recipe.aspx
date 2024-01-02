@@ -27,14 +27,15 @@
         <tr>
             <td>Ingredient:</td>
             <td>
-                <asp:Label ID="lblingredient" runat="server" ></asp:Label>
+                <asp:Literal ID="Literalingredient" runat="server"></asp:Literal>
+               
             </td>
         </tr>
 
         <tr>
             <td>Recipe:</td>
             <td>
-                <asp:Label ID="lblrecipe" runat="server" ></asp:Label>
+                <asp:Literal ID="Literalrecipe" runat="server"></asp:Literal>             
             </td>
         </tr>
 

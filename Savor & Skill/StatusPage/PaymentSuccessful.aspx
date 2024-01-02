@@ -49,7 +49,7 @@
         
             <br />
         
-        <asp:Button ID="btnSuccesful" runat="server" Text="Check Your Course Now &gt;&gt;" CssClass="explore-button" PostBackUrl="~/EnrollCourse.aspx" />
+        <asp:Button ID="btnSuccesful" runat="server" Text="Check Your Course Now &gt;&gt;" CssClass="explore-button" PostBackUrl="~/Course.aspx" />
 
         </div>
     </form>

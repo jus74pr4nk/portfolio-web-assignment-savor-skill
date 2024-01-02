@@ -42,21 +42,21 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.Label lbltime;
 
         /// <summary>
-        /// lblingredient control.
+        /// Literalingredient control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblingredient;
+        protected global::System.Web.UI.WebControls.Literal Literalingredient;
 
         /// <summary>
-        /// lblrecipe control.
+        /// Literalrecipe control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblrecipe;
+        protected global::System.Web.UI.WebControls.Literal Literalrecipe;
     }
 }

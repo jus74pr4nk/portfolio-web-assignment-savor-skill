@@ -24,8 +24,8 @@ namespace Savor___Skill.Staff
             price = Convert.ToDouble(txtPrice.Text);
             string foodName = txtFoodName.Text;
             string category = ddlCategory.SelectedItem.Value.ToString();
-            string ingredient = txtIngredient.Text;
-            string recipe = txtRecipe.Text;
+            string ingredient = txtIngredient.Text.Replace("\r\n", "<br>");
+            string recipe = txtRecipe.Text.Replace("\r\n", "<br>");
 
             if (ddlCategory.SelectedIndex == 0)
             {
