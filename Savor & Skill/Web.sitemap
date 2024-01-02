@@ -1,9 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
-  <siteMapNode url="~/Homepage.aspx" title="Home"  description="Home">
-    <siteMapNode url="~/Categories.aspx" title="Categories"  description="Categories" />
-    <siteMapNode url="~/Feedback.aspx" title="Feedback"  description="Customer Feedback" />
-	<siteMapNode url="~/Course.aspx" title="Course"  description="Course is available!" />
-	<siteMapNode url="~/Login.aspx" title="Login"  description="Join us together!" />
-  </siteMapNode>
+	<siteMapNode url="#" title="Specific Person only" description="" roles="admin,staff">
+		<siteMapNode url="~/AdminMainPage.aspx" title="Admin" description="Admin Page" roles="admin" HideFromMenu="true"/>
+		<siteMapNode url="~/Staff/StaffMainPage.aspx" title="Staff" description="Staff Page" roles="admin, staff" HideFromMenu="true"/>
+	</siteMapNode>
 </siteMap>
