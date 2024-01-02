@@ -16,7 +16,7 @@
      
      <div class="loginbox">
 
-                     <asp:Login ID="LoginAcc" runat="server" ForeColor="Red" BackColor="#FEB3DC" Height="411px" Width="411px" EnableTheming="True" PasswordLabelText="Password :   *" UserNameLabelText="Username :  *" RememberMeText=" Remember me next time." CreateUserText="Click here to Register" CreateUserUrl="~/CreateAccount/ProfileInfo.aspx" DestinationPageUrl="~/Profile.aspx">
+                     <asp:Login ID="LoginAcc" runat="server" ForeColor="Red" BackColor="#FEB3DC" Height="411px" Width="411px" EnableTheming="True" PasswordLabelText="Password :   *" UserNameLabelText="Username :  *" RememberMeText=" Remember me next time." CreateUserText="Click here to Register" CreateUserUrl="~/CreateAccount/ProfileInfo.aspx" DestinationPageUrl="~/Profile.aspx" >
                          <CheckBoxStyle BackColor="White" BorderColor="#FFFBE5" BorderStyle="Dotted" ForeColor="HotPink" />
                          <LabelStyle Wrap="True" />
                          <LoginButtonStyle BackColor="HotPink" ForeColor="#FFFBE5" />
@@ -24,8 +24,6 @@
                          <TitleTextStyle BackColor="#FFFBE5" BorderColor="#F1BDD8" BorderStyle="Solid" Font-Bold="True" Font-Italic="False" Font-Names="Arial Black" ForeColor="#663300" />
                          <ValidatorTextStyle ForeColor="#FEB3DC" />
                      </asp:Login>
-
-                     <asp:Label ID="lblMessage" runat="server"></asp:Label>
 
 
      </div>
