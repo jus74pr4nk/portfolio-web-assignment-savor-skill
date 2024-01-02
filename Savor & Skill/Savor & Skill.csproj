@@ -82,7 +82,6 @@
     <Content Include="AdminMainPage.aspx" />
     <Content Include="Admin\AccountManagement.aspx" />
     <Content Include="Admin\ManageRole.aspx" />
-    <Content Include="Admin\RoleManagement.aspx" />
     <Content Include="Admin\StaffFeatures.aspx" />
     <Content Include="App_Data\SAVORSKILLDB.mdf" />
     <Content Include="App_Data\SAVORSKILLDB_log.ldf">
@@ -222,13 +221,6 @@
     </Compile>
     <Compile Include="Admin\ManageRole.aspx.designer.cs">
       <DependentUpon>ManageRole.aspx</DependentUpon>
-    </Compile>
-    <Compile Include="Admin\RoleManagement.aspx.cs">
-      <DependentUpon>RoleManagement.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="Admin\RoleManagement.aspx.designer.cs">
-      <DependentUpon>RoleManagement.aspx</DependentUpon>
     </Compile>
     <Compile Include="Admin\StaffFeatures.aspx.cs">
       <DependentUpon>StaffFeatures.aspx</DependentUpon>

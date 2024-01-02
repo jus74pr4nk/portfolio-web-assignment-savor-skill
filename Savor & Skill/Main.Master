@@ -225,6 +225,12 @@
                                 <li>
                                     <asp:HyperLink ID="login" runat="server" NavigateUrl="~/Profile.aspx">Profile</asp:HyperLink>
                                 </li>
+                                <li>
+                                    <asp:Menu ID="Menu1" runat="server" DataSourceID="SiteMapDataSource1"></asp:Menu>
+                                </li>
+                                
+                                <asp:SiteMapDataSource ID="SiteMapDataSource1" runat="server" />
+                                
                             </ul>
                             
                             
