@@ -233,5 +233,59 @@ namespace Savor___Skill.Staff
 
 
         }
+
+        protected void btnChangeStatus_Click(object sender, EventArgs e)
+        {
+            if (dvScheduleList.Rows.Count == 0)
+            {
+                lblChangeStatus.Text = "Please select a schedule.";
+            }
+            else
+            {
+                SqlConnection conn;
+                string strCon = ConfigurationManager.ConnectionStrings["LocalSqlServer"].ConnectionString;
+                //"SAVORSKILLDB";
+                conn = new SqlConnection(strCon);
+                conn.Open();
+
+                string status;
+                //Get schedule ID
+                string scheduleID = gvScheduleList.SelectedValue.ToString();
+
+                //Retrieve the current status
+                string strRetrieve = "SELECT status FROM Schedule WHERE scheduleID = @scheduleID;";
+                SqlCommand sqlCmd = new SqlCommand(strRetrieve, conn);
+                sqlCmd.Parameters.AddWithValue("@scheduleID", scheduleID);
+                status = sqlCmd.ExecuteScalar().ToString();
+
+                if (status.Equals("Opened"))
+                {
+                    status = "Closed";
+                }
+                else
+                {
+                    status = "Opened";
+                }
+
+                //Update the corresponding course's status in the table
+                string strUpdate = "UPDATE Schedule SET status = @status WHERE scheduleID = @scheduleID;";
+                sqlCmd = new SqlCommand(strUpdate, conn);
+                sqlCmd.Parameters.AddWithValue("@status", status);
+                sqlCmd.Parameters.AddWithValue("@scheduleID", scheduleID);
+                int result = sqlCmd.ExecuteNonQuery();
+
+                if (result == 1)
+                {
+                    lblChangeStatus.Text = "Status changed successfuuly.";
+                    //Refresh list
+                    this.gvScheduleList.DataBind();
+                    this.dvScheduleList.DataBind();
+                }
+                else
+                {
+                    lblChangeStatus.Text = "Fail to change the status.";
+                }
+            }
+        }
     }
 }

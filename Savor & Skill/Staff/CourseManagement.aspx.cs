@@ -139,7 +139,7 @@ namespace Savor___Skill.Staff
 
                 foodNewID = foodIDStart + foodNum;
 
-                string strInsert = "INSERT INTO Course VALUES (@courseID, @courseTitle, @courseDescription, @Price, @foodID, @foodName, @Category, @Ingredient, @Recipe);";
+                string strInsert = "INSERT INTO Course VALUES (@courseID, @courseTitle, @courseDescription, @Price, @foodID, @foodName, @Category, @Ingredient, @Recipe, @Status);";
                 sqlCmd = new SqlCommand(strInsert, conn);
                 sqlCmd.Parameters.AddWithValue("@courseID", newID);
                 sqlCmd.Parameters.AddWithValue("@courseTitle", title);
@@ -150,6 +150,7 @@ namespace Savor___Skill.Staff
                 sqlCmd.Parameters.AddWithValue("@Category", category);
                 sqlCmd.Parameters.AddWithValue("@Ingredient", ingredient);
                 sqlCmd.Parameters.AddWithValue("@Recipe", recipe);
+                sqlCmd.Parameters.AddWithValue("@Status", "Opened");
                 int result = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
 
                 if (result == 1)
@@ -168,6 +169,60 @@ namespace Savor___Skill.Staff
         protected void btnCourseList_Click(object sender, EventArgs e)
         {
             
+        }
+
+        protected void btnChangeStatus_Click(object sender, EventArgs e)
+        {
+            if(dvCourseDetail.Rows.Count == 0)
+            {
+                lblChangeStatus.Text = "Please select a course.";
+            }
+            else
+            {
+                SqlConnection conn;
+                string strCon = ConfigurationManager.ConnectionStrings["LocalSqlServer"].ConnectionString;
+                //"SAVORSKILLDB";
+                conn = new SqlConnection(strCon);
+                conn.Open();
+
+                string status;
+                //Get course ID
+                string courseID = gvCourseList.SelectedValue.ToString();
+
+                //Retrieve the current status
+                string strRetrieve = "SELECT status FROM Course WHERE courseID = @courseID;";
+                SqlCommand sqlCmd = new SqlCommand(strRetrieve, conn);
+                sqlCmd.Parameters.AddWithValue("@courseID", courseID);
+                status = sqlCmd.ExecuteScalar().ToString();
+
+                if (status.Equals("Opened"))
+                {
+                    status = "Closed";
+                }
+                else
+                {
+                    status = "Opened";
+                }
+
+                //Update the corresponding course's status in the table
+                string strUpdate = "UPDATE Course SET status = @status WHERE courseID = @courseID;";
+                sqlCmd = new SqlCommand(strUpdate, conn);
+                sqlCmd.Parameters.AddWithValue("@status", status);
+                sqlCmd.Parameters.AddWithValue("@courseID", courseID);
+                int result = sqlCmd.ExecuteNonQuery();
+
+                if (result == 1)
+                {
+                    lblChangeStatus.Text = "Status changed successfuuly.";
+                    //Refresh list
+                    this.gvCourseList.DataBind();
+                    this.dvCourseDetail.DataBind();
+                }
+                else
+                {
+                    lblChangeStatus.Text = "Fail to change the status.";
+                }
+            }
         }
     }
 }

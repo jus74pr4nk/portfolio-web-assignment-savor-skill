@@ -221,7 +221,7 @@
                 </tr>
             </table>
         
-        <asp:SqlDataSource ID="sdsCourseList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT [courseID], [courseTitle] FROM [Course]"></asp:SqlDataSource>
+        <asp:SqlDataSource ID="sdsCourseList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT courseID, courseTitle FROM Course WHERE (status = 'Opened')"></asp:SqlDataSource>
         <br />
         <table style="width:100%;">
             <tr>
@@ -229,16 +229,16 @@
                 
             </tr>
             <tr>
-                <td colspan="3 ">Select the schedule you want to delete</td>
+                <td colspan="3 ">Select the schedule you want to close</td>
             </tr>
             <tr>
                 <td colspan="3">&nbsp;</td>
             </tr>
             <tr>
                 <td colspan="3">
-                    <asp:GridView ID="gvScheduleList" runat="server" AutoGenerateColumns="False" DataKeyNames="scheduleID" DataSourceID="sdsScheduleList" Width="369px">
+                    <asp:GridView ID="gvScheduleList" runat="server" AutoGenerateColumns="False" DataKeyNames="scheduleID" DataSourceID="sdsScheduleList" Width="369px" AllowPaging="True">
                         <Columns>
-                            <asp:CommandField ShowDeleteButton="True" ShowSelectButton="True" />
+                            <asp:CommandField ShowSelectButton="True" />
                             <asp:BoundField DataField="scheduleID" HeaderText="scheduleID" ReadOnly="True" SortExpression="scheduleID" />
                         </Columns>
                     </asp:GridView>
@@ -257,7 +257,7 @@
             </tr>
             <tr>
                 <td colspan="3">
-                    <asp:DetailsView ID="dvScheduleList" runat="server" AutoGenerateRows="False" DataKeyNames="scheduleID" DataSourceID="sdsScheduleDetail" Height="50px" Width="125px" BorderColor="#FF0066">
+                    <asp:DetailsView ID="dvScheduleList" runat="server" AutoGenerateRows="False" DataKeyNames="scheduleID" DataSourceID="sdsScheduleDetail" Height="50px" Width="100%" BorderColor="#FF0066">
                         <Fields>
                             <asp:BoundField DataField="scheduleID" HeaderText="scheduleID" ReadOnly="True" SortExpression="scheduleID" />
                             <asp:BoundField DataField="courseID" HeaderText="courseID" SortExpression="courseID" />
@@ -266,9 +266,10 @@
                             <asp:BoundField DataField="courseTime" HeaderText="courseTime" SortExpression="courseTime" />
                             <asp:BoundField DataField="courseTeacher" HeaderText="courseTeacher" SortExpression="courseTeacher" />
                             <asp:BoundField DataField="noSeatLeft" HeaderText="noSeatLeft" SortExpression="noSeatLeft" />
+                            <asp:BoundField DataField="status" HeaderText="status" SortExpression="status" />
                         </Fields>
                     </asp:DetailsView>
-                    <asp:SqlDataSource ID="sdsScheduleDetail" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT Schedule.scheduleID, Schedule.courseID, Course.courseTitle, Schedule.courseDate, Schedule.courseTime, Schedule.courseTeacher, Schedule.noSeatLeft FROM Schedule INNER JOIN Course ON Schedule.courseID = Course.courseID WHERE (Schedule.scheduleID = @ScheduleID)">
+                    <asp:SqlDataSource ID="sdsScheduleDetail" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT Schedule.scheduleID, Schedule.courseID, Course.courseTitle, Schedule.courseDate, Schedule.courseTime, Schedule.courseTeacher, Schedule.noSeatLeft, Schedule.status FROM Schedule INNER JOIN Course ON Schedule.courseID = Course.courseID WHERE (Schedule.scheduleID = @ScheduleID)">
                         <SelectParameters>
                             <asp:ControlParameter ControlID="gvScheduleList" Name="ScheduleID" PropertyName="SelectedValue" />
                         </SelectParameters>
@@ -276,7 +277,14 @@
                 </td>
             </tr>
             <tr>
-                <td>&nbsp;</td>
+                <td>
+                    <br />
+                    Click this button to change the status of the selected schedule (Opened -&gt; Closed, or vice versa)<br />
+                    <asp:Button ID="btnChangeStatus" runat="server" CssClass="explore-button" Text="Change Status" CausesValidation="False" OnClick="btnChangeStatus_Click" />
+                    <br />
+                    <br />
+                    <asp:Label ID="lblChangeStatus" runat="server" ForeColor="Red"></asp:Label>
+                </td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
             </tr>
