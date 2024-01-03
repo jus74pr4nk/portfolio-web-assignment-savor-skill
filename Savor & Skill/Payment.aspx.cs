@@ -373,11 +373,29 @@ namespace Savor___Skill
             NoOfSeat--;
 
             //Update Statement
-            string strUpdate = "UPDATE Schedule SET noSeatLeft = @NoOfSeat WHERE scheduleID = @scheduleID";
+            string strUpdate = "UPDATE Schedule SET noSeatLeft = @NoOfSeat WHERE scheduleID = @scheduleID;";
             sqlCmd = new SqlCommand(strUpdate, conn);
             sqlCmd.Parameters.AddWithValue("@NoOfSeat", NoOfSeat);
             sqlCmd.Parameters.AddWithValue("@scheduleID", scheduleID);
             int result = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
+
+            //If NoOfSeat reach 0
+            if(NoOfSeat == 0)
+            {
+                string strStatus = "UPDATE Schedule SET status = @status WHERE scheduleID = @scheduleID;";
+                sqlCmd = new SqlCommand(strStatus, conn);
+                sqlCmd.Parameters.AddWithValue("@status", "Closed");
+                int statusResult = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
+
+                if (statusResult == 1)
+                {
+                    string msg = "Success";
+                }
+                else
+                {
+                    string msg = "Fail";
+                }
+            }
 
             if(result == 1)
             {

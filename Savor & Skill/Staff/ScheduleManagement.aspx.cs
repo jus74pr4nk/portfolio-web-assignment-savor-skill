@@ -204,7 +204,7 @@ namespace Savor___Skill.Staff
                 }
 
                 newID = idStart + num;
-                string strInsert = "INSERT INTO Schedule VALUES (@scheduleID, @courseID, @courseDate, @courseTime, @courseTeacher, @noSeatLeft);";
+                string strInsert = "INSERT INTO Schedule VALUES (@scheduleID, @courseID, @courseDate, @courseTime, @courseTeacher, @noSeatLeft, @status);";
                 sqlCmd = new SqlCommand(strInsert, conn);
                 sqlCmd.Parameters.AddWithValue("@scheduleID", newID);
                 sqlCmd.Parameters.AddWithValue("@courseID", courseID);
@@ -212,6 +212,7 @@ namespace Savor___Skill.Staff
                 sqlCmd.Parameters.AddWithValue("@courseTime", time_period);
                 sqlCmd.Parameters.AddWithValue("@courseTeacher", teacher);
                 sqlCmd.Parameters.AddWithValue("@noSeatLeft", maxCust);
+                sqlCmd.Parameters.AddWithValue("@status", "Available");
                 int result = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
 
                 if (result == 1)
@@ -232,6 +233,60 @@ namespace Savor___Skill.Staff
 
 
 
+        }
+
+        protected void btnChangeStatus_Click(object sender, EventArgs e)
+        {
+            if (dvScheduleList.Rows.Count == 0)
+            {
+                lblChangeStatus.Text = "Please select a schedule.";
+            }
+            else
+            {
+                SqlConnection conn;
+                string strCon = ConfigurationManager.ConnectionStrings["LocalSqlServer"].ConnectionString;
+                //"SAVORSKILLDB";
+                conn = new SqlConnection(strCon);
+                conn.Open();
+
+                string status;
+                //Get schedule ID
+                string scheduleID = gvScheduleList.SelectedValue.ToString();
+
+                //Retrieve the current status
+                string strRetrieve = "SELECT status FROM Schedule WHERE scheduleID = @scheduleID;";
+                SqlCommand sqlCmd = new SqlCommand(strRetrieve, conn);
+                sqlCmd.Parameters.AddWithValue("@scheduleID", scheduleID);
+                status = sqlCmd.ExecuteScalar().ToString();
+
+                if (status.Equals("Available"))
+                {
+                    status = "Not Available";
+                }
+                else
+                {
+                    status = "Available";
+                }
+
+                //Update the corresponding course's status in the table
+                string strUpdate = "UPDATE Schedule SET status = @status WHERE scheduleID = @scheduleID;";
+                sqlCmd = new SqlCommand(strUpdate, conn);
+                sqlCmd.Parameters.AddWithValue("@status", status);
+                sqlCmd.Parameters.AddWithValue("@scheduleID", scheduleID);
+                int result = sqlCmd.ExecuteNonQuery();
+
+                if (result == 1)
+                {
+                    lblChangeStatus.Text = "Status changed successfuuly.";
+                    //Refresh list
+                    this.gvScheduleList.DataBind();
+                    this.dvScheduleList.DataBind();
+                }
+                else
+                {
+                    lblChangeStatus.Text = "Fail to change the status.";
+                }
+            }
         }
     }
 }

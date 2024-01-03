@@ -116,16 +116,17 @@
                         <div class="GridView">
                         <asp:GridView ID="gvCourseList" runat="server" AutoGenerateColumns="False" DataKeyNames="courseID" DataSourceID="sdsCourseList" Width="1257px" BorderColor="#FF0066" BorderStyle="Dotted">
                             <Columns >
-                                <asp:CommandField ShowDeleteButton="True" ShowEditButton="True" ShowSelectButton="True" />
+                                <asp:CommandField ShowSelectButton="True" />
                                 <asp:BoundField DataField="courseID" HeaderText="courseID" ReadOnly="True" SortExpression="courseID" />
                                 <asp:BoundField DataField="courseTitle" HeaderText="courseTitle" SortExpression="courseTitle" />
                                 <asp:BoundField DataField="foodName" HeaderText="foodName" SortExpression="foodName" />
+                                <asp:BoundField DataField="status" HeaderText="status" SortExpression="status" />
                             </Columns>
                         </asp:GridView>
 
                         </div>
                         <br />
-                        <asp:SqlDataSource ID="sdsCourseList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" DeleteCommand="DELETE FROM [Course] WHERE [courseID] = @courseID" InsertCommand="INSERT INTO [Course] ([courseID], [courseTitle], [foodName]) VALUES (@courseID, @courseTitle, @foodName)" ProviderName="System.Data.SqlClient" SelectCommand="SELECT [courseID], [courseTitle], [foodName] FROM [Course]" UpdateCommand="UPDATE [Course] SET [courseTitle] = @courseTitle, [foodName] = @foodName WHERE [courseID] = @courseID">
+                        <asp:SqlDataSource ID="sdsCourseList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" DeleteCommand="DELETE FROM [Course] WHERE [courseID] = @courseID" InsertCommand="INSERT INTO [Course] ([courseID], [courseTitle], [foodName], [status]) VALUES (@courseID, @courseTitle, @foodName, @status)" ProviderName="System.Data.SqlClient" SelectCommand="SELECT [courseID], [courseTitle], [foodName], [status] FROM [Course]" UpdateCommand="UPDATE [Course] SET [courseTitle] = @courseTitle, [foodName] = @foodName, [status] = @status WHERE [courseID] = @courseID">
                             <DeleteParameters>
                                 <asp:Parameter Name="courseID" Type="String" />
                             </DeleteParameters>
@@ -133,17 +134,19 @@
                                 <asp:Parameter Name="courseID" Type="String" />
                                 <asp:Parameter Name="courseTitle" Type="String" />
                                 <asp:Parameter Name="foodName" Type="String" />
+                                <asp:Parameter Name="status" Type="String" />
                             </InsertParameters>
                             <UpdateParameters>
                                 <asp:Parameter Name="courseTitle" Type="String" />
                                 <asp:Parameter Name="foodName" Type="String" />
+                                <asp:Parameter Name="status" Type="String" />
                                 <asp:Parameter Name="courseID" Type="String" />
                             </UpdateParameters>
                         </asp:SqlDataSource>
                         <br />
                         <asp:Label ID="lblCourseDetail" runat="server"></asp:Label>
                         <br />
-                        <asp:DetailsView ID="dvCourseDetail" runat="server" AutoGenerateRows="False" DataKeyNames="courseID" DataSourceID="sdsCourseDetail" Height="50px" Width="125px">
+                        <asp:DetailsView ID="dvCourseDetail" runat="server" AutoGenerateRows="False" DataKeyNames="courseID" DataSourceID="sdsCourseDetail" Height="50px" Width="100%">
                             <Fields>
                                 <asp:BoundField DataField="courseID" HeaderText="courseID" ReadOnly="True" SortExpression="courseID" />
                                 <asp:BoundField DataField="courseTitle" HeaderText="courseTitle" SortExpression="courseTitle" />
@@ -153,14 +156,21 @@
                                 <asp:BoundField DataField="category" HeaderText="category" SortExpression="category" />
                                 <asp:BoundField DataField="ingredient" HeaderText="ingredient" SortExpression="ingredient" />
                                 <asp:BoundField DataField="recipe" HeaderText="recipe" SortExpression="recipe" />
+                                <asp:BoundField DataField="status" HeaderText="status" SortExpression="status" />
                             </Fields>
                         </asp:DetailsView>
                         <br />
-                        <asp:SqlDataSource ID="sdsCourseDetail" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT courseID, courseTitle, courseDescription, coursePrice, foodName, category, ingredient, recipe FROM Course WHERE (courseID = @courseID)">
+                        <asp:SqlDataSource ID="sdsCourseDetail" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT courseID, courseTitle, courseDescription, coursePrice, foodName, category, ingredient, recipe, status FROM Course WHERE (courseID = @courseID)">
                             <SelectParameters>
                                 <asp:ControlParameter ControlID="gvCourseList" Name="courseID" PropertyName="SelectedValue" />
                             </SelectParameters>
                         </asp:SqlDataSource>
+                        <br />
+                        Click this button to change the status of the selected course (Opened -&gt; Closed, or vice versa)<br />
+                        <asp:Button ID="btnChangeStatus" runat="server" Text="Change Status" CssClass="explore-button" OnClick="btnChangeStatus_Click" CausesValidation="False"/>
+                        <br />
+                        <br />
+                        <asp:Label ID="lblChangeStatus" runat="server" ForeColor="Red"></asp:Label>
                         <br />
                     </td>
                 </tr>
