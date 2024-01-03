@@ -10,7 +10,6 @@ Ingredients:
 4 tomatoes
 (The tomatoes I used are relatively small, 2 large tomatoes are enough)
 
-
 seasoning:
 Vegetable oil, 1 star anise, 2 bay leaves, 2 dried chilies,
 Rock sugar, onion, ginger, garlic, cooking wine
@@ -42,7 +41,6 @@ rice
 mozzarella cheese
 cheese slices
 
-
 Seasoning:
 Cooking oil
 butter
@@ -63,6 +61,7 @@ step:
 mainDish3
 ~~~~~~~~~~~~
 Salmon with Lemon
+180
 
 Ingredients:
 Salmon
@@ -95,6 +94,7 @@ step:
 mainDish4
 ~~~~~~~~~~~~
 Korean BuckWHeat Noodles
+170
 
 Ingredients:
 Tomato
@@ -127,6 +127,7 @@ step:
 mainDish5
 ~~~~~~~~~~~~
 Braised beef noodles
+180
 
 Ingredients:
 Beef tendon (Costco):
@@ -156,6 +157,7 @@ step:
 mainDish6
 ~~~~~~~~~~~~
 Clam Pasta
+160
 
 Ingredients:
 50 clams

@@ -221,7 +221,7 @@
                 </tr>
             </table>
         
-        <asp:SqlDataSource ID="sdsCourseList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT courseID, courseTitle FROM Course WHERE (status = 'Opened')"></asp:SqlDataSource>
+        <asp:SqlDataSource ID="sdsCourseList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT courseID, courseTitle FROM Course WHERE (status = 'Available')"></asp:SqlDataSource>
         <br />
         <table style="width:100%;">
             <tr>

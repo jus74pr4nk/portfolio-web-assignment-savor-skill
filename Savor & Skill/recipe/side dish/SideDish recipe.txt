@@ -48,6 +48,7 @@ ginger powder
 flour
 Bread crumbs
 
+step:
 1. Peel and slice the potatoes, steam them in a pot, add them and mash them into a puree, add salt and black pepper and mix well.
 2. Peel and devein the prawns, leaving the tails. Add salt, black pepper, cooking wine and ginger slices to marinate.
 3. Divide the mashed potatoes into 10 portions, roll them into balls and flatten them.
@@ -136,6 +137,7 @@ flour
 bread crumbs
 1 egg liquid
 
+step:
 1) Wash the eggs, boil the water, turn down the heat and cook for 8 minutes, take out and soak in ice water
 2) 5 crab fillets, blanch for 30 seconds, remove and chop into pieces, add 2 tablespoons of mayonnaise, mix well and set aside
 3) Prepare a beaten egg, a plate of flour and a plate of bread crumbs
@@ -169,7 +171,7 @@ step:
 ~~~~~~~~~~~~
 SideDish7
 ~~~~~~~~~~~~
-chess hotdog
+cheese hot dog
 180
 
 Ingredients:
