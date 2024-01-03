@@ -212,7 +212,7 @@ namespace Savor___Skill.Staff
                 sqlCmd.Parameters.AddWithValue("@courseTime", time_period);
                 sqlCmd.Parameters.AddWithValue("@courseTeacher", teacher);
                 sqlCmd.Parameters.AddWithValue("@noSeatLeft", maxCust);
-                sqlCmd.Parameters.AddWithValue("@status", "Opened");
+                sqlCmd.Parameters.AddWithValue("@status", "Available");
                 int result = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
 
                 if (result == 1)
@@ -259,13 +259,13 @@ namespace Savor___Skill.Staff
                 sqlCmd.Parameters.AddWithValue("@scheduleID", scheduleID);
                 status = sqlCmd.ExecuteScalar().ToString();
 
-                if (status.Equals("Opened"))
+                if (status.Equals("Available"))
                 {
-                    status = "Closed";
+                    status = "Not Available";
                 }
                 else
                 {
-                    status = "Opened";
+                    status = "Available";
                 }
 
                 //Update the corresponding course's status in the table

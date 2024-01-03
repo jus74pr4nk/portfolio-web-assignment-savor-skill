@@ -150,7 +150,7 @@ namespace Savor___Skill.Staff
                 sqlCmd.Parameters.AddWithValue("@Category", category);
                 sqlCmd.Parameters.AddWithValue("@Ingredient", ingredient);
                 sqlCmd.Parameters.AddWithValue("@Recipe", recipe);
-                sqlCmd.Parameters.AddWithValue("@Status", "Opened");
+                sqlCmd.Parameters.AddWithValue("@Status", "Available");
                 int result = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
 
                 if (result == 1)
@@ -195,13 +195,13 @@ namespace Savor___Skill.Staff
                 sqlCmd.Parameters.AddWithValue("@courseID", courseID);
                 status = sqlCmd.ExecuteScalar().ToString();
 
-                if (status.Equals("Opened"))
+                if (status.Equals("Available"))
                 {
-                    status = "Closed";
+                    status = "Not Available";
                 }
                 else
                 {
-                    status = "Opened";
+                    status = "Available";
                 }
 
                 //Update the corresponding course's status in the table
