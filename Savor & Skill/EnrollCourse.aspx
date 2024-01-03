@@ -67,13 +67,15 @@
     <table style="width:100%;">
         
         <tr>
-            <td style="text-align: center">Choose the course you want to enroll for...</td>
+            <td style="text-align: center; color:#FF4081; font-size:xx-large;">Choose the course you want to enroll for...</td>
         </tr>
         </table>
     <table style="width:100%;">
         <tr>
             <td colspan="3" style="vertical-align: top">
                 <hr />
+                <br />
+                <br />
             </td>
         </tr>
         <tr>
@@ -222,4 +224,5 @@
         </tr>
     </table>
     <br />
+        </div>
     </asp:Content>

@@ -1,46 +1,109 @@
 ﻿<%@ Page Language="C#" MasterPageFile="~/Main.Master" AutoEventWireup="true" CodeBehind="recipe.aspx.cs" Inherits="Savor___Skill.recipe" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+    <style>
+        hr{
+            background: #345C75;
+            height: 5px;
+            border:0;
+            margin:15px auto;
+            width: 60%;
+        }
+        .auto-style6{
+            color: #FF4081;
+        } 
 
+        .auto-style6 hr{
+            background: #CCCCFF;
+            height: 5px;
+            border:0;
+            
+            width: 60%;
+        }
+
+    </style>
 
 
     <table style="width:100%;">
         <tr>
-            <td>Course name:</td>
-            <td>
-                <asp:Label ID="lblfoodname" runat="server" ></asp:Label>
+            <td colspan="2" style=" text-align:center;">
+
+                <asp:Label ID="lblfoodname" runat="server" ForeColor="#345C75" Font-Size="XX-Large"></asp:Label>
+                <br />
+                <hr>
             </td>
         </tr>
         <tr>
-            <td>Date:</td>
-            <td>
+            <td colspan="2">&nbsp;</td>
+        </tr>
+        <tr>
+            <td class="auto-style6">Date:<br />
+                <hr />
+            </td>
+            <td class="auto-style6">
+                Time:<br />
+                <hr />
+            </td>
+        </tr>
+        <tr>
+            <td >
                 <asp:Label ID="lbldate" runat="server" ></asp:Label>
             </td>
+            <td >
+                <asp:Label ID="lbltime" runat="server" ></asp:Label>
+            </td>
         </tr>
         <tr>
-            <td>Time:</td>
+            <td class="auto-style6">&nbsp;</td>
             <td>
-                <asp:Label ID="lbltime" runat="server" ></asp:Label>
+                &nbsp;</td>
+        </tr>
+
+        <tr>
+            <td class="auto-style6" colspan="2">Ingredient:<br />
+                <br />
+               <hr />
+
             </td>
         </tr>
 
         <tr>
-            <td>Ingredient:</td>
-            <td>
+            <td colspan="2">
                 <asp:Literal ID="Literalingredient" runat="server"></asp:Literal>
                
             </td>
         </tr>
 
         <tr>
-            <td>Recipe:</td>
-            <td>
+            <td colspan="2">&nbsp;</td>
+        </tr>
+
+        <tr>
+            <td colspan="2"  class="auto-style6">Recipe:<br />
+                <br />
+                <hr />
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
                 <asp:Literal ID="Literalrecipe" runat="server"></asp:Literal>             
             </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">&nbsp;</td>
         </tr>
 
     </table>
 
 
 
+</asp:Content>
+<asp:Content ID="Content2" runat="server" contentplaceholderid="head">
+    <style type="text/css">
+        .auto-style6 {
+            width: 279px;
+        }
+    </style>
 </asp:Content>
