@@ -204,7 +204,7 @@ namespace Savor___Skill.Staff
                 }
 
                 newID = idStart + num;
-                string strInsert = "INSERT INTO Schedule VALUES (@scheduleID, @courseID, @courseDate, @courseTime, @courseTeacher, @noSeatLeft);";
+                string strInsert = "INSERT INTO Schedule VALUES (@scheduleID, @courseID, @courseDate, @courseTime, @courseTeacher, @noSeatLeft, @status);";
                 sqlCmd = new SqlCommand(strInsert, conn);
                 sqlCmd.Parameters.AddWithValue("@scheduleID", newID);
                 sqlCmd.Parameters.AddWithValue("@courseID", courseID);
@@ -212,6 +212,7 @@ namespace Savor___Skill.Staff
                 sqlCmd.Parameters.AddWithValue("@courseTime", time_period);
                 sqlCmd.Parameters.AddWithValue("@courseTeacher", teacher);
                 sqlCmd.Parameters.AddWithValue("@noSeatLeft", maxCust);
+                sqlCmd.Parameters.AddWithValue("@status", "Opened");
                 int result = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
 
                 if (result == 1)
