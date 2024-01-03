@@ -200,11 +200,10 @@
     }
 
     function redirectToBookingPage() {
-        // Assuming "BookingPage.aspx" is the desired booking page
-        window.location.href = 'Course.aspx';
+  
+        window.location.href = 'EnrollCourse.aspx';
     }
 
-    // Function to close the Cake Details Modal
     function closeDetailsModal() {
         // Get the modal
         var modal = document.getElementById('cakeDetailsModal');

@@ -95,7 +95,6 @@ Summer square green tea matcha cake
 170
 
 Ingredients:
-
 Cake embryo:
 3 eggs (about 110 grams of egg white)
 45g milk
@@ -127,7 +126,6 @@ Peach Crispy Cake Roll
 180
 
 Ingredients:
-
 Candied Peach:
 2 peaches
 water 200ml
@@ -143,7 +141,7 @@ Corn flour 5g
 15g powdered sugar
 300g fresh cream
 
-
+step:
 1. Prepare two peaches.
 2. Wash them clean and dry the water on the surface of the peaches with a dry cloth.
 3. Cut along the center of the peach and twist the two halves.
@@ -202,7 +200,6 @@ Strawberry sandwich nude cake
 160.00
 
 Ingredients:
-
 Egg yolk paste:
 yolk 5 capsules
 Whole eggs 1 capsules
@@ -241,9 +238,8 @@ cake8
 Sweet n sour blueberry roll
 130
 
-.
-Ingredients:
 
+Ingredients:
 3 eggs
 35g pure milk 
 30g corn oil 
@@ -251,15 +247,12 @@ Ingredients:
 30g sugar, lemon juice
 150g whipping cream
 25g sugar 
-
 appropriate amount of blueberry jam
 
 step:
 1. Stir pure milk and corn oil to emulsify, sift in the flour, and mix well in a Z shape.
 2. Separate the egg whites and egg yolks, mix the egg yolks and flour in a straight line, add lemon juice to the egg whites, divide 3 times, beat the sugar until it is like a small hook, divide the egg whites 3 times, and mix well with the egg yolk paste.
-
 ❇Pour it into the baking pan and smooth it out, put it in the oven at 140 degrees for 25 minutes, then turn to 150 degrees for 15 minutes. Bake, let cool, and use a mold to press out a round shape.
-
 3. Beat the whipping cream, sugar, and blueberry jam until stiff and have obvious texture.
 4. Spread cream on the cake pieces, decorate with blueberries, and it’s done!
 
@@ -271,7 +264,6 @@ Fried Taro Cake
 150
 
 Ingredients:
-
 Cake embryo:
 3 eggs
 Corn oil 33 grams
@@ -300,8 +292,3 @@ step:
 5. Spread the taro paste on the dough, add light cream and sugar, beat the taro paste filling and beat until it looks like yogurt (the thickness depends on your preference)
 6. Make a hole in the middle of the cake, squeeze in the taro paste filling, cover with the cake base, spread taro paste cream on the surface, decorate with taro balls and serve!
 
-
-
-~~~~~~
-cake10
-~~~~~~
