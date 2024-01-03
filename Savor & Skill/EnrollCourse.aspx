@@ -14,7 +14,7 @@
             width: 191px;
         }
 
-                .Title h2 {
+         .Title h2 {
             
             font-size: 50px;
          }
@@ -61,7 +61,7 @@
     <div class="Enroll">
     <div class="Title"> 
     <h2>Enroll to Course</h2>
-    <br />
+    
      <hr> 
     </div>
     <table style="width:100%;">

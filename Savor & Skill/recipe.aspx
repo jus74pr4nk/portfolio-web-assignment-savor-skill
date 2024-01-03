@@ -2,23 +2,26 @@
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
     <style>
-        hr{
+        .TitleHR {
             background: #345C75;
             height: 5px;
             border:0;
             margin:15px auto;
             width: 60%;
+            
         }
         .auto-style6{
             color: #FF4081;
+            text-align:left;
         } 
 
         .auto-style6 hr{
             background: #CCCCFF;
-            height: 5px;
-            border:0;
-            
-            width: 60%;
+            height: 3px;
+            border: 0;
+            text-align: left;
+            width: 10%; 
+            margin: 0;
         }
 
     </style>
@@ -27,10 +30,12 @@
     <table style="width:100%;">
         <tr>
             <td colspan="2" style=" text-align:center;">
-
+                <br />
+                <br />
+                <br />
                 <asp:Label ID="lblfoodname" runat="server" ForeColor="#345C75" Font-Size="XX-Large"></asp:Label>
                 <br />
-                <hr>
+                <hr class="TitleHR">
             </td>
         </tr>
         <tr>
@@ -61,7 +66,6 @@
 
         <tr>
             <td class="auto-style6" colspan="2">Ingredient:<br />
-                <br />
                <hr />
 
             </td>
@@ -80,7 +84,6 @@
 
         <tr>
             <td colspan="2"  class="auto-style6">Recipe:<br />
-                <br />
                 <hr />
             </td>
         </tr>
