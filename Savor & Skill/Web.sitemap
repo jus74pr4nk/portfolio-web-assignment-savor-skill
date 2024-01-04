@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
-	<siteMapNode url="#" title="Specific Person only" description="Specific Role only can see this node" roles="admin">
-		<siteMapNode url="~/AdminMainPage.aspx" title="Admin" description="Admin Page" roles="admin" HideFromMenu="true"/>
-		<siteMapNode url="~/Staff/StaffMainPage.aspx" title="Staff" description="Staff Page" roles="admin" HideFromMenu="true"/>
+	<siteMapNode url="#" title="Specific Person only" description="Specific Role only can see this node" roles="super admin,admin">
+		<siteMapNode url="~/AdminMainPage.aspx" title="Admin" description="Admin Page" roles="super admin,admin" HideFromMenu="true"/>
+		<siteMapNode url="~/Staff/StaffMainPage.aspx" title="Staff" description="Staff Page" roles="super admin,admin,staff" HideFromMenu="true"/>
 	</siteMapNode>
 </siteMap>

@@ -240,15 +240,24 @@
                         <Columns>
                             <asp:CommandField ShowSelectButton="True" />
                             <asp:BoundField DataField="scheduleID" HeaderText="scheduleID" ReadOnly="True" SortExpression="scheduleID" />
+                            <asp:BoundField DataField="courseDate" HeaderText="courseDate" SortExpression="courseDate" />
+                            <asp:BoundField DataField="courseTime" HeaderText="courseTime" SortExpression="courseTime" />
                         </Columns>
                     </asp:GridView>
-                    <asp:SqlDataSource ID="sdsScheduleList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" DeleteCommand="DELETE FROM [Schedule] WHERE [scheduleID] = @scheduleID" InsertCommand="INSERT INTO [Schedule] ([scheduleID]) VALUES (@scheduleID)" ProviderName="System.Data.SqlClient" SelectCommand="SELECT [scheduleID] FROM [Schedule]">
+                    <asp:SqlDataSource ID="sdsScheduleList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" DeleteCommand="DELETE FROM [Schedule] WHERE [scheduleID] = @scheduleID" InsertCommand="INSERT INTO [Schedule] ([scheduleID], [courseDate], [courseTime]) VALUES (@scheduleID, @courseDate, @courseTime)" ProviderName="System.Data.SqlClient" SelectCommand="SELECT [scheduleID], [courseDate], [courseTime] FROM [Schedule]" UpdateCommand="UPDATE [Schedule] SET [courseDate] = @courseDate, [courseTime] = @courseTime WHERE [scheduleID] = @scheduleID">
                         <DeleteParameters>
                             <asp:Parameter Name="scheduleID" Type="String" />
                         </DeleteParameters>
                         <InsertParameters>
                             <asp:Parameter Name="scheduleID" Type="String" />
+                            <asp:Parameter DbType="Date" Name="courseDate" />
+                            <asp:Parameter Name="courseTime" Type="String" />
                         </InsertParameters>
+                        <UpdateParameters>
+                            <asp:Parameter DbType="Date" Name="courseDate" />
+                            <asp:Parameter Name="courseTime" Type="String" />
+                            <asp:Parameter Name="scheduleID" Type="String" />
+                        </UpdateParameters>
                     </asp:SqlDataSource>
                 </td>
             </tr>
