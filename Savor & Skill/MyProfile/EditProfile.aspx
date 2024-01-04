@@ -7,6 +7,21 @@
     .auto-style7 {
         width: 33px;
     }
+
+    .explore-button {
+        background-color: #FF4081;
+        color: #FFFBE5;
+        border: none;
+        padding: 12px 24px;
+        font-size: 18px;
+        cursor: pointer;
+        border-radius: 8px;
+    }
+    
+    .explore-button:hover {
+        background-color: #FF99CC;
+
+    }
 </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
@@ -30,7 +45,9 @@
             <td class="auto-style6">Date of Birth</td>
             <td class="auto-style7">:</td>
             <td>
-                <asp:Calendar ID="cldDOB" runat="server" OnSelectionChanged="cldDOB_SelectionChanged"></asp:Calendar>
+                <asp:Calendar ID="cldDOB" runat="server" OnSelectionChanged="cldDOB_SelectionChanged">
+                    <TitleStyle BackColor="#FF4081" BorderColor="#FFFBE5" />
+                </asp:Calendar>
                 <br />
                 Selected Date:
                 <asp:Label ID="lblSelectDOB" runat="server"></asp:Label>
@@ -67,9 +84,9 @@
             <td class="auto-style6">&nbsp;</td>
             <td class="auto-style7">&nbsp;</td>
             <td>
-                <asp:Button ID="btnSubmit" runat="server" Text="Submit" OnClick="btnSubmit_Click" />
+                <asp:Button ID="btnSubmit" runat="server" Text="Submit" OnClick="btnSubmit_Click" CssClass="explore-button" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                <asp:Button ID="btnCancel" runat="server" Text="Cancel" OnClick="btnCancel_Click" />
+                <asp:Button ID="btnCancel" runat="server" Text="Cancel" OnClick="btnCancel_Click" CssClass="explore-button" />
             </td>
         </tr>
     </table>
