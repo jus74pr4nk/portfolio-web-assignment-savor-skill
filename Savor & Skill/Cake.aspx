@@ -6,23 +6,23 @@
              <td class="auto-style17">
                 <div class="image-container">
                    <asp:ImageButton ID="cakebtn1" runat="server" ImageUrl="recipe/cake/cake1.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click" />
-                    <div class="image-overlay">
-                     Cake 1
+                    <div class="image-overlay" onclick="triggerOverlayClick('<%= cakebtn1.ClientID %>')">
+                     mini strawberry towel roll
                     </div>
                     </div>
                 </td>               
              <td class="auto-style16">
                 <div class="image-container">
                   <asp:ImageButton ID="cakebtn2" runat="server" ImageUrl="recipe/cake/cake2.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click" />
-                  <div class="image-overlay">
-                     Cake 2
+                  <div class="image-overlay" onclick="triggerOverlayClick('<%= cakebtn2.ClientID %>')">
+                     Oreo Matcha Cheesecake
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
                  <asp:ImageButton ID="cakebtn3" runat="server" ImageUrl="recipe/cake/cake3.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click" />
-                 <div class="image-overlay">
-                     Cake 3
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cakebtn3.ClientID %>')">
+                     Retro Strawberry Layer Cake
                 </div>
              </div></td>
          </tr>
@@ -30,22 +30,22 @@
               <td class="auto-style17">
                  <div class="image-container">
                  <asp:ImageButton ID="cakebtn4" runat="server" ImageUrl="recipe/cake/cake4.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click" />
-                 <div class="image-overlay">
-                      Cake 4
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cakebtn4.ClientID %>')">
+                      Summer square green tea matcha cake
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
                  <asp:ImageButton ID="cakebtn5" runat="server" ImageUrl="recipe/cake/cake5.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click"/>
-                 <div class="image-overlay">
-                      Cake 5
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cakebtn5.ClientID %>')">
+                      Peach Crispy Cake Roll
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
                  <asp:ImageButton ID="cakebtn6" runat="server" ImageUrl="recipe/cake/cake6.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click"/>
-                 <div class="image-overlay">
-                      Cake 6
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cakebtn6.ClientID %>')">
+                      Matcha Basque cheesecake
                  </div>
                  </div></td>
          </tr>
@@ -53,22 +53,22 @@
               <td class="auto-style17">
                  <div class="image-container">
                  <asp:ImageButton ID="cakebtn7" runat="server" ImageUrl="recipe/cake/cake7.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click"/>
-                 <div class="image-overlay">
-                      Cake 7
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cakebtn7.ClientID %>')">
+                      Strawberry sandwich nude cake
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
                  <asp:ImageButton ID="cakebtn8" runat="server" ImageUrl="recipe/cake/cake8.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click"/>
-                 <div class="image-overlay">
-                      Cake 8
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cakebtn8.ClientID %>')">
+                      Sweet n sour blueberry roll
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
                  <asp:ImageButton ID="cakebtn9" runat="server" ImageUrl="recipe/cake/cake9.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cakebtn_Click"/>
-                 <div class="image-overlay">
-                      Cake 9
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cakebtn9.ClientID %>')">
+                      Fried Taro Cake
                  </div>
                  </div></td>
          </tr>
@@ -210,6 +210,14 @@
 
         // Hide the modal
         modal.style.display = 'none';
+    }
+
+    function triggerOverlayClick(imageButtonClientId) {
+        // Trigger click on the associated ImageButton
+        var imageButton = document.getElementById(imageButtonClientId);
+        if (imageButton) {
+            imageButton.click();
+        }
     }
 </script>
     
