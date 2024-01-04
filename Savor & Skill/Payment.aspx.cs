@@ -351,7 +351,7 @@ namespace Savor___Skill
             }
 
             conn.Close();
-
+            Response.Redirect("~/StatusPage/PaymentSuccessful.aspx");
         }
 
         private void updateNoOfSeat(string scheduleID)

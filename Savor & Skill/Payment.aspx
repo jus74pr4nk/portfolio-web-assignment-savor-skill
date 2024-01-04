@@ -162,7 +162,7 @@
             <asp:ValidationSummary ID="vsPayment" runat="server" ForeColor="Red" />
         </td>
         <td>
-            <asp:Button ID="btnProceed" runat="server" Text="Proceed" BackColor="#FF3399" ForeColor="White" OnClick="btnProceed_Click" PostBackUrl="~/StatusPage/PaymentSuccessful.aspx" />
+            <asp:Button ID="btnProceed" runat="server" Text="Proceed" BackColor="#FF3399" ForeColor="White" OnClick="btnProceed_Click" />
         </td>
     </tr>
 </table>
