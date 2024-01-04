@@ -1,10 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-using System.Linq;
-using System.Web;
 using System.Web.UI;
-using System.Web.UI.WebControls;
 using static Savor___Skill.Course;
 
 namespace Savor___Skill
@@ -13,22 +10,22 @@ namespace Savor___Skill
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-
             if (!IsPostBack)
             {
-                // Retrieve the selected course from session
-                CourseInfo selectedCourse = Session["SelectedCourse"] as CourseInfo;
-                Debug.WriteLine($"Retrieved CourseID from database: {selectedCourse.CourseID}");
+                
+                List<CourseInfo> selectedCourses = Session["SelectedCourses"] as List<CourseInfo>;
 
-
-                // Use selectedCourse to populate the labels or other controls on the page
-                if (selectedCourse != null)
+              
+                if (selectedCourses != null && selectedCourses.Count > 0)
                 {
-                    lblfoodname.Text = selectedCourse.FoodName;
-                    lbldate.Text = selectedCourse.CourseDate;
-                    lbltime.Text = selectedCourse.CourseTime;
-                    Literalingredient.Text = selectedCourse.Ingredient;
-                    Literalrecipe.Text = selectedCourse.Recipe;
+                   
+                    CourseInfo firstSelectedCourse = selectedCourses[0];
+
+                    lblfoodname.Text = firstSelectedCourse.FoodName;
+                    lbldate.Text = string.Join(" and ", firstSelectedCourse.CourseDates);
+                    lbltime.Text = firstSelectedCourse.CourseTime;
+                    Literalingredient.Text = firstSelectedCourse.Ingredient;
+                    Literalrecipe.Text = firstSelectedCourse.Recipe;
                 }
             }
         }

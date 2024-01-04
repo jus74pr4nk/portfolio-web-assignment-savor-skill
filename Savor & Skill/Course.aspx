@@ -12,7 +12,7 @@
             border: 1px solid #ddd;
             padding: 16px;
             padding-top:30px;
-            text-align: center; /* Center the content horizontally */
+            text-align: center; 
             color: #333;
             background-color: #fff;
             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -80,7 +80,7 @@
     </div>
     
 <table class="course-container" runat="server" id="courseTable">
-    <!-- Table rows will be dynamically added here -->
+   
 </table>
         </div>
 </asp:Content>

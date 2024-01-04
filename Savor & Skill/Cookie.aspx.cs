@@ -14,7 +14,7 @@ namespace Savor___Skill
 {
     public partial class cookie : System.Web.UI.Page
     {
-        // Define a class to represent cookie details
+    
         public class cookieDetail
         {
             public string CourseID { get; set; }
