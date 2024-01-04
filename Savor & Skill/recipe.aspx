@@ -24,6 +24,9 @@
             margin: 0;
         }
 
+        table{
+            font-size:large;
+        }
     </style>
 
 
