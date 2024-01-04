@@ -191,7 +191,7 @@ namespace Savor___Skill
                     $"<p>Dates: {dates}</p>" +  
                     $"<p>Time: {selectedCake.Time}</p>" +
                     $"<p>Teacher: {Teachers}</p>" +
-                    $"<p>Price: {selectedCake.Price}</p>" + 
+                    $"<p>Price(RM): {selectedCake.Price}</p>" + 
                     $"<button type= 'button' class='booking_button' onclick='redirectToBookingPage()'> Register now</button> ";
             }
 
