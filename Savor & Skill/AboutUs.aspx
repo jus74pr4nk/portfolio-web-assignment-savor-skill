@@ -197,6 +197,7 @@
                 
             </tr>
             </table>
+        <br />
     <p>
         <asp:Button ID="Button1" runat="server" CssClass="explore-button" OnClick="Button1_Click" Text="Explore Courses" PostBackUrl="~/Homepage.aspx" />
     </p>
