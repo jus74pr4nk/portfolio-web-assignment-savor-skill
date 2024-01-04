@@ -42,15 +42,6 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.SqlDataSource sdsBreadRepeater;
 
         /// <summary>
-        /// lblBreadNoCourse control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblBreadNoCourse;
-
-        /// <summary>
         /// cblCakeList control.
         /// </summary>
         /// <remarks>
@@ -69,13 +60,13 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.SqlDataSource sdsCakeSchedule;
 
         /// <summary>
-        /// lblCakeNoCourse control.
+        /// sdsCakeRepeater control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblCakeNoCourse;
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsCakeRepeater;
 
         /// <summary>
         /// cblCookieList control.
@@ -96,13 +87,13 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.SqlDataSource sdsCookieSchedule;
 
         /// <summary>
-        /// lblCookieNoCourse control.
+        /// sdsCookieRepeater control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblCookieNoCourse;
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsCookieRepeater;
 
         /// <summary>
         /// cblDessertList control.
@@ -123,13 +114,13 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.SqlDataSource sdsDessertSchedule;
 
         /// <summary>
-        /// lblDessertNoCourse control.
+        /// sdsDessertRepeater control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblDessertNoCourse;
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsDessertRepeater;
 
         /// <summary>
         /// cblMainDishList control.
@@ -150,13 +141,13 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.SqlDataSource sdsMainDishSchedule;
 
         /// <summary>
-        /// lblMainDishNoCourse control.
+        /// sdsMainDishRepeater control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblMainDishNoCourse;
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsMainDishRepeater;
 
         /// <summary>
         /// cblSideDishList control.
@@ -177,13 +168,13 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.SqlDataSource sdsSideDishSchedule;
 
         /// <summary>
-        /// lblSideDishNoCourse control.
+        /// sdsSideDishRepeater control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblSideDishNoCourse;
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsSideDishRepeater;
 
         /// <summary>
         /// breadRepeater control.
@@ -193,6 +184,105 @@ namespace Savor___Skill
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Repeater breadRepeater;
+
+        /// <summary>
+        /// lblBreadNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblBreadNoCourse;
+
+        /// <summary>
+        /// cakeRepeater control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Repeater cakeRepeater;
+
+        /// <summary>
+        /// lblCakeNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblCakeNoCourse;
+
+        /// <summary>
+        /// cookieRepeater control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Repeater cookieRepeater;
+
+        /// <summary>
+        /// lblCookieNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblCookieNoCourse;
+
+        /// <summary>
+        /// dessertRepeater control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Repeater dessertRepeater;
+
+        /// <summary>
+        /// lblDessertNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblDessertNoCourse;
+
+        /// <summary>
+        /// mainDishRepeater control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Repeater mainDishRepeater;
+
+        /// <summary>
+        /// lblMainDishNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblMainDishNoCourse;
+
+        /// <summary>
+        /// sideDishRepeater control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Repeater sideDishRepeater;
+
+        /// <summary>
+        /// lblSideDishNoCourse control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblSideDishNoCourse;
 
         /// <summary>
         /// lblSelectedCourse control.
