@@ -18,9 +18,44 @@ namespace Savor___Skill
         {
             if (!IsPostBack)
             {
+                //CheckBox list Data Binding
+                cblBreadList.DataSourceID = "sdsBreadSchedule";
+                cblBreadList.DataBind();
+
+                cblCakeList.DataSourceID = "sdsCakeSchedule";
+                cblCakeList.DataBind();
+
+                cblCookieList.DataSourceID = "sdsCookieSchedule";
+                cblCookieList.DataBind();
+
+                cblDessertList.DataSourceID = "sdsDessertSchedule";
+                cblDessertList.DataBind();
+
+                cblMainDishList.DataSourceID = "sdsMainDishSchedule";
+                cblMainDishList.DataBind();
+
+                cblSideDishList.DataSourceID = "sdsSideDishSchedule";
+                cblSideDishList.DataBind();
+
                 //Repeater Data Binding
                 breadRepeater.DataSourceID = "sdsBreadRepeater";
                 breadRepeater.DataBind();
+
+                cakeRepeater.DataSourceID = "sdsCakeRepeater";
+                cakeRepeater.DataBind();
+
+                cookieRepeater.DataSourceID = "sdsCookieRepeater";
+                cookieRepeater.DataBind();
+
+                dessertRepeater.DataSourceID = "sdsDessertRepeater";
+                dessertRepeater.DataBind();
+
+                mainDishRepeater.DataSourceID = "sdsMainDishRepeater";
+                mainDishRepeater.DataBind();
+
+                sideDishRepeater.DataSourceID = "sdsSideDishRepeater";
+                sideDishRepeater.DataBind();
+                
 
                 this.Session["noOfCourse"] = "0";
                 this.Session["total"] = "0";
@@ -311,6 +346,66 @@ namespace Savor___Skill
                 if (ch.Checked)
                 {
                     cblBreadList.Items[startCount].Selected = true;
+                    courseTicked++;
+                }
+                startCount++;
+            }
+
+            startCount = 0;
+            foreach (RepeaterItem item in cakeRepeater.Items)
+            {
+                CheckBox ch = item.FindControl("cakeCheckbox") as CheckBox;
+                if (ch.Checked)
+                {
+                    cblCakeList.Items[startCount].Selected = true;
+                    courseTicked++;
+                }
+                startCount++;
+            }
+
+            startCount = 0;
+            foreach (RepeaterItem item in cookieRepeater.Items)
+            {
+                CheckBox ch = item.FindControl("cookieCheckbox") as CheckBox;
+                if (ch.Checked)
+                {
+                    cblCookieList.Items[startCount].Selected = true;
+                    courseTicked++;
+                }
+                startCount++;
+            }
+
+            startCount = 0;
+            foreach (RepeaterItem item in dessertRepeater.Items)
+            {
+                CheckBox ch = item.FindControl("dessertCheckbox") as CheckBox;
+                if (ch.Checked)
+                {
+                    cblDessertList.Items[startCount].Selected = true;
+                    courseTicked++;
+                }
+                startCount++;
+            }
+
+            startCount = 0;
+            foreach (RepeaterItem item in mainDishRepeater.Items)
+            {
+                CheckBox ch = item.FindControl("mainDishCheckbox") as CheckBox;
+                if (ch.Checked)
+                {
+                    cblMainDishList.Items[startCount].Selected = true;
+                    courseTicked++;
+                }
+                startCount++;
+            }
+
+            startCount = 0;
+            foreach (RepeaterItem item in sideDishRepeater.Items)
+            {
+                CheckBox ch = item.FindControl("sideDishCheckbox") as CheckBox;
+                if (ch.Checked)
+                {
+                    cblSideDishList.Items[startCount].Selected = true;
                     courseTicked++;
                 }
                 startCount++;
