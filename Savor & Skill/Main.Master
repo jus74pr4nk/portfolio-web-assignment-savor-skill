@@ -208,7 +208,7 @@
                                 <li><a href="Course.aspx">Course</a></li>
                                 <li><div class="dropdown">
     
-                                <a href="Homepage.aspx">Categories</a>
+                                <a href="Homepage.aspx#CAT">Categories</a>
                                     <div class="dropdown-content">
                                         <a href="Cake.aspx">CAKE</a>
                                         <a href="Cookie.aspx">COOKIE</a>
