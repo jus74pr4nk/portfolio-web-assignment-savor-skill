@@ -15,6 +15,60 @@ namespace Savor___Skill
     {
 
         /// <summary>
+        /// AboutUsImg1 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Image AboutUsImg1;
+
+        /// <summary>
+        /// AboutUsImg2 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Image AboutUsImg2;
+
+        /// <summary>
+        /// AboutUsImg3 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Image AboutUsImg3;
+
+        /// <summary>
+        /// AboutUsImg4 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Image AboutUsImg4;
+
+        /// <summary>
+        /// AboutUsImg5 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Image AboutUsImg5;
+
+        /// <summary>
+        /// AboutUsImg6 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Image AboutUsImg6;
+
+        /// <summary>
         /// Button1 control.
         /// </summary>
         /// <remarks>

@@ -144,6 +144,10 @@
     <Content Include="recipe\dessert\dessert4.jpg" />
     <Content Include="recipe\dessert\dessert5.jpg" />
     <Content Include="recipe\dessert\dessert6.jpg" />
+    <Content Include="recipe\HomePageImg\AboutUs2.jpg" />
+    <Content Include="recipe\HomePageImg\AboutUs3.jpg" />
+    <Content Include="recipe\HomePageImg\AboutUs4.png" />
+    <Content Include="recipe\HomePageImg\AboutUs5.jpg" />
     <Content Include="recipe\HomePageImg\logo.png" />
     <Content Include="recipe\HomePageImg\BREAD.jpg" />
     <Content Include="recipe\HomePageImg\BREAD1.jpg" />

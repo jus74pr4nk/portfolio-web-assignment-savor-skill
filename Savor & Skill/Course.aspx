@@ -5,6 +5,7 @@
         .course-container table {
             width: 100%;
             border-collapse: collapse;
+            text-align:center;
         }
 
      
@@ -12,13 +13,17 @@
             border: 1px solid #ddd;
             padding: 16px;
             padding-top:30px;
-            text-align: center; /* Center the content horizontally */
+            text-align: center; 
             color: #333;
             background-color: #fff;
             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
             transition: background-color 0.3s ease;
             position: relative; 
-            width: calc(33.33% - 40px);
+            width: calc(25% - 20px);
+            margin:10px;
+            max-width: 420px;
+            margin-left:15px;
+            
 }
 
        
@@ -29,7 +34,10 @@
             color: #FFFBE4;
         }
 
-    
+        .Enroll{
+            font-family:sans-serif;
+        }
+
         .coursebody {
             border: 1px solid #ddd;
             background-color: #CCCCFF;
@@ -71,6 +79,7 @@
             width: 60%;
         }
         
+
 
     </style>
     <div class="Enroll">
