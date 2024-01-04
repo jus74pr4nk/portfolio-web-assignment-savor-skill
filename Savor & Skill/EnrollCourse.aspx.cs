@@ -18,6 +18,10 @@ namespace Savor___Skill
         {
             if (!IsPostBack)
             {
+                //Repeater Data Binding
+                breadRepeater.DataSourceID = "sdsBreadRepeater";
+                breadRepeater.DataBind();
+
                 this.Session["noOfCourse"] = "0";
                 this.Session["total"] = "0";
                 
@@ -297,12 +301,29 @@ namespace Savor___Skill
 
         protected void btnEnroll_Click(object sender, EventArgs e)
         {
+            //Repeater
+            int startCount = 0;
+            int courseTicked = 0;
+            
+            foreach(RepeaterItem item in breadRepeater.Items)
+            {
+                CheckBox ch = item.FindControl("breadCheckbox") as CheckBox;
+                if (ch.Checked)
+                {
+                    cblBreadList.Items[startCount].Selected = true;
+                    courseTicked++;
+                }
+                startCount++;
+            }
+
+            addCourseText();
+
             int noOfCourse = Convert.ToInt32(this.Session["noOfCourse"]);
             int noOfEnrolledCourse = Convert.ToInt32(this.Session["count"]);
             //ArrayList listScheduleID = new ArrayList();
             string[] listScheduleID = new string[noOfEnrolledCourse];
 
-            if (noOfCourse < 1)
+            if (noOfCourse < 1 && courseTicked < 1)
             {
                 lblNoCourseSelected.Visible = true;
                 lblProceed.Text = "Please check again before proceed to payment.";
