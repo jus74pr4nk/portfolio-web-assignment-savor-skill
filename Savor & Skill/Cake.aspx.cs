@@ -14,7 +14,7 @@ using static Savor___Skill.cookie;
 namespace Savor___Skill
 {
     public partial class Categories : System.Web.UI.Page
-    {  // Define a class to represent cake details
+    { 
         public class CakeDetail
         {
             public string CourseID { get; set; }
@@ -35,12 +35,11 @@ namespace Savor___Skill
         private List<CakeDetail> cakeDetails;
         protected void Page_Load(object sender, EventArgs e)
         {
-            // Initialize and bind cake details only on the first page load
+            
             if (!IsPostBack)
             {
                 cakeDetails = GetCakeDetailsFromDatabase();
-                //Step 2 -> Assign the content of cakeDetails into the session variable
-
+              
                 // Store cakeDetails in session
                 Session["CakeDetails"] = cakeDetails;
 

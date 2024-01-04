@@ -89,7 +89,7 @@
     </div>
     
 <table class="course-container" runat="server" id="courseTable">
-    <!-- Table rows will be dynamically added here -->
+   
 </table>
         </div>
 </asp:Content>

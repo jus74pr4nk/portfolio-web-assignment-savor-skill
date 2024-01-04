@@ -6,22 +6,22 @@
              <td class="auto-style17">
                 <div class="image-container">
                    <asp:imagebutton id="maindishbtn1" runat="server" imageurl="recipe/main dish/main dish1.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="maindishbtn_Click" />
-                    <div class="image-overlay">
-                     maindish 1
+                    <div class="image-overlay" onclick="triggerOverlayClick('<%= maindishbtn1.ClientID %>')">
+                     Stewed Beef Brisket Tomato & Potato
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
                   <asp:imagebutton id="maindishbtn2" runat="server" imageurl="recipe/main dish/main dish2.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="maindishbtn_Click"/>
-                  <div class="image-overlay">
-                     maindish 2
+                  <div class="image-overlay" onclick="triggerOverlayClick('<%= maindishbtn2.ClientID %>')">
+                     Tomato Rice
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
                  <asp:imagebutton id="maindishbtn3" runat="server" imageurl="recipe/main dish/main dish3.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="maindishbtn_Click"/>
-                 <div class="image-overlay">
-                     maindish 3
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= maindishbtn3.ClientID %>')">
+                     Salmon with Lemon
                 </div>
              </div></td>
          </tr>
@@ -29,22 +29,22 @@
               <td class="auto-style17">
                  <div class="image-container">
                  <asp:imagebutton id="maindishbtn4" runat="server" imageurl="recipe/main dish/main dish4.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="maindishbtn_Click"/>
-                 <div class="image-overlay">
-                      maindish 4
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= maindishbtn4.ClientID %>')">
+                      Korean BuckWHeat Noodles
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
                  <asp:imagebutton id="maindishbtn5" runat="server" imageurl="recipe/main dish/main dish5.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="maindishbtn_Click"/>
-                 <div class="image-overlay">
-                      maindish 5
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= maindishbtn5.ClientID %>')">
+                      Braised beef noodles
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
                  <asp:imagebutton id="maindishbtn6" runat="server" imageurl="recipe/main dish/main dish6.jpg" cssclass="auto-style6" height="270px" width="291px" OnClick="maindishbtn_Click"/>
-                 <div class="image-overlay">
-                      maindish 6
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= maindishbtn6.ClientID %>')">
+                      Clam Pasta
                  </div>
                  </div></td>
          </tr>
@@ -206,6 +206,14 @@
 
         // Hide the modal
         modal.style.display = 'none';
+    }
+
+    function triggerOverlayClick(imageButtonClientId) {
+        // Trigger click on the associated ImageButton
+        var imageButton = document.getElementById(imageButtonClientId);
+        if (imageButton) {
+            imageButton.click();
+        }
     }
 </script>
 

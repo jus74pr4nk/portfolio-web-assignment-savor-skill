@@ -6,22 +6,22 @@
              <td class="auto-style17">
                 <div class="image-container">
                    <asp:ImageButton ID="cookiebtn1" runat="server" ImageUrl="recipe/cookie/cookie1.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click" />
-                    <div class="image-overlay">
-                     cookie 1
+                    <div class="image-overlay" onclick="triggerOverlayClick('<%= cookiebtn1.ClientID %>')">
+                     Three colour cookie
                     </div>
                 </div></td>               
              <td class="auto-style16">
                 <div class="image-container">
                   <asp:ImageButton ID="cookiebtn2" runat="server" ImageUrl="recipe/cookie/cookie2.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
-                  <div class="image-overlay">
-                     cookie 2
+                  <div class="image-overlay" onclick="triggerOverlayClick('<%= cookiebtn2.ClientID %>')">
+                     cranberrie cookie
                 </div>
              </div></td>
              <td class="auto-style18">
                  <div class="image-container">
                  <asp:ImageButton ID="cookiebtn3" runat="server" ImageUrl="recipe/cookie/cookie3.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
-                 <div class="image-overlay">
-                     cookie 3
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cookiebtn3.ClientID %>')">
+                     cartoon margarita cookies
                 </div>
              </div></td>
          </tr>
@@ -29,22 +29,22 @@
               <td class="auto-style17">
                  <div class="image-container">
                  <asp:ImageButton ID="cookiebtn4" runat="server" ImageUrl="recipe/cookie/cookie4.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
-                 <div class="image-overlay">
-                      cookie 4
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cookiebtn4.ClientID %>')">
+                      flower cookies
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
                  <asp:ImageButton ID="cookiebtn5" runat="server" ImageUrl="recipe/cookie/cookie5.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
-                 <div class="image-overlay">
-                      cookie 5
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cookiebtn5.ClientID %>')">
+                      Butter Sandwich Cookies
                  </div>
                  </div></td>
               <td class="auto-style18">
                  <div class="image-container">
                  <asp:ImageButton ID="cookiebtn6" runat="server" ImageUrl="recipe/cookie/cookie6.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
-                 <div class="image-overlay">
-                      cookie 6
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cookiebtn6.ClientID %>')">
+                      Soft Lemon Curd Cookies
                  </div>
                  </div></td>
          </tr>
@@ -52,22 +52,22 @@
               <td class="auto-style17">
                  <div class="image-container">
                  <asp:ImageButton ID="cookiebtn7" runat="server" ImageUrl="recipe/cookie/cookie7.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
-                 <div class="image-overlay">
-                      cookie 7
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cookiebtn7.ClientID %>')">
+                      Chocolate Caramel Cookies
                  </div>
                  </div></td>               
               <td class="auto-style16">
                  <div class="image-container">
                  <asp:ImageButton ID="cookiebtn8" runat="server" ImageUrl="recipe/cookie/cookie8.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
-                 <div class="image-overlay">
-                      cookie 8
+                 <div class="image-overlay" onclick="triggerOverlayClick('<%= cookiebtn8.ClientID %>')">
+                      Chocolate Mochi Cookies
                  </div>
                  </div></td>
               <td class="auto-style18">
              <div class="image-container">
              <asp:ImageButton ID="cookiebtn9" runat="server" ImageUrl="recipe/cookie/cookie9.jpg" CssClass="auto-style6" Height="270px" Width="291px" OnClick="cookiebtn_Click"/>
-             <div class="image-overlay">
-                      cookie 9
+             <div class="image-overlay" onclick="triggerOverlayClick('<%= cookiebtn9.ClientID %>')">
+                      Peanut cookie
             </div>
              </div></td>
          </tr>
@@ -226,6 +226,14 @@
 
         // Hide the modal
         modal.style.display = 'none';
+    }
+
+    function triggerOverlayClick(imageButtonClientId) {
+        // Trigger click on the associated ImageButton
+        var imageButton = document.getElementById(imageButtonClientId);
+        if (imageButton) {
+            imageButton.click();
+        }
     }
 </script>
 

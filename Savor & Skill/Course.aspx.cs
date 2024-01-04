@@ -12,7 +12,28 @@ namespace Savor___Skill
 {
     public partial class Course : System.Web.UI.Page
     {
-        protected void Page_Load(object sender, EventArgs e)
+
+        public class CourseInfo
+        {
+            public string CourseID { get; set; }
+            public string CourseTitle { get; set; }
+            public string CourseDescription { get; set; }
+            public List<string> CourseDates { get; set; } = new List<string>();
+            public string CourseTime { get; set; }
+            public string CourseTeacher { get; set; }
+            public string FoodName { get; set; }
+            public string Category { get; set; }
+            public string Ingredient { get; set; }
+            public string Recipe { get; set; }
+            public string CourseDate { get; set; } // Add this line
+
+            public CourseInfo()
+            {
+                CourseDates = new List<string>();
+            }
+        }
+
+    protected void Page_Load(object sender, EventArgs e)
         {
             if (!IsPostBack)
             {
@@ -67,26 +88,41 @@ namespace Savor___Skill
                         while (reader.Read())
                         {
                             // Create a CourseInfo object and populate it with data from the reader
+                           
                             CourseInfo course = new CourseInfo
                             {
                                 // Assuming courseID is stored as varchar in the database
                                 CourseID = reader["courseID"].ToString(),
                                 CourseTitle = reader["courseTitle"].ToString(),
                                 CourseDescription = reader["courseDescription"].ToString(),
-                                CourseDate = reader["courseDate"].ToString(), // Modified to get string representation directly
                                 CourseTime = reader["courseTime"].ToString(),
                                 CourseTeacher = reader["courseTeacher"].ToString(),
                                 FoodName = reader["foodName"].ToString(),
                                 Category = reader["category"].ToString(),
                                 Ingredient = reader["ingredient"].ToString(),
-                                Recipe = reader["recipe"].ToString()
+                                Recipe = reader["recipe"].ToString(),
+                                CourseDate = reader["courseDate"].ToString() 
                             };
 
-                            // Add the course to the list
-                            courses.Add(course);
-                            Debug.WriteLine($"Retrieved CourseID from database: {course.CourseID}");
 
+                            // Check if the course already exists in the list
+                            CourseInfo existingCourse = courses.FirstOrDefault(c => c.CourseID == course.CourseID);
+
+                            if (existingCourse != null)
+                            {
+                                // Course already exists, add the date to its list
+                                existingCourse.CourseDates.Add(course.CourseDate);
+                            }
+                            else
+                            {
+                                // Add the course to the list
+                                course.CourseDates.Add(course.CourseDate);
+                                courses.Add(course);
+                            }
+
+                            Debug.WriteLine($"Retrieved CourseID from database: {course.CourseID}");
                         }
+
                     }
                 }
 
@@ -96,7 +132,7 @@ namespace Savor___Skill
                 // Output courses to the Output window for debugging
                 foreach (var course in courses)
                 {
-                    System.Diagnostics.Debug.WriteLine($"CourseID: {course.CourseID},foodname:{course.FoodName}, CourseTitle: {course.CourseTitle}, recipe: {course.Recipe}, CourseDate: {course.CourseDate}, CourseTime: {course.CourseTime}, CourseTeacher: {course.CourseTeacher}");
+                    System.Diagnostics.Debug.WriteLine($"CourseID: {course.CourseID},foodname:{course.FoodName}, CourseTitle: {course.CourseTitle}, recipe: {course.Recipe}, CourseDate: {course.CourseDates}, CourseTime: {course.CourseTime}, CourseTeacher: {course.CourseTeacher}");
                 }
 
                 conn.Close();
@@ -114,19 +150,9 @@ namespace Savor___Skill
 
 
         // Class to represent course information
-        public class CourseInfo
-        {
-            public string CourseID { get; set; }
-            public string CourseTitle { get; set; }
-            public string CourseDescription { get; set; }
-            public string CourseDate { get; set; } 
-            public string CourseTime { get; set; }
-            public string CourseTeacher { get; set; }
-            public string FoodName { get; set; }
-            public string Category { get; set; }
-            public string Ingredient { get; set; }
-            public string Recipe { get; set; }
-        }
+       
+
+
         private void CreateCourseTable(List<CourseInfo> courses, int coursesPerRow)
         {
             int courseCount = courses.Count;
@@ -201,15 +227,14 @@ namespace Savor___Skill
             // Retrieve the enrolled courses from session
             List<CourseInfo> courses = Session["EnrolledCourses"] as List<CourseInfo>;
 
-            // Find the selected course by courseID
-            CourseInfo selectedCourse = courses?.FirstOrDefault(course => course.CourseID == courseID);
+            // Find the selected courses by courseID
+            List<CourseInfo> selectedCourses = courses?.Where(course => course.CourseID == courseID).ToList();
 
-            // Store the selected course in session for Recipe.aspx to retrieve
-            Session["SelectedCourse"] = selectedCourse;
+            // Store the selected courses in session for Recipe.aspx to retrieve
+            Session["SelectedCourses"] = selectedCourses;
 
             // Redirect to Recipe.aspx
             Response.Redirect("~/Recipe.aspx");
         }
-
     }
 }
