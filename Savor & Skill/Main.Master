@@ -205,6 +205,7 @@
                         <td>&nbsp;</td>
                         <td class="navbar" >
                             <ul>
+                                <li><a href="Homepage.aspx">Home</a></li>
                                 <li><a href="Course.aspx">Course</a></li>
                                 <li><div class="dropdown">
     
