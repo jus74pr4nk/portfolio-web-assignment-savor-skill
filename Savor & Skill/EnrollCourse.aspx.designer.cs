@@ -33,6 +33,15 @@ namespace Savor___Skill
         protected global::System.Web.UI.WebControls.SqlDataSource sdsBreadSchedule;
 
         /// <summary>
+        /// sdsBreadRepeater control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.SqlDataSource sdsBreadRepeater;
+
+        /// <summary>
         /// lblBreadNoCourse control.
         /// </summary>
         /// <remarks>
@@ -175,6 +184,15 @@ namespace Savor___Skill
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Label lblSideDishNoCourse;
+
+        /// <summary>
+        /// breadRepeater control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Repeater breadRepeater;
 
         /// <summary>
         /// lblSelectedCourse control.

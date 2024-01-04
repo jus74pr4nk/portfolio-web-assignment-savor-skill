@@ -14,7 +14,7 @@
             width: 191px;
         }
 
-                .Title h2 {
+         .Title h2 {
             
             font-size: 50px;
          }
@@ -61,7 +61,7 @@
     <div class="Enroll">
     <div class="Title"> 
     <h2>Enroll to Course</h2>
-    <br />
+    
      <hr> 
     </div>
     <table style="width:100%;">
@@ -84,7 +84,8 @@
             <td>
                 <asp:CheckBoxList ID="cblBreadList" runat="server" DataSourceID="sdsBreadSchedule" DataTextField="Bread_Schedule" DataValueField="scheduleID" OnDataBound="cblBreadList_DataBound" OnSelectedIndexChanged="cblBreadList_SelectedIndexChanged" AutoPostBack="True">
                 </asp:CheckBoxList>
-                <asp:SqlDataSource ID="sdsBreadSchedule" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT { fn CONCAT({ fn CONCAT({ fn CONCAT({ fn CONCAT({ fn CONCAT({ fn CONCAT({ fn CONCAT({ fn CONCAT(Course.courseTitle, ' Date: ') }, CAST(Schedule.courseDate AS VARCHAR)) }, ' Time: ') }, Schedule.courseTime) }, ' Number of Seat Left: ') }, CAST(Schedule.noSeatLeft AS VARCHAR)) }, ' Price: RM ') }, CAST(CAST(Course.coursePrice AS decimal(10 , 2)) AS VARCHAR)) } AS Bread_Schedule, Schedule.scheduleID FROM Course INNER JOIN Schedule ON Course.courseID = Schedule.courseID WHERE (Course.category = 'Bread') AND (Schedule.noSeatLeft &gt; 0) AND (Schedule.status = 'Opened')"></asp:SqlDataSource>
+                <asp:SqlDataSource ID="sdsBreadSchedule" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT { fn CONCAT({ fn CONCAT({ fn CONCAT({ fn CONCAT({ fn CONCAT({ fn CONCAT({ fn CONCAT({ fn CONCAT(Course.courseTitle, ' Date: ') }, CAST(Schedule.courseDate AS VARCHAR)) }, ' Time: ') }, Schedule.courseTime) }, ' Number of Seat Left: ') }, CAST(Schedule.noSeatLeft AS VARCHAR)) }, ' Price: RM ') }, CAST(CAST(Course.coursePrice AS decimal(10 , 2)) AS VARCHAR)) } AS Bread_Schedule, Schedule.scheduleID FROM Course INNER JOIN Schedule ON Course.courseID = Schedule.courseID WHERE (Course.category = 'Bread') AND (Schedule.noSeatLeft &gt; 0) AND (Schedule.status = 'Available')"></asp:SqlDataSource>
+                <asp:SqlDataSource ID="sdsBreadRepeater" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT Course.courseTitle, Schedule.courseDate, Schedule.courseTime, Schedule.noSeatLeft, Course.coursePrice, Schedule.scheduleID FROM Course INNER JOIN Schedule ON Course.courseID = Schedule.courseID WHERE (Course.category = 'Bread') AND (Schedule.noSeatLeft &gt; 0) AND (Schedule.status = 'Available')"></asp:SqlDataSource>
                 <asp:Label ID="lblBreadNoCourse" runat="server" Text="Currently there is no course available in bread category." Visible="False"></asp:Label>
             </td>
         </tr>
@@ -163,6 +164,70 @@
                 </asp:CheckBoxList>
                 <asp:SqlDataSource ID="sdsSideDishSchedule" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(CONCAT(Course.courseTitle, ' Date: '), CAST(Schedule.courseDate AS VARCHAR)), ' Time: '), Schedule.courseTime), ' Number of Seat Left: '), CAST(Schedule.noSeatLeft AS VARCHAR)), ' Price: RM '), CAST(CAST(Course.coursePrice AS decimal(10,2)) AS VARCHAR)) AS Side_Dish_Schedule, Schedule.scheduleID FROM Course INNER JOIN Schedule ON Course.courseID = Schedule.courseID WHERE (Course.category = 'Side Dish') AND (Schedule.noSeatLeft &gt; 0) AND (Schedule.status = 'Opened')"></asp:SqlDataSource>
                 <asp:Label ID="lblSideDishNoCourse" runat="server" Text="Currently there is no course available in side dish category." Visible="False"></asp:Label>
+            </td>
+        </tr>
+        <tr>
+            <td class="auto-style9" style="vertical-align: top">&nbsp;</td>
+            <td class="auto-style6" style="vertical-align: top">&nbsp;</td>
+            <td>
+                &nbsp;</td>
+        </tr>
+        <tr>
+            <td style="vertical-align: top" colspan="3">Repeater<br />
+                <asp:Repeater ID="breadRepeater" runat="server" DataSourceID="sdsBreadRepeater">
+                    <HeaderTemplate>      
+    <table style="border:1px solid #0000FF; width:500px" cellpadding="0">  
+        <tr style="background-color:#FF6600; color:#000000; font-size: large; font-weight: bold;">  
+            <td colspan="2">  
+                <b>Bread</b>
+            </td>  
+        </tr>  
+</HeaderTemplate>  
+<ItemTemplate>  
+    <tr style="background-color:#EBEFF0">  
+        <td>  
+            <table style="background-color:#EBEFF0;border-top:1px dotted #df5015; width:500px" >  
+            <tr>  
+                <td>
+                    Course Title:  <asp:Label ID="lblCourseName" runat="server" Text='<%#Eval("courseTitle") %>' Font-Bold="true"/>  
+                </td>  
+            </tr>  
+        </table>  
+        </td>  
+    </tr>  
+    <tr>  
+        <td>
+            Course Date: <asp:Label ID="lblCourseDate" runat="server" Text='<%# Convert.ToDateTime(Eval("courseDate")).ToString("dd/MM/yyyy") %>'/>  
+        </td>  
+    </tr>
+    <tr>  
+    <td>
+        Course Time: <asp:Label ID="lblCourseTime" runat="server" Text='<%#Eval("courseTime") %>'/>  
+    </td>  
+</tr>
+    <tr>  
+        <td>  
+            Number of Seat Left: <asp:Label ID="lblNoSeatLeft" runat="server" Text='<%#Eval("noSeatLeft") %>'/>
+        </td>  
+    </tr>
+    <tr>  
+    <td>  
+        Price: RM <asp:Label ID="lblCoursePrice" runat="server" Text='<%#Eval("coursePrice") %>'/>
+    </td>  
+</tr>
+    <tr>
+        <td>
+            <asp:CheckBox ID="breadCheckBox" runat="server" /><asp:Label ID="lblCheckThis" runat="server" Text="Enroll this course"></asp:Label>
+        </td>
+    </tr>
+    <tr>  
+        <td colspan="2"><br /></td>  
+    </tr>  
+</ItemTemplate>  
+<FooterTemplate>  
+</table>  
+</FooterTemplate>
+                </asp:Repeater>
             </td>
         </tr>
     </table>

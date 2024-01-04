@@ -47,9 +47,33 @@
             font-weight: bold; 
             font-size:20px;
         }
-   
+
+        .Title {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #345C75;
+            font-family: sans-serif;
+            padding-bottom: 30px;
+        }
+
+        .Title h2 {
+            
+           font-size: 50px;
+        }
+
+        hr{
+            background: #345C75;
+            height: 5px;
+            border:0;
+            margin:15px auto;
+            width: 60%;
+        }
+        
 
     </style>
+    <div class="Enroll">
     <div class="Title"> 
         <h2>COURSES</h2>
         <hr> 
@@ -58,8 +82,8 @@
 <table class="course-container" runat="server" id="courseTable">
     <!-- Table rows will be dynamically added here -->
 </table>
-
+        </div>
 </asp:Content>
 <asp:Content ID="Content2" runat="server" contentplaceholderid="head">
-
+    
 </asp:Content>

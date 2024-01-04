@@ -74,6 +74,7 @@
             <td>
                 <asp:Button ID="btnEditProfile" runat="server" Text="Edit Profile" OnClick="btnEditProfile_Click" PostBackUrl="~/MyProfile/EditProfile.aspx" />
                 <br />
+                <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/EnrollCourse.aspx">HyperLink</asp:HyperLink>
                 <br />
                 <asp:LoginStatus ID="LoginStatus1" runat="server" />
             </td>
