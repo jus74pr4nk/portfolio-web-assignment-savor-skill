@@ -77,7 +77,7 @@ namespace Savor___Skill.Admin
 
             for(int i = 0; i < lstUsers.Items.Count; i++)
             {
-                if (lstUsers.Items[i].Selected)
+                if (lstUsers.Items[i].Selected && !lstRole.SelectedItem.Text.Equals("super admin"))
                 {
                     userSelected = true;
                     break;
@@ -90,7 +90,7 @@ namespace Savor___Skill.Admin
 
             for (int i = 0; i < lstRole.Items.Count; i++)
             {
-                if (lstRole.Items[i].Selected)
+                if (lstRole.Items[i].Selected && !lstRole.SelectedItem.Text.Equals("super admin"))
                 {
                     roleSelected = true;
                     break;
@@ -107,7 +107,7 @@ namespace Savor___Skill.Admin
                 Roles.AddUserToRole(lstUsers.SelectedItem.Text, lstRole.SelectedItem.Text);
             } else
             {
-                lblAssignRoleErrMsg.Text = "Please select a role and a user from role list and user list respectively.";
+                lblAssignRoleErrMsg.Text = "Please select a role and a user from role list and user list respectively.<br />You cannot select super admin";
             }
         }
 
@@ -115,10 +115,11 @@ namespace Savor___Skill.Admin
         {
             Boolean userSelected = false;
             Boolean roleSelected = false;
+            lblRemoveUserErrMsg.Text = "";
 
             for (int i = 0; i < lstUsers.Items.Count; i++)
             {
-                if (lstUsers.Items[i].Selected)
+                if (lstUsers.Items[i].Selected && !lstRole.SelectedItem.Text.Equals("super admin"))
                 {
                     userSelected = true;
                     break;
@@ -131,7 +132,7 @@ namespace Savor___Skill.Admin
 
             for (int i = 0; i < lstRole.Items.Count; i++)
             {
-                if (lstRole.Items[i].Selected)
+                if (lstRole.Items[i].Selected && !lstRole.SelectedItem.Text.Equals("super admin"))
                 {
                     roleSelected = true;
                     break;
@@ -174,6 +175,7 @@ namespace Savor___Skill.Admin
                 if (userInRole != 0)
                 {
                     Roles.RemoveUserFromRole(lstUsers.SelectedItem.Text, lstRole.SelectedItem.Text);
+                    lblRemoveUserErrMsg.Text = "User removed from role successfully.";
                 } else
                 {
                     lblRemoveUserErrMsg.Text = name + " is not in the " + roleName + " list.";
@@ -182,7 +184,7 @@ namespace Savor___Skill.Admin
                 conn.Close();
             } else
             {
-                lblRemoveUserErrMsg.Text = "Please select a role and a user from role list and user list respectively.";
+                lblRemoveUserErrMsg.Text = "Please select a role and a user from role list and user list respectively.<br />You cannot select super admin";
             }
         }
 
@@ -202,7 +204,7 @@ namespace Savor___Skill.Admin
 
             for (int i = 0; i < lstRole.Items.Count; i++)
             {
-                if (lstRole.Items[i].Selected)
+                if (lstRole.Items[i].Selected && !lstRole.SelectedItem.Text.Equals("super admin"))
                 {
                     roleSelected = true;
                     break;
@@ -220,7 +222,7 @@ namespace Savor___Skill.Admin
                 lstRoleUsers.DataBind();
             } else
             {
-                lblGetUserInRoleErrMsg.Text = "Please select a role from the role list.";
+                lblGetUserInRoleErrMsg.Text = "Please select a role from the role list.<br />You cannot select super admin";
             }
         }
     }

@@ -171,6 +171,7 @@
                         <td class="auto-style4">:</td>
                         <td class="auto-style5">
                             <asp:ListBox ID="lstRole" runat="server" AutoPostBack="True" OnSelectedIndexChanged="lstRole_SelectedIndexChanged" Height="113px" Width="126px"></asp:ListBox>
+                            <br />
                         </td>
                         
                     </tr>
@@ -186,6 +187,7 @@
                         <td class="auto-style2">:</td>
                         <td>
             <asp:ListBox ID="lstUsers" runat="server" AutoPostBack="True" OnSelectedIndexChanged="lstUsers_SelectedIndexChanged" Height="113px" Width="126px"></asp:ListBox>
+                            <br />
                         </td>
                         
                     </tr>
@@ -217,6 +219,7 @@
                         <td class="auto-style2">:</td>
                         <td>
             <asp:ListBox ID="lstRoleUsers" runat="server"  Height="113px" Width="126px"></asp:ListBox>
+                            <br />
                         </td>
                         
                     </tr>
