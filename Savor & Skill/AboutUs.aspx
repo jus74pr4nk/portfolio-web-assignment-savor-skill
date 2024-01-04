@@ -62,7 +62,19 @@
             height: 29px;
         }
 
-        
+        .Experience{
+            color: #FF4081;
+            text-align:left;
+        } 
+
+        .Experience hr{
+            background: #CCCCFF;
+            height: 3px;
+            border: 0;
+            text-align: left;
+            width: 20%; 
+            margin: 0;
+        }
         
     </style>
     <div class="Font">
@@ -98,7 +110,9 @@
     <h2 style="text-align:center;">The Savor &amp; Skill Experience</h2>
         <p>&nbsp;</p>
 
+        <div class="Experience">
     <h3>In-Person Classes</h3>
+        <hr />
         <table style="width:100%;">
             <tr>
                 <td class="left">
@@ -115,6 +129,7 @@
         </table>
         <br />
     <h3 >Online Classes (During MCO)</h3>
+        <hr />
         <table style="width:100%;">
             <tr>
                 <td class="auto-style6">
@@ -132,6 +147,9 @@
             </table>
         <br />
     <h3 >Meet Our Expert Instructors</h3>
+        <hr />
+
+            </div>
         <table style="width:100%;">
             <tr>
                 <td class="left">
