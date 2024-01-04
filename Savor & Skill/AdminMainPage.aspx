@@ -75,7 +75,7 @@
                     <div class="cat-category">
                     <asp:ImageButton ID="IMGAccessStaff" runat="server" ImageUrl="Admin&Staff/AccessStaff.jpg" 
                         OnMouseOver="this.src='Admin&Staff/AccessStaff1.jpg'" 
-                        OnMouseOut="this.src='Admin&Staff/AccessStaff.jpg'" CssClass="ImageButtonStyle" PostBackUrl="~/Admin/StaffFeatures.aspx"/>
+                        OnMouseOut="this.src='Admin&Staff/AccessStaff.jpg'" CssClass="ImageButtonStyle" PostBackUrl="~/Staff/StaffMainPage.aspx"/>
                     <br />
                     <h3 style="text-align:center">ACCESS STAFF FEATURES</h3>
                     <hr>    

@@ -54,6 +54,8 @@ namespace Savor___Skill
                     lblContact.Text = userInfoReader["custContact"].ToString();
                 }
 
+                userInfoReader.Close();
+
                 conn.Close();
 
             }

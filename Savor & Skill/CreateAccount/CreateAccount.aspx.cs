@@ -7,6 +7,7 @@ using System.Web.UI.WebControls;
 using System.Data.SqlClient;
 using System.Data;
 using System.Configuration;
+using System.Web.Security;
 
 namespace Savor___Skill.CreateAccount
 {
@@ -85,6 +86,8 @@ namespace Savor___Skill.CreateAccount
             {
                 string fail = "Fail";
             }
+
+            Roles.AddUserToRole(CreateUserWizard1.UserName, "normal");
 
             conn.Close();
         }

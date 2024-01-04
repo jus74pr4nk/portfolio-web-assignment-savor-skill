@@ -18,13 +18,13 @@
                 <asp:GridView ID="gvAccountList" runat="server" AllowPaging="True" AllowSorting="True" AutoGenerateColumns="False" DataKeyNames="custID" DataSourceID="sdsAccountList">
                     <Columns>
                         <asp:CommandField ShowSelectButton="True" />
-                        <asp:BoundField DataField="custID" HeaderText="Customer ID" ReadOnly="True" SortExpression="custID" />
+                        <asp:BoundField DataField="custID" HeaderText="custID" ReadOnly="True" SortExpression="custID" />
                         <asp:BoundField DataField="UserName" HeaderText="UserName" SortExpression="UserName" />
-                        <asp:BoundField DataField="custName" HeaderText="Customer Name" SortExpression="custName" />
-                        <asp:BoundField DataField="LastActivityDate" HeaderText="Last Activity Date" SortExpression="LastActivityDate" />
+                        <asp:BoundField DataField="custName" HeaderText="custName" SortExpression="custName" />
+                        <asp:BoundField DataField="LastActivityDate" HeaderText="LastActivityDate" SortExpression="LastActivityDate" />
                     </Columns>
                 </asp:GridView>
-                <asp:SqlDataSource ID="sdsAccountList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True;Connect Timeout=30" ProviderName="System.Data.SqlClient" SelectCommand="SELECT Profile.custID, aspnet_Users.UserName, Profile.custName, aspnet_Users.LastActivityDate FROM Profile INNER JOIN aspnet_Users ON Profile.custID = aspnet_Users.UserId"></asp:SqlDataSource>
+                <asp:SqlDataSource ID="sdsAccountList" runat="server" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\SAVORSKILLDB.mdf;Integrated Security=True" ProviderName="System.Data.SqlClient" SelectCommand="SELECT Profile.custID, aspnet_Users.UserName, Profile.custName, aspnet_Users.LastActivityDate FROM Profile INNER JOIN aspnet_Users ON Profile.custID = aspnet_Users.UserId INNER JOIN aspnet_UsersInRoles ON aspnet_Users.UserId = aspnet_UsersInRoles.UserId INNER JOIN aspnet_Roles ON aspnet_UsersInRoles.RoleId = aspnet_Roles.RoleId WHERE (aspnet_Roles.RoleName &lt;&gt; 'super admin')"></asp:SqlDataSource>
             </td>
         </tr>
         <tr>
@@ -41,7 +41,7 @@
         </tr>
         <tr>
             <td colspan="3">
-                <asp:DetailsView ID="dvAccountDetails" runat="server" Height="50px" Width="125px" AutoGenerateRows="False" DataKeyNames="custID" DataSourceID="sdsAccountDetails">
+                <asp:DetailsView ID="dvAccountDetails" runat="server" Height="50px" Width="100%" AutoGenerateRows="False" DataKeyNames="custID" DataSourceID="sdsAccountDetails">
                     <Fields>
                         <asp:BoundField DataField="custID" HeaderText="Customer ID" ReadOnly="True" SortExpression="custID" />
                         <asp:BoundField DataField="custName" HeaderText="Customer Name" SortExpression="custName" />
@@ -69,7 +69,7 @@
         </tr>
         <tr>
             <td colspan="3">
-                <asp:DetailsView ID="dvSelectedAccount" runat="server" AutoGenerateRows="False" DataKeyNames="custID" DataSourceID="sdsSelectedAccount" Height="50px" Width="125px">
+                <asp:DetailsView ID="dvSelectedAccount" runat="server" AutoGenerateRows="False" DataKeyNames="custID" DataSourceID="sdsSelectedAccount" Height="50px" Width="100%">
                     <Fields>
                         <asp:BoundField DataField="custID" HeaderText="Customer ID" ReadOnly="True" SortExpression="custID" />
                         <asp:BoundField DataField="UserName" HeaderText="UserName" SortExpression="UserName" />

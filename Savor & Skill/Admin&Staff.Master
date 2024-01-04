@@ -74,7 +74,7 @@
                     <asp:ImageButton ID="logo" runat="server" PostBackUrl="~/Admin&Staff/HOME.jpeg" ImageUrl="~/recipe/HomePageImg/logo.png" CssClass="logo" ImageAlign="Left" />
                     <ul>
                         
-                        <li><a href="AdminMainPage.aspx" >Home</a></li>
+                        <li><a href="Homepage.aspx" >Home</a></li>
                         <li>
                             <asp:HyperLink ID="login" runat="server" NavigateUrl="~/Profile.aspx" >Profile</asp:HyperLink>
 
