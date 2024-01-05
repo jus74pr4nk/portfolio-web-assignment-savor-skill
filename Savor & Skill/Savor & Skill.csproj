@@ -190,7 +190,6 @@
     <Content Include="Staff\ViewParticipants.aspx" />
     <Content Include="StatusPage\404notFoundPage.aspx" />
     <Content Include="StatusPage\PaymentSuccessful.aspx" />
-    <Content Include="StatusPage\PleaseLoginPage.aspx" />
     <Content Include="Web.config" />
     <Content Include="SideDish.aspx" />
   </ItemGroup>
@@ -391,13 +390,6 @@
     </Compile>
     <Compile Include="StatusPage\PaymentSuccessful.aspx.designer.cs">
       <DependentUpon>PaymentSuccessful.aspx</DependentUpon>
-    </Compile>
-    <Compile Include="StatusPage\PleaseLoginPage.aspx.cs">
-      <DependentUpon>PleaseLoginPage.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="StatusPage\PleaseLoginPage.aspx.designer.cs">
-      <DependentUpon>PleaseLoginPage.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
