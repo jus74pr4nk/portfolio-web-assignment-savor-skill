@@ -2,11 +2,51 @@
 
 
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+    <style>
+        .explore-button {
+            background-color: #FF4081;
+            color: #FFFBE5;
+            border: none;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+        .explore-button:hover {
+            background-color: #FF99CC;
+        }
+        
+        .Title h2 {         
+            font-size: 50px;
+        }
+    
+        .Title{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #345C75;
+            font-family: sans-serif;
+            padding-bottom:30px;
+        }
 
+        hr{
+            background: #345C75;
+            height: 5px;
+            border:0;
+            margin:15px auto;
+            width: 60%;
+         
+        }
+    </style>
+            <div class="Title"> 
+            <h2>Account Management</h2>
+
+            <hr> 
+        </div>
     <table style="width:100%;">
-        <tr>
-            <td colspan="3">Account Management</td>
-        </tr>
+
+
         <tr>
             <td colspan="3">Delete the account if the account is inactive for a long time or any desired reason.</td>
         </tr>
@@ -86,8 +126,12 @@
         </tr>
         <tr>
             <td colspan="3">
-                <asp:Button ID="btnDelete" runat="server" OnClick="btnDelete_Click" Text="Delete" />
+                <asp:Button ID="btnDelete" runat="server" OnClick="btnDelete_Click" Text="Delete" CssClass="explore-button" />
             </td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                &nbsp;</td>
         </tr>
         <tr>
             <td colspan="3">
@@ -99,11 +143,17 @@
                 <asp:Label ID="lblConfirm" runat="server" ForeColor="Red" Text="Are you sure you want to delete this account? &lt;br /&gt; (Note: The process is irreversible after the account is deleted)"></asp:Label>
             </td>
         </tr>
+        
+        <tr>
+            <td colspan="3">
+                &nbsp;</td>
+        </tr>
+        
         <tr>
             <td>
-                <asp:Button ID="btnYes" runat="server" OnClick="btnYes_Click" Text="Yes" />
+                <asp:Button ID="btnYes" runat="server" OnClick="btnYes_Click" Text="Yes" CssClass="explore-button" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                <asp:Button ID="btnNo" runat="server" OnClick="btnNo_Click" Text="No" />
+                <asp:Button ID="btnNo" runat="server" OnClick="btnNo_Click" Text="No" CssClass="explore-button" />
             </td>
             <td>&nbsp;</td>
             <td>&nbsp;</td>

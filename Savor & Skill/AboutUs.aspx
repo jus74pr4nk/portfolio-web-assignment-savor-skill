@@ -107,8 +107,9 @@
             </tr>
             </table>
     </p>
-        <br />
-    <h2 style="text-align:center;">The Savor &amp; Skill Experience</h2>
+
+    <br />
+        <h2 style="text-align:center;">The Savor &amp; Skill Experience</h2>
         <p>&nbsp;</p>
 
         <div class="Experience">
