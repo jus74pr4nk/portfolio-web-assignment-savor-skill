@@ -384,7 +384,7 @@ namespace Savor___Skill
             {
                 string strStatus = "UPDATE Schedule SET status = @status WHERE scheduleID = @scheduleID;";
                 sqlCmd = new SqlCommand(strStatus, conn);
-                sqlCmd.Parameters.AddWithValue("@status", "Closed");
+                sqlCmd.Parameters.AddWithValue("@status", "Not Available");
                 int statusResult = Convert.ToInt32(sqlCmd.ExecuteNonQuery());
 
                 if (statusResult == 1)
