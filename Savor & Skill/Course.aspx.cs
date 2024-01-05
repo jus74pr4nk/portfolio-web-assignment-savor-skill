@@ -129,6 +129,8 @@ namespace Savor___Skill
                 // Save the courses list in a session variable
                 Session["EnrolledCourses"] = courses;
 
+
+
                 // Output courses to the Output window for debugging
                 foreach (var course in courses)
                 {
@@ -141,10 +143,14 @@ namespace Savor___Skill
             List<CourseInfo> coursesnum = Session["EnrolledCourses"] as List<CourseInfo>;
 
             // Check if courses is not null
-            if (coursesnum != null)
+            if (coursesnum != null && coursesnum.Count > 0)
             {
                 int coursesPerRow = 3; // Set the desired number of courses per row
                 CreateCourseTable(coursesnum, coursesPerRow);
+            }
+            else
+            {
+                lblempty.Text = "<b>Oops! You haven't Enroll in any course yet, Please have an look to our catogory.</b> ";
             }
         }
 

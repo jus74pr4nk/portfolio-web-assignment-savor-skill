@@ -56,7 +56,7 @@
     
         }
 
-                .title-text{
+           .title-text{
             padding-top:30px;
             text-align: center;
             padding-bottom:100px;
@@ -87,6 +87,37 @@
             border-top-left-radius: 87.5px;
             border-bottom-right-radius: 87.5px;
         }
+           .title-text2{
+            padding-top:30px;
+            text-align: center;
+            padding-bottom:100px;
+
+        }
+
+            .title-text2 p{
+            margin:auto;
+            font-size: 17px;
+            color:#ffffff;
+            font-weight: bold;
+            position: relative;
+            z-index:1;
+            display: inline-block;
+            padding-left: 10px;
+        }
+
+        .title-text2 p::after {
+            content: '';
+            width: 137px;
+            height: 75px;
+            background: linear-gradient(#FDEA9F,#FF7396);
+            position: absolute;
+            top: -30px;
+            left: 0;
+            z-index: -1;
+            transform: rotate(10deg);
+            border-top-left-radius: 87.5px;
+            border-bottom-right-radius: 87.5px;
+        }
 
     </style>
 
@@ -99,7 +130,7 @@
             <table style="width:100%;">
 
                 <tr>
-                    <td colspan="3" class="title-text"><p>Add course</p></td>
+                    <td colspan="3" class="title-text2"><p>Add Schedule</p></td>
                     
                 </tr>
                 <tr>
