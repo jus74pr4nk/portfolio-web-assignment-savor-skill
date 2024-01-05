@@ -32,6 +32,10 @@ namespace Savor___Skill
                 this.Session.Add("MainDishList", cblMainDishList.Items);
                 this.Session.Add("SideDishList", cblSideDishList.Items);
                 this.Session["total"] = enrollCoursePage.Total;
+
+                double total = 0.00f;
+                total = Convert.ToDouble(this.Session["total"]);
+                lblTotal.Text = "RM " + total.ToString("0.00");
             }
         }
 

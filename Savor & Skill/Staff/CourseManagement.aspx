@@ -166,7 +166,7 @@
                             </SelectParameters>
                         </asp:SqlDataSource>
                         <br />
-                        Click this button to change the status of the selected course (Opened -&gt; Closed, or vice versa)<br />
+                        Click this button to change the status of the selected course (Available -&gt; Not Available, or vice versa)<br />
                         <asp:Button ID="btnChangeStatus" runat="server" Text="Change Status" CssClass="explore-button" OnClick="btnChangeStatus_Click" CausesValidation="False"/>
                         <br />
                         <br />

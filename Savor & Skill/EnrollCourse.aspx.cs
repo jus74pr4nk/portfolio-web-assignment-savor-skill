@@ -61,6 +61,7 @@ namespace Savor___Skill
                 this.Session["total"] = "0";
                 
                 lblSelectedCourse.Text = (String)this.Session["str"];
+                lblSelectedCourse.Text = "";
                 lblNoOfCourse.Text = string.Empty;
                 lblNoCourseSelected.Visible = false;
                 btnProceed.Visible = false;
