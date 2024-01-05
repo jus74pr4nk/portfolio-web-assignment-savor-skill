@@ -288,7 +288,7 @@
             <tr>
                 <td>
                     <br />
-                    Click this button to change the status of the selected schedule (Opened -&gt; Closed, or vice versa)<br />
+                    Click this button to change the status of the selected schedule (Available -&gt; Not Available, or vice versa)<br />
                     <asp:Button ID="btnChangeStatus" runat="server" CssClass="explore-button" Text="Change Status" CausesValidation="False" OnClick="btnChangeStatus_Click" />
                     <br />
                     <br />
