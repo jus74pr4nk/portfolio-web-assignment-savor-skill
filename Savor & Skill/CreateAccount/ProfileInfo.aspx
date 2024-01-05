@@ -13,7 +13,6 @@
         }
     </style>
     <div class="registerBox">
-        <div _designerregion="0">
             <table id="userInfoTable" style="color:Red;background-color:#FEB3DC;font-size:100%;width:600px;">
                 <tr>
     <td align="center" colspan="2" style="color:#663300;background-color:#FFFBE5;border-color:#F1BDD8;border-style:Solid;font-family:Arial Black;font-weight:bold;font-style:normal;">Before creating an account, let us know about you!</td>
@@ -68,7 +67,6 @@
 </tr>
             </table>
             <br />
-            <asp:Button ID="btnNext" runat="server" Text="Next" PostBackUrl="~/CreateAccount/CreateAccount.aspx" OnClick="btnNext_Click" />
-        </div>
+            <asp:Button ID="btnNext" runat="server" Text="Next" PostBackUrl="~/CreateAccount/CreateAccount.aspx" OnClick="btnNext_Click" BackColor="HotPink" ForeColor="#FFFBE4" />
     </div>
 </asp:Content>
