@@ -82,7 +82,6 @@
     <Content Include="AdminMainPage.aspx" />
     <Content Include="Admin\AccountManagement.aspx" />
     <Content Include="Admin\ManageRole.aspx" />
-    <Content Include="Admin\StaffFeatures.aspx" />
     <Content Include="App_Data\SAVORSKILLDB.mdf" />
     <Content Include="App_Data\SAVORSKILLDB_log.ldf">
       <DependentUpon>SAVORSKILLDB.mdf</DependentUpon>
@@ -97,7 +96,6 @@
     <Content Include="EnrollCourse.aspx" />
     <Content Include="Homepage.aspx" />
     <Content Include="Login.aspx" />
-    <Content Include="LoginUser.aspx" />
     <Content Include="Maindish.aspx" />
     <Content Include="MyProfile\EditProfile.aspx" />
     <Content Include="Payment.aspx" />
@@ -232,13 +230,6 @@
     <Compile Include="Admin\ManageRole.aspx.designer.cs">
       <DependentUpon>ManageRole.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Admin\StaffFeatures.aspx.cs">
-      <DependentUpon>StaffFeatures.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="Admin\StaffFeatures.aspx.designer.cs">
-      <DependentUpon>StaffFeatures.aspx</DependentUpon>
-    </Compile>
     <Compile Include="Bread.aspx.cs">
       <DependentUpon>Bread.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -308,13 +299,6 @@
     </Compile>
     <Compile Include="Login.aspx.designer.cs">
       <DependentUpon>Login.aspx</DependentUpon>
-    </Compile>
-    <Compile Include="LoginUser.aspx.cs">
-      <DependentUpon>LoginUser.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="LoginUser.aspx.designer.cs">
-      <DependentUpon>LoginUser.aspx</DependentUpon>
     </Compile>
     <Compile Include="Main.Master.cs">
       <DependentUpon>Main.Master</DependentUpon>

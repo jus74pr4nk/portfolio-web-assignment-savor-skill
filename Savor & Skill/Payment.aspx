@@ -75,7 +75,7 @@
         <td class="auto-style8">Bank Type:
             </td>
         <td>
-            &nbsp;</td>
+            Total to be paid:</td>
     </tr>
     <tr>
         <td class="auto-style9">
@@ -88,7 +88,8 @@
             <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="ddlBankType" ErrorMessage="Please select the bank type" ForeColor="Red" InitialValue="nil">*</asp:RequiredFieldValidator>
         </td>
         <td class="auto-style7">
-            &nbsp;</td>
+            <asp:Label ID="lblTotal" runat="server"></asp:Label>
+        </td>
     </tr>
     <tr>
         <td class="auto-style8">&nbsp;</td>
